@@ -73,14 +73,6 @@ Nic nie pomaga? [Zgłoś problem](../../issues/new) i **dołącz plik `instalato
 
 ---
 
-## Szczegóły dla dociekliwych
-
-- [Coteries of New York](docs/coteries.md) — zakres, formy płciowe bohatera
-- [Shadows of New York](docs/shadows.md)
-- [Reckoning of New York](docs/reckoning.md) — jak działa (BepInEx), czcionki z polskimi znakami
-- [Glosariusz](docs/glosariusz.md) — wspólna terminologia całej trylogii
-- [Dla tłumaczy i programistów](docs/dla-tworcow.md) — budowanie paczek, testy instalatora
-
 ## Prawa i licencje
 
 To fanowski projekt, **niezwiązany** z Draw Distance, Paradox Interactive ani World of Darkness.
