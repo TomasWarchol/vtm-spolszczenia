@@ -1,0 +1,120 @@
+﻿ContactKey,NameLocKey,SubNameLocKey,DescriptionLocKey,ClanLabelKey,PolishName,PolishSubName,PolishDescription,QAStatus,Notes
+,,,,,,,,,
+Torque,Journal/CONTACTS/Torque/Name,Journal/CONTACTS/Torque/Subname,Journal/CONTACTS/Torque/Description,Glossary/Brujah/Label,Torque,Baron Bronksu,"Choć serce Torque'a zawsze było gotowe do walki, zawiłości polityki Spokrewnionych przesunęły jego uwagę z rozbijania czaszek na dobijanie targów. Ta zmiana nadała mu nowy rys rozwagi i konserwatyzmu.
+
+Mimo że wciąż ma pewne wpływy wśród mniej zapalczywych Pijawek, pozycja Torque'a jako przywódcy słabnie z nocy na noc. Dawne machinacje doprowadziły go do pata, w którym niewiele może poza uprawianiem polityki. Nie znosi tego położenia, ale strach przed utratą ciężko wywalczonych zdobyczy paraliżuje go i nie pozwala mu działać zdecydowanie.",review,
+,,,,,,,,,
+Valerie,Journal/CONTACTS/Valerie/Name,Journal/CONTACTS/Valerie/Subname,Journal/CONTACTS/Valerie/Description,Glossary/Ventrue/Label,Valerie Duval,Czyścicielka Nowego Jorku,"Postać Valerie Duval budzi strach w całym Nowym Jorku. Swoje obowiązki wypełnia z bezwzględną skutecznością na rozkaz Szeryfa - a czasem na własną rękę - gdy bierze na cel cienkokrwistych.
+
+Jako wzorowa przedstawicielka klanu Ventrue łączy wdzięk i urodę z przebiegłością i nieustępliwością, cierpliwie czekając na idealny moment, by uderzyć bez litości.",review,
+,,,,,,,,,
+Padraic,Journal/CONTACTS/Padraic/Name,Journal/CONTACTS/Padraic/Subname,Journal/CONTACTS/Padraic/Description,Glossary/Caitiff/Label,Pádraic Conroy,Mediator Caitiffów,"Spokojna, niepozorna obecność czająca się w tle każdego spotkania z udziałem Anarchistów i Camarilli - Pádraic Conroy z łatwością przywdziewa płaszcz mediatora. Choć postaci z Wieży z Kości Słoniowej gardzą nim z powodu jego caitiffowego pochodzenia, pełni nie tylko rolę rozjemcy, ale i doradcy Torque'a, Barona Bronksu.
+
+Sztywny, małomówny i owiany aurą tajemnicy, Pádraic ma za zadanie śledzić Kali w jej poszukiwaniach zaginionego stwórcy - i przez cały czas omijać szerokim łukiem własne najbardziej prywatne sprawy.",review,
+,,,,,,,,,
+Kali,Journal/CONTACTS/Kali/Name,Journal/CONTACTS/Kali/Subname,Journal/CONTACTS/Kali/Description,Glossary/Ravnos/Label,Kali,Handlarka dark webu,"Dryfując przez życie od jednej imprezy do drugiej i zarabiając na naciąganiu ludzi, Kali była Ravnos w każdym calu na długo przed tym, nim wpadła w oko Reynardowi Casselowi. Widząc w niej potencjalny nabytek, bezzwłocznie dokonał na niej Przeistoczenia niemal dwa lata temu.
+
+Jej wyjątkowe wyczucie ludzkiej natury i dostęp do bezpiecznych kanałów handlowych w darknecie okazały się dla koterii prawdziwym błogosławieństwem. Jako ekspertka od logistyki dba o to, by towar - choćby najbardziej podejrzany - trafił we właściwe ręce.
+
+Jednak po tajemniczym zniknięciu stwórcy Kali musi nauczyć się pływać po nieznanych wodach, zamiast po prostu polegać na swoich talentach i uśmiechu Pani Fortuny.",review,
+,,,,,,,,,
+Dangelo,Journal/CONTACTS/Dangelo/Name,Journal/CONTACTS/Dangelo/Subname,Journal/CONTACTS/Dangelo/Description,Glossary/Nosferatu/Label,Gianni D'Angelo,Paranoiczny śledczy,"Samozwańczy detektyw nad detektywami, ze słabością do dramatu rodem z czarnego kryminału, talentem do wplątywania się w spiski i niejednym nieprzepracowanym problemem. Choć uważa się za autarkis, bez skrupułów sprzymierza się z którąkolwiek z nowojorskich sekt, jeśli tylko odpowiada to jego interesom.
+
+Drogi skrzyżował z Kali kilka lat temu, przy okazji jej dorywczych interesów w mieście, co dało początek czemuś, co można uznać za przyjaźń - jeśli mocno zmrużyć oczy.",review,
+,,,,,,,,,
+Kaiser,Journal/CONTACTS/Kaiser/Name,Journal/CONTACTS/Kaiser/Subname,Journal/CONTACTS/Kaiser/Description,Glossary/Nosferatu/Label,Kaiser,Broker informacji,"Kaiser równie dobrze dochowuje sekretów, jak nimi handluje - o ile zniesie się jego wulgarny język i moralną dwuznaczność. Podróżując zawsze naszpikowaną technologią limuzyną, działa poniżej radaru i wykorzystuje znajomości oraz spryt, by osiągać swoje cele bez zbytniego zwracania uwagi. 
+
+Uważa się za szarą eminencję Nowego Jorku, ale ostatnio, gdy w mieście pojawili się nowi gracze, z trudem utrzymuje przewagę w delikatniejszych aspektach mrocznych interesów Spokrewnionych.",review,
+,,,,,,,,,
+Arturo,Journal/CONTACTS/Arturo/Name,Journal/CONTACTS/Arturo/Subname,Journal/CONTACTS/Arturo/Description,Glossary/Ventrue/Label,Thomas Arturo,Wpływowa harpia,"Mimo tajemnicy spowijającej jego machinacje, głęboko zakorzeniona pogarda i próżność Artura są nie do przeoczenia.
+
+Jeden z najambitniejszych Spokrewnionych w Nowym Jorku wykorzystuje swoje wpływy jako Harpia, by zręcznie lawirować w dworskich rozgrywkach, sięgając po każdy środek, który może mu się na dłuższą metę opłacić. Jednak wobec słabnącej pozycji Księcia Hellene Panhard i braku odpowiedniego następcy, którym mógłby łatwo manipulować, Arturo z trudem utrzymuje swoje skrupulatnie zaprojektowane nieżycie.",review,
+,,,,,,,,,
+Qadir,Journal/CONTACTS/Qadir/Name,Journal/CONTACTS/Qadir/Subname,Journal/CONTACTS/Qadir/Description,Glossary/Toreador/Label,Qadir al-Asmai,Szeryf Nowego Jorku,"Wzór lojalności i obowiązkowości, Qadir al-Asmai pełni funkcję Szeryfa Nowego Jorku o kilka dekad dłużej, niż byłoby to wskazane.
+
+Rozczarowany jałowymi przepychankami Rady i niezdecydowaniem Księcia Panhard, Qadir z coraz większym trudem wypełnia swoje obowiązki. Pojawienie się w mieście nowych zagrożeń, które chcą je podzielić i podbić albo po prostu rozerwać na strzępy, tylko pogłębia tę udrękę.
+
+Nawet ci, którzy mu dobrze życzą - o ile Spokrewnieni w ogóle potrafią - widzą, że staje się coraz bardziej bezwzględny, powoli, lecz nieuchronnie ulegając Bestii.",review,
+,,,,,,,,,
+Reynard,Journal/CONTACTS/Reynard/Name,Journal/CONTACTS/Reynard/Subname,Journal/CONTACTS/Reynard/Description,Glossary/Ravnos/Label,Reynard Cassel,Urokliwy oszust,"Reynard Cassel to wprawny oszust, na tyle czarujący, by namówić cię na roczną prenumeratę cudownego eliksiru i jeszcze wmówić ci, że to był twój pomysł. Zawsze działał tuż pod radarem, parając się rozmaitymi podejrzanymi interesami i wyciągając maksymalne zyski przy minimalnym ryzyku. Jego nagłe zniknięcie każe jednak pytać, czy nie złamał przypadkiem własnych ostrożnych nawyków.",review,
+,,,,,,,,,
+Panhard,Journal/CONTACTS/Panhard/Name,Journal/CONTACTS/Panhard/Subname,Journal/CONTACTS/Panhard/Description,Glossary/Ventrue/Label,Hellene Panhard,Książę Nowego Jorku,"Obecna władczyni miejscowej Camarilli, mimo znacznych starań i koneksji, wyraźnie z trudem utrzymuje pozycję Księcia. Panhard nieustannie ma się na baczności, starannie ukrywając wszelkie oznaki słabości czy podatności, które mogliby wykorzystać jej przeciwnicy.
+
+Nawet ci Spokrewnieni, po których spodziewano się wsparcia w najtrudniejszych chwilach, nie darzą jej już przychylnością i tylko czekają na właściwy moment, by wycofać poparcie. Niektórzy coraz głośniej sprzeciwiają się jej przywództwu i czynnie podważają jej autorytet - zwłaszcza Qadir al-Asmai, który jako pierwszy musi radzić sobie ze skutkami jej systematycznie wymykającej się kontroli.",review,
+,,,,,,,,,
+Hope,Journal/CONTACTS/Hope/Name,Journal/CONTACTS/Hope/Subname,Journal/CONTACTS/Hope/Description,Glossary/Malkavian/Label,Hope,CEO Double Spiral,"Jedyna w swoim rodzaju technologiczna czarna wdowa, której sieć sięga w głąb cyberprzestrzeni. Mimo surowych zwyczajów Camarilli nadąża za najnowszymi osiągnięciami technicznymi świata śmiertelników i zbija niezłą kasę na naginaniu internetowej narracji do własnych upodobań. 
+
+Bacznie śledzi nowojorskie kulisy, stawiając się w roli bezpośredniej rywalki Kaisera w handlu informacją. Moralnie dwuznaczne poczynania przynoszą jej i zysk, i rozrywkę, choć niektórzy twierdzą, że wydaje się bardziej powściągliwa niż dawniej.",review,
+,,,,,,,,,
+Vritra,Journal/CONTACTS/Vritra/Name,Journal/CONTACTS/Vritra/Subname,Journal/CONTACTS/Vritra/Description,Glossary/Tzimisce/Label,Vritra,Autarkis Hudsonu,"O ""suce z Tzimisce"" - jak nazywa ją sam Wąż - wiadomo niewiele poza tym, że nieustępliwie rości sobie prawo do rzeki Hudson, którą obrała za swoją domenę wkrótce po przybyciu do Nowego Jorku kilka miesięcy temu. Zarówno jej przeszłość w Starym Świecie, jak i obecne machinacje, wiecznie mącące spokój nowojorskich sekt, spowija tajemnica. A nikt, kto bez zaproszenia zapuścił się w serce jej domeny, nie wrócił, by o tym opowiedzieć.",review,
+,,,,,,,,,
+Aisling,Journal/CONTACTS/Aisling/Name,Journal/CONTACTS/Aisling/Subname,Journal/CONTACTS/Aisling/Description,Glossary/Tremere/Label,Aisling Sturbridge,Wysoka Regentka Fundacji Pięciu Dzielnic,"Aisling ujawnia tylko to, co sama chce, by inni wiedzieli. Zaciekle lojalna wobec klanu, skupia się na zabezpieczeniu i wzmocnieniu pozycji Czarnoksiężników w Nowym Jorku - nawet gdy jej własny status Wysokiej Regentki chwieje się przez rozłamy w szeregach Tremere.
+
+Wobec słabnącego uścisku Księcia Panhard Aisling rozumie, że wpływanie na nią może wkrótce przestać się opłacać. Bystra i strategiczna, szuka alternatyw zarówno na Dworze, jak i poza nim, gotowa podejmować ryzyko wykraczające poza zdrowy rozsądek.",review,
+,,,,,,,,,
+Payne,Journal/CONTACTS/Payne/Name,Journal/CONTACTS/Payne/Subname,Journal/CONTACTS/Payne/Description,Glossary/Ventrue/Label,Addison Payne,Primogen Ventrue,"Addison Payne zajmuje kluczową pozycję w Camarilli, ceniony za ogromny majątek, rozległe koneksje i niezachwiane przywiązanie do Tradycji. Choć z powodu swojego stanu fizycznego nie może samodzielnie się poruszać ani mówić, towarzyszy mu oddany sługa, który przekazuje jego myśli innym.
+
+Jako postać darzona wielkim szacunkiem w Wieży z Kości Słoniowej wniósł znaczący wkład w plany Księcia Panhard - przynajmniej do chwili, gdy sam zapragnął przejąć jej tytuł.
+
+Niektórzy Spokrewnieni szeptem pytają jednak, czy Payne rzeczywiście jest zdolny do podejmowania własnych decyzji, czy też jest jedynie pustą skorupą poruszaną przez niewidzialną rękę.",review,
+,,,,,,,,,
+Sansaricq,Journal/CONTACTS/Sansaricq/Name,Journal/CONTACTS/Sansaricq/Subname,Journal/CONTACTS/Sansaricq/Description,Glossary/TheMinistry/Label,Elie Sansaricq,Były arcykapłan Harlemu,"Elie Sansaricq to prawdziwa zagadka, ale jedno jest pewne: choć jego bezwzględność i agresja są znane szeroko i daleko, nie jest już niekwestionowanym władcą Harlemu.
+
+Wyparty ze swojego terytorium, Sansaricq wraz ze swoją sektą Węży musiał w pośpiechu szukać nowego miejsca, by przyczaić się i zniknąć z pola widzenia społeczności Spokrewnionych.",review,
+,,,,,,,,,
+Hound,Journal/CONTACTS/Hound/Name,Journal/CONTACTS/Hound/Subname,Journal/CONTACTS/Hound/Description,Glossary/Lasombra/Label,Ogar,Popychadło Camarilli,"Jako Ogar w zasadzie nieudolny, ale od czasu do czasu przydatny jako bramkarz Elizjum. Wiecznie się dąsa, bo Przeistoczenie do klanu Lasombra odebrało mu ukochane hobby - granie w gry przez całą dobę.",review,
+,,,,,,,,,
+Mato,Journal/CONTACTS/Mato/Name,Journal/CONTACTS/Mato/Subname,Journal/CONTACTS/Mato/Description,Glossary/Tremere/Label,Mato Blomquist,Apostata Tremere,"Straumatyzowany bezwzględnością własnego stwórcy, Mato Blomquist porzucił klan i świat Taumaturgii, by pójść drogą bliższą jego spokojnej naturze. Otworzył warsztat samochodowy na terenie Anarchistów i rzucił się w wir pracy, znajdując ukojenie w mało oczywistym zajęciu. Ten łagodny olbrzym jest chyba najbardziej ludzkim Spokrewnionym w Bronksie. Wystarczy zapytać Pádraica Conroya - najpierw stałego klienta, potem wybawcę, a dziś sojusznika Mato.",review,
+,,,,,,,,,
+Mia,Journal/CONTACTS/Mia/Name,Journal/CONTACTS/Mia/Subname,Journal/CONTACTS/Mia/Description,Glossary/Brujah/Label,Mia Sorrento,Prawa ręka Torque'a,"Kiedy Mia Sorento bierze się do rzeczy, niewiele jest w stanie ją odwieść od zamiaru - dobrze wiedzą o tym Pijawki, które ją szanują. Kiedyś uważała się za opiekunkę Torque'a i jego ""moralny kompas"", kierując go ku ideałom Anarchistów. Gdy jednak coraz mocniej sprzymierzał się z Camarillą, jej sprzeciw stawał się coraz bardziej radykalny. Sytuacja zaostrzyła się, gdy straciła pozycję doradczyni Torque'a, wyparta przez Caitiffa, Pádraica Conroya.
+
+Starcie z Torque'em jest nieuniknione; pytanie tylko kiedy.",review,
+,,,,,,,,,
+Skylar,Journal/CONTACTS/Skylar/Name,Journal/CONTACTS/Skylar/Subname,Journal/CONTACTS/Skylar/Description,Glossary/Thin-Blood/Label,Skylar,Dobrze ustawiona alchemiczka,"Skylar, cienkokrwista albinoska, ma informacje z pierwszej ręki o handlu krwią w Nowym Jorku i utrzymuje zwartą siatkę dyskretnych kontaktów. Choć wśród anarchistycznych rówieśników stara się uchodzić za twardą, jej poza łatwo się kruszy pod odpowiednim naciskiem.",review,
+,,,,,,,,,
+Jessica,Journal/CONTACTS/Jessica/Name,Journal/CONTACTS/Jessica/Subname,Journal/CONTACTS/Jessica/Description,Glossary/Ravnos/Label,Jessica Wainwright,Nocna kurierka,"Potomek Reynarda Cassela. Mając dość jego nieustannych kłamstw, rok temu na dobre opuściła ich ekipę. Teraz po raz pierwszy w swoim nieżyciu polega wyłącznie na sobie, przemierzając Nowy Jork jako nocna kurierka. Dostarczy wszystko każdemu, kto zapłaci, przy okazji zbierając po mieście plotki, które chętnie sprzeda temu, kto da więcej.",review,
+,,,,,,,,,
+Julia,Journal/CONTACTS/Julia/Name,Journal/CONTACTS/Julia/Subname,Journal/CONTACTS/Julia/Description,Glossary/Lasombra/Label,Julia Sowinski,Primogen Lasombry,"Prawdziwa beczka prochu wśród Spokrewnionych - Julia łączy bystrość byłej dziennikarki z bezwzględnością w pełni ukształtowanej Lasombry. Choć niedawno zajęła miejsce w Radzie, poświęcając przy tym ukochaną osobę i sporą część własnego człowieczeństwa, wciąż uchodzi za kogoś z zewnątrz. Jej relacja z dawnym mentorem, Qadirem al-Asmai, wyraźnie ochłodła.
+
+Uzbrojona w papierosy i czarne poczucie humoru, Julia zaciekle walczy o to, by utrzymać się na czele w wiecznej walce o władzę w Wieży z Kości Słoniowej. Nikt jednak nie wie, co nadchodzące noce przyniosą młodej, fatalistycznej Lasombrze.",review,
+,,,,,,,,,
+Nima,Journal/CONTACTS/Nima/Name,Journal/CONTACTS/Nima/Subname,Journal/CONTACTS/Nima/Description,,Nima,Ghul Układu Krążenia,"Pracownica podziemnego laboratorium, magazynu krwi i węzła logistycznego brooklyńskiego oddziału Układu Krążenia. Nieznacząca zarówno w branży, jak i w roli ghula, Nima jest jedną z wielu pomijalnych sług klanu Ventrue.",review,
+,,,,,,,,,
+Fletcher,Journal/CONTACTS/Fletcher/Name,Journal/CONTACTS/Fletcher/Subname,Journal/CONTACTS/Fletcher/Description,,Aaron Fletcher,Magnat technologiczny,"Niezwykle zamożny przedsiębiorca i inwestor. Aaron Fletcher jest właścicielem kilku patentów technologicznych, które zapewniły mu miejsce wśród najskuteczniejszych biznesmenów świata. Jednak po nagłym zabójstwie córki, które publicznie przypisał tajnemu spiskowi, błyskawicznie stał się obiektem drwin na całym świecie - paranoicznym głupcem. 
+
+Niezrażony opinią publiczną, połączył siły z myślącym podobnie łowcą, który tropił nieumarłego zabójcę jego córki. Dzięki finansowemu wsparciu Fletchera, jego kontaktom i zdolnościom organizacyjnym powołali Ofensywę łowców - zgromadzenie o niespotykanej dotąd skali, którego celem jest wytępienie wampirów w Nowym Jorku.",review,
+,,,,,,,,,
+Caleb,Journal/CONTACTS/Caleb/Name,Journal/CONTACTS/Caleb/Subname,Journal/CONTACTS/Caleb/Description,,Caleb,Początkujący łowca,"Oddany sprawie i bezwzględny ponad swój wiek, nie boi się ubrudzić sobie rąk.",review,
+,,,,,,,,,
+Squeaker,Journal/CONTACTS/Squeaker/Name,Journal/CONTACTS/Squeaker/Subname,Journal/CONTACTS/Squeaker/Description,,Pisk,Początkująca łowczyni,"Głośna, hałaśliwa i szorstka, brak doświadczenia próbuje nadrobić determinacją w wykonywaniu rozkazów - nawet jeśli oznacza to narażanie samej siebie.",review,
+,,,,,,,,,
+SquadLeader,Journal/CONTACTS/SquadLeader/Name,Journal/CONTACTS/SquadLeader/Subname,Journal/CONTACTS/SquadLeader/Description,,Jednotorowy łowca,Jednotorowy dowódca oddziału łowców,"Od chwili, gdy zetknął się z niewytłumaczalnym, przysiągł tropić je do ostatniego tchu. Poświęcając dawne życie, zaczął szukać innych takich jak on - ludzi, w których płonęła ta sama wściekłość wobec ohydy. Ostatecznie zawiązał własną komórkę łowców, która stała się jedną z grup przyłączonych do wyższego celu Ofensywy łowców.",review,
+,,,,,,,,,
+ExPriest,Journal/CONTACTS/ExPriest/Name,Journal/CONTACTS/ExPriest/Subname,Journal/CONTACTS/ExPriest/Description,,Fanatyczny łowca,Nosiciel prawdziwej wiary,"Były ksiądz, który stracił wiarę w Kościół, lecz odkrył głębszy, bardziej znaczący cel - prawdziwe boskie powołanie, które promieniuje na zewnątrz i budzi trwogę w nieruchomych sercach wampirów. Jego Prawdziwa Wiara daje mu wyjątkową perspektywę: polowanie na wampiry uznaje za akt miłosierdzia.
+
+Z perspektywy Spokrewnionych nie ma jednak większego znaczenia, jak ich wybawca uzasadnia swoje mordercze zamiary.",review,
+,,,,,,,,,
+UnhingedGhoul,Journal/CONTACTS/UnhingedGhoul/Name,Journal/CONTACTS/UnhingedGhoul/Subname,Journal/CONTACTS/UnhingedGhoul/Description,,Prorok Zagłady,Obłąkany ghul,"Dla większości przechodniów wygląda na kolejnego szaleńca włóczącego się ulicami Nowego Jorku, ale ci, którzy potrafią czytać między wierszami, znajdą w jego bełkocie głębokie przesłanie.",review,
+,,,,,,,,,
+Sycophant,Journal/CONTACTS/Sycophant/Name,Journal/CONTACTS/Sycophant/Subname,Journal/CONTACTS/Sycophant/Description,,Pochlebca Fletchera,Ewangelista stylu życia,"Oddany wyznawca głoszonych przez Aarona Fletchera ideałów samozachowania, poszukiwania prawdy i przywracania właściwego porządku świata. Podkręca swoje przekonania do jedenastki, jak to pochlebcy mają w zwyczaju.",review,
+,,,,,,,,,
+Jackie,Journal/CONTACTS/Jackie/Name,Journal/CONTACTS/Jackie/Subname,Journal/CONTACTS/Jackie/Description,,Uliczny hazardzista,Marny naciągacz,"Jako ghul Kaisera wykonuje jego polecenia, ilekroć zostanie wezwany. W wolnych chwilach włóczy się po mieście i próbuje nowych zajęć w nadziei, że jakoś poprawią jego sytuację finansową.",review,
+,,,,,,,,,
+Interviewer,Journal/CONTACTS/Interviewer/Name,Journal/CONTACTS/Interviewer/Subname,Journal/CONTACTS/Interviewer/Description,,Brianna Landy,Wścibska dziennikarka,"Dziennikarka radykalnej nowojorskiej stacji, obdarzona nosem do najbardziej soczystych sensacji, zręcznie dzieląca i podbijająca swoją publiczność, by zgarnąć maksimum uwagi.",review,
+,,,,,,,,,
+Tharmas,Journal/CONTACTS/Tharmas/Name,Journal/CONTACTS/Tharmas/Subname,Journal/CONTACTS/Tharmas/Description,Glossary/Lasombra/Label,Podejrzany nieznajomy,Wysłannik Vritry,"Jeden z ludzi Vritry, wysłany, by wykonywać za nią brudną robotę.",review,
+,,,,,,,,,
+Padraic2,Journal/CONTACTS/Padraic/Name,Journal/CONTACTS/Padraic/Subname2,Journal/CONTACTS/Padraic/Description2,Glossary/Malkavian/Label,Pádraic Conroy,Malkaviańska zagadka,"Spokojna, niepozorna obecność czająca się w tle każdego spotkania z udziałem Anarchistów i Camarilli - Pádraic Conroy z łatwością przywdziewa płaszcz mediatora. Choć postaci z Wieży z Kości Słoniowej gardzą nim z powodu jego caitiffowego pochodzenia, nieprzerwanie pełni nie tylko rolę rozjemcy, ale i doradcy Torque'a, Barona Bronksu. 
+
+Sztywny, małomówny i owiany aurą tajemnicy, Pádraic ma za zadanie śledzić Kali w jej poszukiwaniach zaginionego stwórcy - i przez cały czas omijać szerokim łukiem własne najbardziej prywatne sprawy. 
+
+Pádraic skrywa sekret: w rzeczywistości jest Malkavianinem i ukrywa swoją tożsamość przed światem, by odwrócić uwagę od wyjątkowego Głosu, który dręczy jego umysł. Łatwiej mu znosić pogardę należną Caitiffowi niż przedzierać się przez lawinę pytań, jakie z pewnością posypałyby się, gdyby jego pochodzenie wyszło na jaw.",review,
+,,,,,,,,,
+Torque2,Journal/CONTACTS/Torque/Name,Journal/CONTACTS/Torque/Subname,Journal/CONTACTS/Torque/Description2,Glossary/Brujah/Label,Torque,Baron Bronksu,"Choć serce Torque'a zawsze było gotowe do walki, zawiłości polityki Spokrewnionych przesunęły jego uwagę z rozbijania czaszek na dobijanie targów. Ta zmiana nadała mu nowy rys rozwagi i konserwatyzmu. 
+ 
+Mimo że wciąż ma pewne wpływy wśród mniej zapalczywych Pijawek, pozycja Torque'a jako przywódcy słabnie z nocy na noc. Dawne machinacje doprowadziły go do pata, w którym niewiele może poza uprawianiem polityki. Nie znosi tego położenia, ale strach przed utratą ciężko wywalczonych zdobyczy paraliżuje go i nie pozwala mu działać zdecydowanie. 
+ 
+Zawiązał więź z Pádraikiem Conroyem, który został jego doradcą po tym, jak przyczynił się do ocalenia garstki Pijawek - ale to relacja, która albo wprowadzi Anarchistów w złoty wiek, albo zaprowadzi Torque'a prosto ku zagładzie.",review,
+,,,,,,,,,
+Reynard2,Journal/CONTACTS/Reynard/Name,Journal/CONTACTS/Reynard/Subname2,Journal/CONTACTS/Reynard/Description2,Glossary/Ravnos/Label,Reynard Cassel,Bezwzględny oszust,"Reynard Cassel to mistrz oszustwa, nieustannie okłamujący swoją koterię, kontakty i klientów, nie bacząc na szkody wyrządzane tym, którzy są od niego zależni. Nie cofnie się przed niczym, byle osiągnąć swoje cele - nawet przed dobiciem targu z łowcą. Zabrnął zbyt daleko, by zboczyć ze swojej drogi, a droga ta zostawia za sobą jedynie wydrążone skorupy.",review,
+,,,,,,,,,

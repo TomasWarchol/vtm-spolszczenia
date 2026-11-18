@@ -1,0 +1,204 @@
+﻿VAMPIRE: THE MASQUERADE - COTERIES OF NEW YORK
+BY DRAW DISTANCE
+<color=#8E0303><b>GAME CONCEPT</b></color>
+Krzysztof Zięba
+<color=#8E0303><b>PROGRAMMING</b></color>
+Karol Stola
+Bartłomiej Szydło
+Artur Sołek
+<color=#8E0303><b>GAME DESIGN</b></color>
+Krzysztof Zięba
+Aleksander Borszowski
+<color=#8E0303><b>STORY</b></color>
+Krzysztof Zięba
+Aleksander Borszowski
+Kamil Krupiński
+<color=#8E0303><b>WRITING</b></color>
+Krzysztof Zięba
+Aleksander Borszowski
+Andrzej Mądrzak
+Juhana Pettersson
+<color=#8E0303><b>CONCEPT/CHARACTER ART</b></color>
+Rafał Gosieniecki
+<color=#8E0303><b>ENVIRONMENT ART</b></color>
+Filip Odzierejko
+<color=#8E0303><b>CHARACTER ANIMATION</b></color>
+Wojciech Kisielewski
+<color=#8E0303><b>ENVIRONMENT ANIMATION</b></color>
+Radikal Studio:
+Kuba Sobek
+Michał Machowina
+Adam Kubrakiewicz
+Tomasz Wikliński
+<color=#8E0303><b>UI/UX DESIGN</b></color>
+Jarosław Korczak
+Andrzej Kolarski
+<color=#8E0303><b>IMPLEMENTATION</b></color>
+Krzysztof Zięba
+Monika Chmura
+Krzysztof Szczudłowski
+<color=#8E0303><b>ADDITIONAL ART/ANIMATION</b></color>
+Andrzej Kolarski
+Mateusz Kosela
+Paweł Hordyniak
+Marzena Piwowar
+Sylwia Gaweł
+<color=#8E0303><b>ADDITIONAL CODING</b></color>
+Łukasz Pająk
+<color=#8E0303><b>MUSIC</b></color>
+Arkadiusz Reikowski
+Brunon Lubas
+<color=#8E0303><b>SOUND DESIGN</b></color>
+Andrzej Janicki
+<color=#8E0303><b>NYC PHOTOS</b></color>
+Iryna Zahn
+Rob Zahn
+Mitch Martinez
+<color=#8E0303><b>NYC CONSULTANTS</b></color>
+Rob Zahn
+Jeffrey Dieterle
+Genevieve Chapin
+Stefan Paolini
+Leslie Jay
+Adam C J Klein
+Tami Swartz
+<color=#8E0303><b>IT SUPPORT</b></color>
+Arkadiusz Chimiak
+<color=#8E0303><b>TRAILERS</b></color>
+Kuba Sobek (Radikal Studio)
+Mateusz Kosela
+Sylwia Gaweł
+<color=#8E0303><b>QA</b></color>
+Krzysztof Szczudłowski
+Maciej Krzemień
+Kacper Paluchowski-Czuraj
+Adam Dobrogojski
+<color=#8E0303><b>BUSINESS DEVELOPMENT</b></color>
+Jacek Głowacki
+<color=#8E0303><b>PR & MARKETING</b></color>
+Marcin Kaleta
+Ola Sondej
+Benjamin Doussot
+Agnieszka Szóstak (PR Outreach)
+Diana Biszczanik (PR Outreach)
+Alicja Krzesz
+<color=#8E0303><b>MARKETING ARTIST</b></color>
+Mateusz Kosela
+<color=#8E0303><b>ADMINISTRATION</b></color>
+Dominika Mielcarek
+Justyna Lenart
+<color=#8E0303><b>LEGAL ASSISTANCE</b></color>
+Beata Kapała
+<color=#8E0303><b>EU FUNDS SPECIALISTS</b></color>
+Katarzyna Cieszyńska
+Krzysztof Musiał
+<color=#8E0303><b>PROOFREADING</b></color>
+Roboto Translation
+<color=#8E0303><b>CEO</b></color>
+Michał Mielcarek
+<color=#8E0303><b>SPECIAL THANKS</b></color>
+Daniel Grigorov
+Karim Muammar
+Aleksandra Kamecka
+Robert Przybylski
+Piotr Gnyp
+Piotr Babieno
+Mark Rein-Hagen
+Justin Achilli
+Natalie Roers
+Tobias Sjögren
+Paweł Turaczyk
+Konrad Gadzina
+Beata Niżańska
+Piotr Rusewicz
+Artur Siatka
+<color=#8E0303><b>Japanese localization</b></color>
+<color=#8E0303><b>DMM GAMES　(EXNOA LLC)</b></color>
+<color=#8E0303><b>BIZDEV MANAGER</b></color>
+Shigenori Kawashima
+<color=#8E0303><b>LOCALIZATION PRODUCER</b></color>
+Wong Adrian
+<color=#8E0303><b>LOCALIZATION DIRECTOR</b></color>
+Iwakiri Yusuke
+<color=#8E0303><b>WEB DIRECTOR</b></color>
+Meiko Takagi
+Kayo Kanamori
+<color=#8E0303><b>WEB DESIGNER</b></color>
+Natsumi Shitaeda
+<color=#8E0303><b>GRAPHIC DESIGNER</b></color>
+Shun Ueno
+<color=#8E0303><b>PR TEAM</b></color>
+Maki Nishimura
+Risa Sato
+Hisayoshi Kawahara
+<color=#8E0303><b>LOCALIZATION SUPPORT</b></color>
+Makoto Waseda
+Hiroyuki Takashima
+<color=#8E0303><b>Japanese localization by KINSHA Co., Ltd.</b></color>
+<color=#8E0303><b>DIRECTOR</b></color>
+Shunsuke Takagi
+<color=#8E0303><b>TRANSLATOR</b></color>
+Hitomi Yamamura
+Jiro Tominaga
+Nana Itoh
+Rie Ihara
+Thor Razing
+Yuta Kurosawa
+<color=#8E0303><b>FRENCH TRANSLATION</b></color>
+<color=#8E0303><b>TRANSLATOR</b></color>
+Doussot Benjamin
+<color=#8E0303><b>SPECIAL THANKS</b></color>
+Cassi, thanks for your insight into Vampire lore
+and for my first Vampire RP. Elwenne hugs you too, Dr Cross!
+Un grand merci à Lydia Vacari pour son aide précieuse,
+support and our great Vampire chats! :)
+<color=#8E0303><b>PORTUGUESE TRANSLATION (BR)</b></color>
+<color=#8E0303><b>EXECUTIVE PRODUCER</b></color>
+Mário Di Poi
+<color=#8E0303><b>LINE PRODUCER</b></color>
+Ana Carolina Souza
+<color=#8E0303><b>LEAD TRANSLATOR</b></color>
+Gui Tensol
+<color=#8E0303><b>PROOFREADING</b></color>
+Gui Tensol
+Ana Carolina Souza
+<color=#8E0303><b>REVISION</b></color>
+Erez Milgron
+<color=#8E0303><b>ADDITIONAL TRANSLATORS</b></color>
+Ina Stein de Amarante
+Artur Andrade
+<color=#8E0303><b>SPECIAL THANKS</b></color>
+To the Brazilian Vampire: The Masquerade community
+for the amazing support!
+<color=#8E0303><b>RUSSIAN LOCALIZATION</b></color>
+Nikolay Ershov (@freedomcry)
+Sasha Kudryavtsev (@sashakirlee)
+Olha Vasina (@doslidnytsia)
+Kat Kazak (@EvraKnight)
+Vladislav Grishchenko (@TheGrishch)
+<color=#8E0303><b>ITALIAN TRANSLATION</b></color>
+Mattia La Rocca
+<color=#8E0303><b>SPANISH TRANSLATION</b></color>
+Alberto Aniorte R.
+<color=#8E0303><b>GERMAN TRANSLATION</b></color>
+Micha Faun
+Deborah Lohr
+<color=#8E0303><b>POLISH TRANSLATION</b></color>
+Tomasz Warchoł
+<color=#8E0303><b>SPECIAL THANKS</b></color>
+Micha:
+Thanks to Big E and Little Owl
+Deborah:
+Love to my partner and dog for their endless support
+<color=#8E0303><b>WORLD OF DARKNESS TEAM</b></color>
+Sean Greaney - Brand Manager
+Karim Muammar - Brand Editor
+Jason Carl - Brand Marketing Manager
+Tomas Arfert - Art Director
+<color=#8E0303><b>VAMPIRE ICONOGRAPHY</b></color>
+Tomas Arfert
+Chris Elliott
+<color=#8E0303><b>POWERED BY</b></color>
+FMOD © 2019 Firelight Technologies Pty Ltd
+DIALOGUE SYSTEM FOR UNITY © Pixel Crushers
+<color=#8E0303><b>THANK YOU FOR PLAYING</b></color>

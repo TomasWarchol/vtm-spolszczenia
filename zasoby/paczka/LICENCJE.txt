@@ -1,0 +1,29 @@
+﻿LICENCJE KOMPONENTÓW ZAWARTYCH W PACZCE
+======================================
+
+Spolszczenie i instalator
+  Kod instalatora: licencja MIT.
+  Tekst tłumaczenia: CC BY-NC-SA 4.0 (użytek niekomercyjny, z podaniem autora).
+  Źródła: https://github.com/TomasWarchol/vtm-spolszczenia
+
+AssetsTools.NET (nesrak1) - licencja MIT
+  https://github.com/nesrak1/AssetsTools.NET
+  Plik classdata.tpk pochodzi z projektu UABEA (nesrak1), licencja MIT.
+
+Mono.Cecil (Jb Evain) - licencja MIT
+  https://github.com/jbevain/cecil
+
+.NET Runtime (Microsoft) - licencja MIT, wbudowany w plik instalatora.
+  https://github.com/dotnet/runtime
+
+Tylko paczka Reckoning of New York:
+
+BepInEx 6.0.0-be.697 (IL2CPP) - licencja LGPL-2.1
+  https://github.com/BepInEx/BepInEx
+  Dołączony bez zmian (plugin/BepInEx_IL2CPP.zip); kod źródłowy pod adresem powyżej.
+
+Czcionka Vollkorn (Friedrich Althausen) - SIL Open Font License 1.1
+  Pełny tekst licencji: dane/fonts/OFL.txt
+
+"Vampire: The Masquerade" i powiązane znaki należą do Paradox Interactive AB.
+Ten projekt nie jest z nimi związany.

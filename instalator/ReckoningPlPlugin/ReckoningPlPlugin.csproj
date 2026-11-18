@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>ReckoningPlPlugin</AssemblyName>
+    <RestoreAdditionalProjectSources></RestoreAdditionalProjectSources>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GameDir>E:\SteamLibrary\steamapps\common\Vampire The Masquerade - Reckoning of New York</GameDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="0Harmony"><HintPath>$(GameDir)\BepInEx\core\0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="BepInEx.Core"><HintPath>$(GameDir)\BepInEx\core\BepInEx.Core.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="BepInEx.Unity.IL2CPP"><HintPath>$(GameDir)\BepInEx\core\BepInEx.Unity.IL2CPP.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="BepInEx.Unity.Common"><HintPath>$(GameDir)\BepInEx\core\BepInEx.Unity.Common.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2CppInterop.Runtime"><HintPath>$(GameDir)\BepInEx\core\Il2CppInterop.Runtime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2CppInterop.Common"><HintPath>$(GameDir)\BepInEx\core\Il2CppInterop.Common.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2Cppmscorlib"><HintPath>$(GameDir)\BepInEx\interop\Il2Cppmscorlib.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(GameDir)\BepInEx\interop\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="DrawDistance.Localization.Runtime"><HintPath>$(GameDir)\BepInEx\interop\DrawDistance.Localization.Runtime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="DrawDistance.Localization.Runtime.I2Localization"><HintPath>$(GameDir)\BepInEx\interop\DrawDistance.Localization.Runtime.I2Localization.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="InterIllusion.I2Localization"><HintPath>$(GameDir)\BepInEx\interop\InterIllusion.I2Localization.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="DrawDistance.GameInstance.Runtime"><HintPath>$(GameDir)\BepInEx\interop\DrawDistance.GameInstance.Runtime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="DrawDistance.DependencyInjection.Runtime"><HintPath>$(GameDir)\BepInEx\interop\DrawDistance.DependencyInjection.Runtime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="DrawDistance.Collections.Runtime"><HintPath>$(GameDir)\BepInEx\interop\DrawDistance.Collections.Runtime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="DrawDistance.ObjectContext.Runtime"><HintPath>$(GameDir)\BepInEx\interop\DrawDistance.ObjectContext.Runtime.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+
+</Project>

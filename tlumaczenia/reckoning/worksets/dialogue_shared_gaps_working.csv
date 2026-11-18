@@ -1,0 +1,16 @@
+﻿TrackCode,TrackName,Clan,Night,SceneKey,LineKey,Term,SpeakerKey,Speaker,Polish,QAStatus,TerminologyStatus,Notes
+,,,,,,,,,,,,
+,,,,BEAST_ENDING,LINE-:31,Dialogue/BEAST_ENDING/LINE-:31,ActorsDatabase/Actor_Narrator,NARRATOR,,todo,,"WSPOLNE - sprawdzic rodzaj, patrz GLOSARIUSZ_MASTER.md par.7"
+,,,,,,,,,,,,
+,,,,FALSE_ENDING,LINE-:14,Dialogue/FALSE_ENDING/LINE-:14,ActorsDatabase/Actor_Narrator,NARRATOR,,todo,,"WSPOLNE - sprawdzic rodzaj, patrz GLOSARIUSZ_MASTER.md par.7"
+,,,,,,,,,,,,
+FO,Shared,,,FO_1_CLUB,LINE-:30,Dialogue/FO_1_CLUB/LINE-:30,ActorsDatabase/Actor_Narrator,NARRATOR,,todo,,"WSPOLNE - sprawdzic rodzaj, patrz GLOSARIUSZ_MASTER.md par.7"
+,,,,,,,,,,,,
+FO,Shared,,,FO_2_TIKTOKER,LINE-:15,Dialogue/FO_2_TIKTOKER/LINE-:15,ActorsDatabase/Actor_Narrator,NARRATOR,,todo,,"WSPOLNE - sprawdzic rodzaj, patrz GLOSARIUSZ_MASTER.md par.7"
+,,,,,,,,,,,,
+FO,Shared,,,FO_4_SKYLARSTASH,LINE-:29,Dialogue/FO_4_SKYLARSTASH/LINE-:29,ActorsDatabase/Kali1,Kali,,todo,,"WSPOLNE - sprawdzic rodzaj, patrz GLOSARIUSZ_MASTER.md par.7"
+,,,,,,,,,,,,
+,,,,HUNTED_ENDING,LINE-1,Dialogue/HUNTED_ENDING/LINE-1,ActorsDatabase/Actor_Narrator,NARRATOR,,todo,,"WSPOLNE - sprawdzic rodzaj, patrz GLOSARIUSZ_MASTER.md par.7"
+,,,,,,,,,,,,
+,,,,HUNTED_ENDING,LINE-2,Dialogue/HUNTED_ENDING/LINE-2,ActorsDatabase/Actor_Narrator,NARRATOR,,todo,,"WSPOLNE - sprawdzic rodzaj, patrz GLOSARIUSZ_MASTER.md par.7"
+,,,,,,,,,,,,

@@ -1,0 +1,41 @@
+﻿SPOLSZCZENIE - VAMPIRE: THE MASQUERADE - RECKONING OF NEW YORK
+=====================================================================
+
+INSTALACJA
+----------
+1. Rozpakuj CAŁE archiwum ZIP (prawy przycisk -> "Wyodrębnij wszystkie").
+   Folder możesz zostawić gdziekolwiek, np. w Pobranych albo w katalogu gry.
+2. Uruchom "Zainstaluj spolszczenie.exe".
+3. Poczekaj na napis GOTOWE.
+4. Włącz grę i w ustawieniach wybierz język "Polski".
+
+Instalator sam znajdzie grę (Steam, GOG, katalog obok). Jeśli jej nie znajdzie,
+poprosi, żebyś przeciągnął do jego okna plik "VtM Reckoning of New York.exe".
+
+PIERWSZE URUCHOMIENIE GRY po instalacji trwa dłużej (do około minuty
+czarnego ekranu) - BepInEx przygotowuje wtedy jednorazowo swoje pliki.
+Kolejne starty są normalne.
+
+Windows pokazuje "System Windows ochronił ten komputer"?
+Kliknij "Więcej informacji", potem "Uruchom mimo to".
+
+
+AKTUALIZACJA GRY / "SPRAWDŹ SPÓJNOŚĆ PLIKÓW" W STEAMIE
+------------------------------------------------------
+Steam przywraca wtedy oryginalne pliki i gra wraca do angielskiego.
+Po prostu uruchom instalator jeszcze raz.
+
+
+ODINSTALOWANIE
+--------------
+Uruchom "Odinstaluj spolszczenie.bat". Gra wróci do wersji oryginalnej.
+
+
+PROBLEMY
+--------
+Każde uruchomienie zapisuje przebieg do pliku "instalator-log.txt" w tym
+folderze. Zgłaszając problem, dołącz ten plik:
+https://github.com/TomasWarchol/vtm-spolszczenia/issues
+
+To nieoficjalne, fanowskie tłumaczenie. Wymaga legalnej kopii gry.
+Licencje komponentów zewnętrznych: LICENCJE.txt

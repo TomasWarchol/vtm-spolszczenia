@@ -1,0 +1,3 @@
+# Bez konwersji koncow linii: teksty tlumaczen (takze wieloliniowe kwestie) maja
+# trafic do gry bajt w bajt tak, jak sa zapisane.
+* -text

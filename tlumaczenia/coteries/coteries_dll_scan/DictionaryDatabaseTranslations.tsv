@@ -1,0 +1,123 @@
+﻿Key	Polish
+DIC_THEBEAST_TITLE	Bestia
+DIC_THEBEAST_DESC	Bezkresna otchłań dzikości i Głodu, zawsze tuż pod powierzchnią, błagająca, by stracić kontrolę. Każdy wampir ją ma, u jednych gorszą niż u innych, i potrafi ona przybierać rozmaite oblicza. Trudno powiedzieć, co stałoby się po poddaniu temu impulsowi, ale raczej nie skończyłoby się to dobrze.
+DIC_BLOODLINE_TITLE	Linia Krwi
+DIC_BLOODLINE_DESC	Wampirze dziedzictwo. Zobacz także: klan.
+DIC_THECAMARILLA_TITLE	Camarilla
+DIC_THECAMARILLA_DESC	Miejscowe grube ryby. Największa wampirza sekta, jaką zna większość Spokrewnionych. Dobrze obchodzi się ze śmiertelnikami, a raczej gra nimi jak na skrzypcach. Manipulacyjna i sztywna w strukturze, właściwie prawie feudalna (mają nawet Księcia, bez żartów). Bardzo zależy jej na utrzymaniu Maskarady i innych tak zwanych Tradycji, co dobrze współgra z dwiema poprzednimi cechami.
+DIC_CHILDE_TITLE	Potomek
+DIC_CHILDE_DESC	Tak Stwórca nazywa swoje wampirze potomstwo, kiedy akurat daje mu popalić. Trochę jak wykończona matka, która woła dziecko pełnym imieniem. To także ulubione słowo tych, którym skończyły się argumenty i którzy chcą podkreślić swoje starszeństwo. Liczba mnoga to „potomstwo”.
+DIC_CLAN_TITLE	Klan
+DIC_CLAN_DESC	Wampirze drzewo genealogiczne, a dokładniej ci, którzy dzielą wspólną Krew. Wyobraź sobie wszystkich krewnych przy jednym stole w święta, wszystkich dzielących te same mocne i słabe strony. Jeśli rodzina jest duża, trudniej to ogarnąć, ale i tak zwykle mowa najwyżej o kilku tuzinach osób. W każdym klanie są setki Spokrewnionych, a może i więcej.
+DIC_COTERIE_TITLE	Koteria
+DIC_COTERIE_DESC	Mały, zżyty krąg Spokrewnionych, którzy wzajemnie kryją sobie plecy i mają coś wspólnego: hobby, zainteresowania, wspólne lokum, pragnienie ABSOLUTNEJ WŁADZY, cokolwiek.
+DIC_THEEMBRACE_TITLE	Przeistoczenie
+DIC_THEEMBRACE_DESC	Tak wampir robi ze swojej ludzkiej ofiary kolejnego Spokrewnionego, z dowolnego powodu. Jak ze wszystkim, szczegóły są trochę bardziej makabryczne niż te wszystkie romantyczne obrazki, które Hollywood latami wciskało ludziom do gardeł. No chyba że pełne wykrwawienie i zastąpienie wszystkich twoich życiowych płynów cudzymi brzmi dla ciebie romantycznie.
+DIC_FLEDGLING_TITLE	Żółtodziób
+DIC_FLEDGLING_DESC	Wampirze niemowlę, czyli ktoś tak nowy i tak mało ogarniający, że wciąż potrzebuje ochrony swojego Stwórcy. Taki etap zwykle kończy się gwałtownie, gdy ta ochrona znika i trzeba uczyć się wszystkiego samemu. Większość tych lekcji nie należy do przyjemnych.
+DIC_THEHUNGER_TITLE	Głód
+DIC_THEHUNGER_DESC	Wampirza potrzeba żerowania. Przygłusza wszystkie inne potrzeby, a próby jej ignorowania to ponoć najprostszy sposób, żeby przygotować Bestię, mrocznego i wiecznie wygłodniałego pasażera towarzyszącego każdemu wampirzemu nie-życiu, do wrogiego przejęcia.
+DIC_VITAE_TITLE	Vitae
+DIC_VITAE_DESC	Starożytne określenie Krwi. Dziś rzadko spotykane poza zakurzonymi podręcznikami i napuszonymi przemówieniami Camarilli.
+DIC_FINALDEATH_TITLE	Ostateczna Śmierć
+DIC_FINALDEATH_DESC	Śmierć śmiertelników definiuje się jako „całkowite ustanie wszelkich czynności biologicznych”. Ale Spokrewnieni, będąc nieumarłymi, przechodzą dwa momenty umierania: pierwszy, gdy kończy się ich śmiertelne życie, i drugi, ostateczny, gdy naprawdę przestają „istnieć”. Zwykle wiąże się to z gwałtownym rozkładem ciała, aż po rozsypanie się w pył, jeśli jest się wystarczająco starym... Jakby czas wreszcie cię dogonił.
+DIC_PRINCE_TITLE	Książę
+DIC_PRINCE_DESC	Najwyższa instancja w konkretnej Domenie, zazwyczaj w mieście. To ci Spokrewnieni, z którymi lepiej nie zadzierać, bo zdobyli i utrzymali swoją pozycję mimo wszystkich rywali. „Książę” to wśród Spokrewnionych tytuł neutralny płciowo, dlatego nowojorska gruba ryba, Hellene Panhard, też tak siebie nazywa.
+DIC_SIRE_TITLE	Stwórca
+DIC_SIRE_DESC	Ten lub ta, którzy robią z człowieka krwiopijcę. Wampirzy odpowiednik „rodzica”. W historii Coteries tę rolę pełni Caren.
+DIC_ANTEDILUVIANS_TITLE	Przedpotopowi
+DIC_ANTEDILUVIANS_DESC	Praprzodkowie wszystkich Spokrewnionych należących do trzynastu klanów Spokrewnionych. Ci wredni skurwiele z trzeciej generacji stworzyli świat takim, jaki znamy, i mówi się, że część cech naszej Krwi pochodzi właśnie od nich. Łatwo zrzucić na nich winę za całe to przeklęte dziedzictwo, ale lepiej nie zakładać, że to tylko mit.
+DIC_THEANARCHMOVEMENT_TITLE	Ruch Anarchistów
+DIC_THEANARCHMOVEMENT_DESC	Luźno zorganizowana sekta politycznych outsiderów sprzeciwiających się nowoczesnemu porządkowi zdominowanemu przez Camarillę. Chcą położyć kres tyranii starszych, ale z tego, co widać w NYC, po prostu zamienili jedną hierarchię na drugą, tylko mniej wyraźnie zarysowaną.
+DIC_AUTARKIS_TITLE	Autarkis
+DIC_AUTARKIS_DESC	„Wilki gamma” społeczeństwa Spokrewnionych. Odcinają się od naszych gierek albo dlatego, że tak chcą, albo dlatego, że nie mają zielonego pojęcia, co się w ogóle odpierdala. Nie są koniecznie związani z Ruchem Anarchistów, choć część Camarilli ma wyjebane na takie rozróżnienia.
+DIC_BLOODBOND_TITLE	Więź Krwi
+DIC_BLOODBOND_DESC	Wampirza wersja więzi oksytocynowej, tylko jakieś milion razy silniejsza niż ta, którą śmiertelnicy przeżywają wobec przyjaciół czy partnerów, z dodatkową szczyptą wampirzego mistycyzmu. Taka więź może powstać między Spokrewnionym a śmiertelnikiem albo między dwoma wampirami. Odbiorca musi trzykrotnie napić się Krwi Spokrewnionego bezpośrednio z żyły, co wywołuje euforię i obsesję. Kolejne łyki od dawcy przedłużają to przywiązanie.
+DIC_BLOODHUNT_TITLE	Krwawe Łowy
+DIC_BLOODHUNT_DESC	Kara skazująca Spokrewnionego na Ostateczną Śmierć z kłów jego pobratymców. Kodeks Spokrewnionych i system karania wykroczeń opiera się zasadniczo na prawie odwetu.
+DIC_CAINE_TITLE	Kain
+DIC_CAINE_DESC	Patriarcha wszystkich Spokrewnionych, jeśli wierzyć legendom. Niektórzy Spokrewnieni nadal nazywają siebie kainitami, członkami rasy Kaina. Jak dotąd nie ma żadnego konkretnego dowodu, że był realną postacią historyczną, a sądząc po tym, co mówią starsi krwiopijcy, oni też takiego nie widzieli. Mimo to trudno całkiem wykluczyć, że jednak istniał.
+DIC_CHANTRY_TITLE	Fundacja
+DIC_CHANTRY_DESC	Miejsce, w którym przesiadują Tremere. Coś między biblioteką okultystyczną, laboratorium a twierdzą czarnoksiężników: stosy starych ksiąg i dymiące kolby.
+DIC_DIABLERIE_TITLE	Diablerie
+DIC_DIABLERIE_DESC	Wampirzy kanibalizm. Dzieją się różne chore rzeczy, kiedy Spokrewniony wysysa Krew innego Spokrewnionego aż do Ostatecznej Śmierci. Ta praktyka jest powszechnie znienawidzona, ale mówi się, że w ten sposób wampir może wchłonąć najistotniejsze cechy drugiego. To także jeden ze sposobów na zwiększenie własnych mocy przez zagęszczenie Krwi, jeśli wypijesz kogoś starszego od siebie. Kuszące, ale jednocześnie potężnie obciążające w oczach społeczeństwa, które bardzo chce uchodzić za cywilizowane.
+DIC_DOMAIN_TITLE	Domena
+DIC_DOMAIN_DESC	Obszar, nad którym wampir rzekomo sprawuje kontrolę. Na najwyższym poziomie może to oznaczać całe miasto, czyli jurysdykcję Księcia. Zwykle Książęta pozwalają, by wewnątrz ich granic pojawiały się mniejsze „Domeny wasalne”, albo dzielą własne włości między lojalnych sług, jeśli im się to opłaca. Tyle że trudno mówić o domenie, jeśli nie umie się jej wyegzekwować. Bez tego nawet oficjalne roszczenia znaczą niewiele.
+DIC_ELDER_TITLE	Starszy
+DIC_ELDER_DESC	Kilka stuleci nie-życia i osiąga się ten wielki kamień milowy w karierze Spokrewnionych. Za Starszego uznaje się dopiero tego, kto przeżył swoich pobratymców o mniej więcej dwieście lat. Do tego czasu zdąży poznać zasady wielkiej meta-gry Jyhadu, ogromnej ukrytej wojny toczonej od wieków między pradawnymi nieumarłymi. Starsi są mistrzami szachownicy, a cała reszta to tylko pionki.
+DIC_ELYSIUM_TITLE	Elizjum
+DIC_ELYSIUM_DESC	Sąd dla Spokrewnionych, albo wyznaczone spokojne miejsce, do którego można się udać po rozstrzygnięcie sporów. Często „ukryte na widoku” w ważnych budynkach publicznych używanych także przez śmiertelników, takich jak muzea, galerie sztuki czy urzędy. NYC jest pod tym względem całkiem typowe, bo obecne Elizjum mieści się w galerii w Queens zwanej The Art Hole.
+DIC_GENERATION_TITLE	Pokolenie
+DIC_GENERATION_DESC	Liczba potomków dzielących Spokrewnionego od Kaina, mitycznego pierwotnego twórcy naszego gatunku. Im mniej kroków po drodze, tym większa moc Spokrewnionego, ale tym cięższa także jego klątwa i Głód.
+DIC_GHOUL_TITLE	Ghul
+DIC_GHOUL_DESC	To dostajesz, kiedy podajesz śmiertelnikowi swoją wampirzą Krew, nie spuszczając mu wcześniej jego własnej. Podwładnego. Lizusa. Niewolnika. Nie wszystkie klany przepadają za używaniem ghuli, a część Spokrewnionych uważa sam pomysł za poniżej swojej godności.
+DIC_HAVEN_TITLE	Schronienie
+DIC_HAVEN_DESC	Gdzieś przecież trzeba chować się przed słońcem. Schronieniem może być własne mieszkanie, lokal koterii albo dobrze ukryta kryjówka. Najważniejsze, żeby nikt nie trafił tam przypadkiem, gdy śpisz.
+DIC_KINDRED_TITLE	Spokrewnieni
+DIC_KINDRED_DESC	Określenie wspólnotowe używane między wampirami. Ponoć powstało po jakimś powstaniu Anarchistów, ale Camarilla niespecjalnie lubi o tym wspominać.
+DIC_KINE_TITLE	Śmiertelnicy
+DIC_KINE_DESC	Pogardliwe określenie śmiertelników używane przez Spokrewnionych; bierze się z zestawienia „Spokrewnieni i śmiertelnicy”. Wystarczy pamiętać, że chodzi o traktowanie ludzi jak bydło, i obraz robi się dość jasny.
+DIC_THEKISS_TITLE	Pocałunek
+DIC_THEKISS_DESC	Eleganckie, romantyczne słowo na porządny, głęboki łyk śmiertelniczej Krwi. Ofiary zwykle czerpią z tego prawie tyle samo przyjemności co karmiący się, choć nie w ten sam sposób. Dla wampira to po prostu pokarm i zaspokojenie głęboko zakorzenionej potrzeby. Większość ludzi po czymś takim kończy oszołomiona, ale szczęśliwa.
+DIC_LICK_TITLE	Pijawka
+DIC_LICK_DESC	Anarchiści używają tego nieformalnego określenia zamiast „Spokrewnieni”. Camarilla uważa je za wulgarne, więc w Elizjum raczej się go nie słyszy.
+DIC_LINEAGE_TITLE	Rodowód
+DIC_LINEAGE_DESC	Wampirza linia Krwi; stwórca Spokrewnionego, stwórca jego stwórcy i tak dalej. Termin archaiczny.
+DIC_THEMASQUERADE_TITLE	Maskarada
+DIC_THEMASQUERADE_DESC	Systemowy kult tajemnicy stworzony przez Spokrewnionych po to, by ukryć nasz świat przed ludzkością i w ten sposób nas chronić. W praktyce Maskarada to tarcza chroniąca nas przed ludzkim strachem i ignorancją. Bez złudzeń: gdyby ogromna większość ludzi dowiedziała się, że istniejemy, wytępiliby nas do nogi.
+DIC_METHUSELAH_TITLE	Matuzalem
+DIC_METHUSELAH_DESC	Wampir, który istnieje od tysiąca lat lub dłużej; Starszy, który nie uczestniczy już w życiu społeczności Spokrewnionych. Plotka głosi, że Matuzalemy wywodzą się z czwartego i piątego Pokolenia.
+DIC_NEONATE_TITLE	Neonata
+DIC_NEONATE_DESC	„Nastolatek” w terminach Spokrewnionych. Wie więcej niż żółtodziób, ale nadal jest stosunkowo świeżo po Przeistoczeniu. Zanim wyrośnie się z tej etykietki, zwykle mija jeszcze parę dekad.
+DIC_RETAINER_TITLE	Sługus
+DIC_RETAINER_DESC	Ludzki pomagier. Spokrewnieni lubią trzymać takich kilka sztuk pod ręką do brudnej roboty. Czasami bardziej przypomina to lobbystę naciskającego polityka, zwłaszcza jeśli dany sługus jest kimś wpływowym.
+DIC_THESABBAT_TITLE	Sabbat
+DIC_THESABBAT_DESC	Ekstremistyczna sekta, która w pełni rozkoszuje się własną drapieżnością i nie ma zbyt wysokiego mniemania o śmiertelnikach. Powszechnie uważa się, że maczają palce w eschatologicznym konflikcie Spokrewnionych przeciw Spokrewnionym znanym jako Wojna Gehenny, a przez ostatnie dekady zostali wypchnięci z Zachodu. Mówi się, że Nowy Jork był pod kontrolą Sabbatu aż do 1999 roku. Lasombra, klan silnie z nimi niegdyś związany, od tamtej pory przeszedł na stronę Camarilli.
+DIC_THESECONDINQUISITION_TITLE	Druga Inkwizycja
+DIC_THESECONDINQUISITION_DESC	Filozofia wojny z terroryzmem zastosowana wobec nas, Spokrewnionych. Gdzieś po drodze jacyś skurwiele z DEEP STATE uznali, że najlepszym sposobem poradzenia sobie z istnieniem Spokrewnionych jest traktowanie nas jak terrorystów. Tyle że agenci prowadzący te operacje często sami nie mają pojęcia, co się właściwie dzieje, bo współpraca między agencjami stworzona do polowania na nas nie mówi nikomu nic, jeśli nie musi. Wśród Spokrewnionych termin ten najczęściej skraca się do „SI”.
+DIC_SECT_TITLE	Sekta
+DIC_SECT_DESC	Grupa Spokrewnionych związanych nie rodem, lecz ideologią. Dwa najbardziej znane przykłady to Anarchiści i Camarilla. Nic dziwnego, że te dwie grupy stoją naprzeciw siebie i z każdym rokiem oddalają się od siebie coraz bardziej.
+DIC_VESSEL_TITLE	Żywiciel
+DIC_VESSEL_DESC	Uprzejmy slang na źródło Krwi. Zwykle chodzi o coś dwunożnego.
+DIC_WHELP_TITLE	Smarkacz
+DIC_WHELP_DESC	Niewiele różni się od archaicznego ludzkiego użycia. „Smarkacz” to sposób, w jaki zwracasz się do dzieciaka, kiedy akurat daje ciała. Qadir uwielbia używać tego słowa, żeby od czasu do czasu sprowadzać innych do parteru.
+DIC_COURT_TITLE	Dwór
+DIC_COURT_DESC	Hierarchia władzy Spokrewnionych. W zasadzie feudalizm pod inną nazwą. Na szczycie stoi Książę. Pod nim są Primogeni i Szeryf, który również odpowiada przed Księciem. I tak dalej. Sprawy rozpatruje się w tajnych sanktuariach zwanych Elizjami. Uwaga: ta struktura działa na poziomie miasta; wyżej organizacja Camarilli staje się absurdalnie bizantyjska.
+DIC_SHERIFF_TITLE	Szeryf
+DIC_SHERIFF_DESC	Mianowany funkcjonariusz egzekwujący edykty Księcia i, jeśli Qadir jest jakąkolwiek miarą, kompletny kij w dupie. Szeryf tropi zdrajców i łamiących Tradycje. Zazwyczaj tylko najpoważniejsi winowajcy są pojmani i odstawiani z powrotem, by stanąć przed zgromadzonym Dworem. W lżejszych sprawach Szeryf sam jest sędzią, ławą przysięgłych i katem.
+DIC_THEPRIMOGENCOUNCIL_TITLE	Rada Primogenów
+DIC_THEPRIMOGENCOUNCIL_DESC	Doradcy Księcia, zwykle starsi, choć w NYC w większości raczej młodsi, tak zwani Ancillae, którzy reprezentują interesy miejscowych Spokrewnionych. Tradycyjnie każdy ważniejszy klan, frakcja albo sekta dostaje miejsce w radzie. Ten układ naturalnie faworyzuje Camarillę, choć każdy może zgłaszać skargi Primogenowi spoza własnego klanu. Istnieje jeszcze kilka innych zasad określających, kto może zostać Primogenem, ale w ostatnich dekadach stare schematy zmieniały się błyskawicznie. Na poziomie lokalnym Książę Panhard często zasięga rady Rady, ale nie jest tajemnicą, że używa Primogenów głównie do przyklepywania decyzji, które podjęła już wcześniej.
+DIC_THETRADITIONS_TITLE	Tradycje
+DIC_THETRADITIONS_DESC	Sześć Tradycji stanowi fundament współczesnego prawa Spokrewnionych. Pierwsza Tradycja to Maskarada („Nie ujawnisz swojej prawdziwej natury”) — nie pozwól nikomu odkryć, że jesteś Spokrewnionym. Uznawana za najważniejszą z całej paczki, ale... bardzo często interpretuje się ją dość luźno. Druga Tradycja to Domena („Twoja Domena jest twoją własną sprawą. Wszyscy inni są ci winni szacunek na jej terenie”) — własna Domena to przywilej nielicznych, więc większości Spokrewnionych ta zasada dotyczy głównie w teorii. Trzecia Tradycja to Potomstwo („Stworzysz innego tylko za pozwoleniem swego starszego”) — w gruncie rzeczy antykoncepcja, tylko dla Spokrewnionych: żadnych nowych krwiopijców, dopóki ktoś, zwykle Książę, się na to nie zgodzi. Czwarta Tradycja to Odpowiedzialność („Ci, których stworzysz, są twoimi dziećmi (...) Ich grzechy są twoim brzemieniem”) — jeśli potomek spektakularnie coś spieprzy, Stwórca teoretycznie powinien ponieść konsekwencje. Piąta Tradycja to Gościnność („Szanuj Domenę drugiego (...) Bez słowa przyjęcia jesteś niczym”) — w NYC rozumie się to zwykle jako „nie poluj na cudzym terenie”, ale w mieście liczącym ponad osiem milionów śmiertelników egzekwowanie tej zasady jest raczej luźne. Szósta Tradycja dotyczy Zniszczenia („Nie wolno ci niszczyć innego swego rodzaju. Prawo zniszczenia należy wyłącznie do twego starszego”) — nie można zabić Spokrewnionego, dopóki Książę nie da zielonego światła. Jako Szeryf Qadir takie przyzwolenie ma wpisane w stanowisko.
+DIC_HARPY_TITLE	Harpia
+DIC_HARPY_DESC	Wybitny mistrz plotek wśród Spokrewnionych. Często handluje swoją „wiedzą” za przysługi albo polityczny zysk. Choć „Harpia” zaczęła jako obelga, niektórzy przejęli ten termin i noszą go jak odznakę dumy. W końcu kto nie potrzebuje znajomej, która ma haki na wszystkich?
+DIC_REGENT_TITLE	Regent
+DIC_REGENT_DESC	„Dyrektorzy” szkolnych placówek Tremere, znanych też jako fundacje. Każda fundacja ma regenta, który nadzoruje edukację wszystkich Tremere przebywających w środku. Regent może też zasiadać w Radzie Primogenów i brać aktywny udział w strategicznej obronie klanu.
+DIC_ARCHON_TITLE	Archont
+DIC_ARCHON_DESC	Elitarni zabójcy, wojownicy, uczeni i śledczy wybierani bezpośrednio przez Justykarzy, czyli sędziów Camarilli o rzadko spotykanym globalnym zasięgu.
+DIC_SCOURGE_TITLE	Czyściciel
+DIC_SCOURGE_DESC	Bardzo nieprzyjemna osoba, której jedynym zadaniem jest polowanie na Spokrewnienionych „urodzonych nie tak”, co lokalnie oznacza głównie cienkokrwistych. Podlega bezpośrednio Księciu.
+DIC_BARON_TITLE	Baron
+DIC_BARON_DESC	Potężny Anarchista. W zasadzie watażka. Baronami bywają często wyrośnięte pijawki, które siłą przejęły kontrolę nad budynkiem albo nawet całym kwartałem. W NYC, zwłaszcza w przypadku Douglasa Callihana, wygląda to podejrzanie podobnie do tradycyjnej formy rządów.
+DIC_THEPYRAMID_TITLE	Piramida
+DIC_THEPYRAMID_DESC	Dawna, ściśle zorganizowana hierarchia Tremere. Kiedyś opierała się na tradycyjnych Więziach Krwi, ale upadek Wiednia zostawił ją w rozsypce. Od tamtej pory ich Krew utraciła zdolność tworzenia tych więzi, co sprawiło, że każdy czarnoksiężnik z wielkim planem zaczął drapać się po władzę.
+DIC_THECOUNCILOFSEVEN_TITLE	Rada Siedmiu
+DIC_THECOUNCILOFSEVEN_DESC	Siedmiu najstarszych i najwyżej postawionych aktywnych członków Piramidy klanu Tremere.
+DIC_THEIVORYTOWER_TITLE	Wieża z Kości Słoniowej
+DIC_THEIVORYTOWER_DESC	Inna nazwa Camarilli, zwykle używana w mniej oficjalnym, a czasem pogardliwym kontekście.
+DIC_CLANBRUJAH_TITLE	Klan Brujah
+DIC_CLANBRUJAH_DESC	Klan Brujah składa się z rewolucjonistów, kontrarian, uciśnionych i wywłaszczonych. Od zawsze przeistaczali tych, którzy szli pod prąd: od punków, przez członków gangów, po zawodowych bombiarzy. To jednak nie znaczy, że klan wyznaje jedną konkretną ideologię. Jak większość organizacji żerujących na surowych emocjach młodych i wykluczonych, zaangażowanie Brujahów w ideały osób, które przeistaczają, zwykle kończy się na powierzchni. Żółtodzioby przeistoczone do walki i protestu nazywa się często Rebeliantami, Punkami albo Motłochem.
+DIC_CLANGANGREL_TITLE	Klan Gangrel
+DIC_CLANGANGREL_DESC	Klan Gangrel tworzą ci, którzy wypadli przez szczeliny społeczeństwa. Za dom uznają najokrutniejsze dzielnice i są z tego dumni. Trzymają niewiele domen i nie słuchają żadnego Księcia. Gangrele przeistaczają ludzi, którzy przelewali Krew i sami ją tracili, którzy przetrwali najgorsze warunki, walczyli z potwornymi przeciwnościami i mimo wszystko wyszli na swoje: przywódców więziennych gangów, włóczęgów i innych śmiertelników, którzy widzieli najciemniejsze strony tego świata. Podobno czasem trafia się taki, który wyłamuje się z tego schematu i zamiast tego goni za wiedzą albo wpływami. Wśród Gangreli szacunek znaczy wszystko i zawsze trzeba na niego zasłużyć. Mówi się o nich Wilki, Dzikusy i Banici; a jeśli chcesz ich wkurwić, to Zwierzęta, Przybłędy albo Swołocz.
+DIC_CLANMALKAVIAN_TITLE	Klan Malkavian
+DIC_CLANMALKAVIAN_DESC	„Klan Księżyca” zapracował sobie na opinię miejsca dla kompletnych psycholi. A jednak w szaleństwie Dzieci Malkava kryje się jakaś pokręcona logika. Ich stan wydaje się wynikać z tego, że zaglądają zbyt głęboko w sieć powiązań rządzących światem: wiedzą za dużo, widzą za dużo, czują za dużo. Krew to ich forma samoleczenia. Każdy Malkavian przechodzi załamanie psychiczne po Przeistoczeniu. Często jest to nasilenie zaburzenia albo zaburzeń, które już wcześniej istniały. Ale czasem to coś zupełnie nowego. Najlepiej opisać ich jako „niestabilnych”: nigdy nie wiadomo, kiedy Malkavian pęknie albo rzuci jakąś niespodziewanie mądrą obserwacją. Jeśli ktoś chce być miły, nazwie ich Wyroczniami, Błaznami albo Wizjonerami; jeśli nie, to Wariatami, Balastem albo Lunatykami.
+DIC_CLANNOSFERATU_TITLE	Klan Nosferatu
+DIC_CLANNOSFERATU_DESC	„Nosferatu” to nietykalni naszego świata. Trędowaci. Szczury kanałowe. Dziwadła z jarmarku. Parchy. Orloki. Przeistoczenie przez Nosferatu kończy się skrajnym oszpeceniem, paskudnym skutkiem ubocznym ich Krwi. Ich groteskowość może przypominać wady wrodzone, nowotworowe narośla albo potworne obrażenia. A jednak Nosferatu są z definicji najbardziej współczujący spośród Spokrewnionych, pewnie dlatego, że na co dzień żyją z ciągłym upokorzeniem. Żeby się wtopić, niektórzy przywołują Krew, by nosić pożyczone twarze ofiar albo znikać całkowicie. Inni robią się piekielnie dobrzy w scenografii: kostiumach, protezach i makijażu.
+DIC_CLANTOREADOR_TITLE	Klan Toreador
+DIC_CLANTOREADOR_DESC	Najbardziej artystyczny z klanów Spokrewnionych. Toreadorzy rekrutują się z klasy kreatywnej: od malarzy po twórców cyfrowych treści. Toreador może pochwalić się wieloma dawnymi i obecnymi aktorami, piosenkarzami, pisarzami, tancerzami, a nawet słynnymi pracownikami seksualnymi. Celem jest oczywiście zapełnianie klanu samą śmietanką, ale płytka obsesja na punkcie młodości i urody doprowadziła do wielu... pochopnych decyzji. Pewnie mają pod własnym dachem więcej jednorazowych cudów niż chcieliby przyznać. I masę nieznośnych diw oraz „influencerów”. Qadir jest jednym z nich, choć zaskakująco nie zdradza wielu typowych cech tego klanu, poza może tym, że zawsze wygląda nienagannie.
+DIC_CLANTREMERE_TITLE	Klan Tremere
+DIC_CLANTREMERE_DESC	Nazwani po hermetycznym magu z ósmego wieku, którego uczniowie przez krótki czas terroryzowali świat, współcześni członkowie klanu Tremere potrafią praktykować swoją wyginającą rzeczywistość magię Krwi dopiero po spożyciu świeżej Krwi. To dlatego, że dawni Tremere koncertowo spieprzyli swoją bezwzględną pogoń za nieśmiertelnością i zostali za to potępieni. Niedawno rozpadli się w wielkiej schizmie rywalizujących domów, z których każdy walczy o tytuł „prawowitego dziedzica” spuścizny swego imiennika. Całe życie kręci się tam wokół rzadkich starożytnych artefaktów. Ich przydomki to między innymi czarnoksiężnicy, hermetycy albo transgresorzy.
+DIC_CLANVENTRUE_TITLE	Klan Ventrue
+DIC_CLANVENTRUE_DESC	Prawdziwe skurwiele rodem z Wall Street. W przypadku Ventrue liczą się władza i bogactwo, nic ponad to. Historyczni przywódcy Camarilli zajmują więcej stanowisk niż jakikolwiek inny klan i raczej szybko się to nie zmieni. Wierzą przede wszystkim w rodowód. To, kogo Stwórca wybierze na potomka, może umocnić albo zniszczyć jego pozycję w klanie. Ventrue często celują w ludzi ustosunkowanych i stojących na szczycie swoich branż. Często słyszy się zarzut, że ich celem jest nic innego jak dominacja nad wszystkimi Spokrewnionymi, bez względu na koszt. Szeptane za plecami przezwiska to choćby mali lordowie, Borgiowie albo tyrani; bardziej uprzejme to błękitna Krew, patrycjusze lub watażkowie. Nic dziwnego, że Książę Panhard jest jedną z nich, być może częściowo dlatego, że jej Stwórca był Księciem aż do przedwczesnej śmierci w 1999 roku. Wielu z nich nienawidzi Lasombrów z całego serca.
+DIC_THINBLOODS_TITLE	Cienkokrwiści
+DIC_THINBLOODS_DESC	Spokrewnieni bez klanu, których Krew jest tak rozwodniona, że trudno odróżnić je od ludzi, poza nieodwracalnymi tatuażami półksiężyca wypalonymi słońcem, które w niektórych domenach muszą nosić, by zaznaczyć swój status. Cienkokrwiści są od dekad ofiarami pogromów, uprzedzeń i dyskryminacji, a mimo to ich liczba rośnie. Ich „ludzkopodobny” wygląd, połączony z zamiłowaniem do dziwnych alchemicznych numerów, pozwala im dobrze radzić sobie poza społeczeństwem Spokrewnionych. Nietolerancja i przemoc wobec cienkokrwistych są wśród Spokrewnionych tak znormalizowane, że nikogo specjalnie nie dziwią historie o ich zabijaniu albo o określaniu ich mianem zagrożenia dla Maskarady. Co zabawne, nowojorska Camarilla uznaje ich i nawet oferuje im członkostwo, ale co najwyżej w roli obywateli trzeciej kategorii, a ich przedstawiciel wśród Primogenów bywa uznawany albo za obiekt kpin, albo za policzek wymierzony reszcie rady. Mimo że podobno mają w tym mieście lepiej niż w innych domenach Camarilli, wystarczy im jeden fałszywy krok, świadomy lub nie, żeby wyrok brzmiał Ostateczna Śmierć i zapadł niemal bez chwili namysłu. Czasem mówi się o nich słabeusze albo odpady. Mniej jadowite przezwiska to młodzi, kameleony albo dzieci zmierzchu.

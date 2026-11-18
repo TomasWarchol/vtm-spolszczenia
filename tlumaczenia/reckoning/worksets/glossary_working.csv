@@ -1,0 +1,261 @@
+﻿EntryKey,NameLocKey,ShortDescriptionLocKey,LongDescriptionLocKey,PolishLabel,PolishShort,PolishLong,TermStatus,GrammarNotes,ForbiddenVariants,Notes
+,,,,,,,,,,
+Coterie,Glossary/Coterie/Label,Dialogue_0,Glossary/Coterie/Description,Koteria,,"Niewielka grupa Spokrewnionych, których łączy potrzeba wsparcia, a czasem także wspólne interesy. Często nazywana ekipą albo paczką.",review,,,
+,,,,,,,,,,
+Tremere,Glossary/Tremere/Label,-,Glossary/Tremere/Description,Tremere,,"Tajemny klan Tremere był niegdyś domem śmiertelnych magów, którzy szukali nieśmiertelności, a znaleźli jedynie nieżycie. Jako wampiry doprowadzili do perfekcji sztukę naginania własnej Krwi do swojej woli i posługują się czarami, by opanować zarówno świat śmiertelników, jak i wampirów. Ich moc czyni ich cennymi, ale mało kto ufa ich intrygom.
+
+Przydomki:
+<b>Złamany Klan, Uzurpatorzy, Czarnoksiężnicy, Hermetycy, Taumaturdzy, Przestępcy, Magowie Krwi</b>",review,,,
+,,,,,,,,,,
+Tzimisce,Glossary/Tzimisce/Label,-,Glossary/Tzimisce/Description,Tzimisce,,"Dla Tzimisce liczy się wyłącznie posiadanie. Dążą do tego, by zdominować i posiąść przedmiot swojej zaborczości, strzegąc go zazdrośnie niczym smok - ich imiennik - własnego skarbu. Pod chciwe szpony Smoka może trafić wszystko: ziemia, ludzie, kulty, korporacje czy gangi. To nieustępliwe pragnienie obejmuje również ich własne ciała, które często przekształcają w formy nieskazitelne, ohydne albo zupełnie obce - tym lepiej, by pokazać absolutną władzę nad wszystkim, co do nich należy.
+
+Przydomki:
+<b>Smoki, Stary Klan, Wojewodowie, Stokerzy</b>",review,,,
+,,,,,,,,,,
+Ventrue,Glossary/Ventrue/Label,,Glossary/Ventrue/Description,Ventrue,,"Ventrue nie bez powodu nazywa się Klanem Królów. Starannie dobierając potomstwo spośród śmiertelników obeznanych z władzą, majątkiem i wpływami, uważają się za arystokrację wampirzego świata. Od swoich członków oczekują, by przejmowali dowodzenie wszędzie tam, gdzie to możliwe, i gotowi są znosić najgorsze burze, byle prowadzić innych z pierwszej linii.
+
+Przydomki:
+<b>Klan Królów, Błękitnokrwiści, Tyrani, Wodzowie, Patrycjusze, Borgiowie</b>",review,,,
+,,,,,,,,,,
+Caine,Glossary/Caine/Label,,Glossary/Caine/Description,Kain,,"Mityczna postać uznawana za pierwszego i najpotężniejszego wampira, tożsama z Kainem z opowieści biblijnych. Niektóre wampiry nazywają siebie Kainitami - członkami rodu Kaina.",review,,,
+,,,,,,,,,,
+Duskborn,Glossary/Duskborn/Label,,Glossary/Duskborn/Description,Cienkokrwisty,,Patrz: Cienkokrwisty,review,,,
+,,,,,,,,,,
+TheCullingOfThin-bloods,Glossary/TheCullingOfThin-bloods/Label,,Glossary/TheCullingOfThin-bloods/Description,Rzeź cienkokrwistych,,"W ostatnich miesiącach 2024 roku populacja cienkokrwistych w Nowym Jorku skurczyła się o jedną trzecią. Uwagę zwracało też okrucieństwo metod, jakimi zadawano im ostateczną śmierć. Spadek przypisuje się bezprecedensowemu nasileniu działań łowców w mieście.",review,,,
+,,,,,,,,,,
+TheCamarilla,Glossary/TheCamarilla/Label,,Glossary/TheCamarilla/Description,Camarilla,,"Świetnie zorganizowana i wpływowa sekta wampirów, poświęcona przede wszystkim utrzymaniu Maskarady - ukrywaniu swojego istnienia przed żywymi przy jednoczesnym zapewnieniu starszym wampirom kontroli nad sprawami śmiertelników.",review,,,
+,,,,,,,,,,
+Scourge,Glossary/Scourge/Label,,Glossary/Scourge/Description,Czyściciel,,"Egzekutor podlegający bezpośrednio Szeryfowi, ze szczególnym zamiłowaniem do eliminowania Caitiffów i cienkokrwistych.",review,Forma żeńska: Czyścicielka. Kapitalizacja zgodnie z oryginałem.,,
+,,,,,,,,,,
+BanuHaqim,Glossary/BanuHaqim/Label,,Glossary/BanuHaqim/Description,Banu Haqim,,"Sędziowie z Banu Haqim są rozdarci między dziedziczne pragnienie wampirzej Krwi a zamiłowanie do sprawiedliwości. Surowi arbitrzy, zaciekle oddani przestrzeganiu kodeksu moralnego, przeistaczają śmiertelników zdolnych oceniać zagrożenia i sobie z nimi radzić, egzekwować prawa i tradycje oraz karać występnych.
+
+Przydomki:
+<b>Klan Łowów, Zabójcy, Dzieci Haqima, Saraceni, Mediatorzy, Stróże Prawa</b>",review,,,
+,,,,,,,,,,
+Brujah,Glossary/Brujah/Label,,Glossary/Brujah/Description,Brujah,,"Brujah to klan radykałów i wichrzycieli, przeistaczających tych, którzy w razie potrzeby potrafią postawić kogoś do pionu. Większość widzi w sobie wojowników walczących w słusznej sprawie, a tymi Buntownikami kierują namiętności, siła i oddanie własnym ideałom - jakiekolwiek by one były.
+
+Przydomki:
+<b>Klan Uczonych, Motłoch, Punki, Hipsterzy, Prometeusze, Buntownicy, Królowie Filozofowie, Hellenowie</b>",review,,,
+,,,,,,,,,,
+Caitiff,Glossary/Caitiff/Label,,Glossary/Caitiff/Description,Caitiff,,"Caitiffowie to wampiry bez klanu. Nieufnie traktowani przez pobratymców, wzgardzeni z powodu braku rodowodu, a zarazem budzący strach swoją nieprzewidywalnością. Znają się na wszystkim, ale na niczym dogłębnie; każdy Pander sam toruje sobie drogę w społeczności potępionych, wolny zarówno od przodków, jak i od oczekiwań.
+
+Przydomki:
+<b>Bezklanowi, Panderzy, Sieroty, Śmiecie, Szumowiny, Freestylerzy</b>",review,,,
+,,,,,,,,,,
+Gangrel,Glossary/Gangrel/Label,,Glossary/Gangrel/Description,Gangrel,,"Często bliżsi zwierzętom niż inne wampiry, Gangrel uważają się za drapieżniki szczytowe. Ci Dzicy przemierzają dzicz równie swobodnie jak miejską dżunglę i żaden klan nie dorówna im w umiejętności przetrwania i rozkwitania w każdych warunkach. Bywają zaciekle terytorialni, a ich zdolność zmiany kształtu każe zawahać się nawet nieumarłym.
+
+Przydomki:
+<b>Klan Bestii, Zwierzęta, Dzicy, Barbarzyńcy, Wyrzutkowie, Wilki, Bezpańscy</b>",review,,,
+,,,,,,,,,,
+Lasombra,Glossary/Lasombra/Label,,Glossary/Lasombra/Description,Lasombra,,"Wampiry z klanu Lasombra, subtelnie skłócone z przyziemną rzeczywistością, mają zwyciężać za wszelką cenę. W potomstwie ceni się bezwzględność, przez co ich opinia zdradzieckich intruzów jest w pełni zasłużona. Większość nie szuka rozgłosu, woląc grać rolę lalkarzy - siły stojącej za przysłowiowym tronem. Dla Cienia cel uświęca każde środki.
+
+Przydomki:
+<b>Klan Nocy, Magistrowie, Strażnicy, Cienie, Mistycy Otchłani, Zdrajcy, Renegaci</b>",review,,,
+,,,,,,,,,,
+Malkavian,Glossary/Malkavian/Label,,Glossary/Malkavian/Description,Malkavian,,"Wyśmiewani przez inne wampiry jako Lunatycy, Malkavianie dzięki swojej Krwi dostrzegają i przepowiadają prawdy zakryte przed innymi. Niczym poetyccy ""mądrzy obłąkani"", ich pęknięta perspektywa bierze się z oglądania świata w nadmiarze naraz, z rozumienia go zbyt głęboko i z odczuwania emocji zbyt silnych, by dało się je unieść.
+
+Przydomki:
+<b>Klan Księżyca, Lunatycy, Szaleńcy, Błazny, Wyrocznie, Derwisze, Wizjonerzy, Dzieci Malkava</b>",review,Forma podstawowa zostaje w oryginale. Przymiotnik: malkaviański. Kapitalizacja zgodnie z oryginałem.,,
+,,,,,,,,,,
+Nosferatu,Glossary/Nosferatu/Label,,Glossary/Nosferatu/Description,Nosferatu,,"Nosferatu noszą swoją klątwę na wierzchu. Ich ciała, potwornie wykrzywione i zdeformowane przez Przeistoczenie, każą im czaić się na obrzeżach większości miast, gdzie działają jako szpiedzy i handlarze informacją. Dzięki zwierzętom i własnej nadprzyrodzonej zdolności ukrywania się nic nie umknie oczom tak zwanych Szczurów Kanałowych.
+
+Przydomki:
+<b>Klan Ukrytych, Straszydła, Szczury kanałowe, Trędowaci, Roje, Strupy, Włóczędzy, Orlokowie</b>",review,,,
+,,,,,,,,,,
+TheMinistry,Glossary/TheMinistry/Label,,Glossary/TheMinistry/Description,Ministerium,,"Ministerium zawsze ma coś do zaoferowania. Ten często sekciarski klan werbuje tych, którzy potrafią uczynić z pokusy broń. Przeistaczają osoby mające wolę i środki, by omamić, usidlić, a w końcu uwolnić swoje cele od tego, czego pragną: od majątku ofiary, jej lojalności, a nawet wiary. Dla Węży wszystko ma swoją cenę.
+
+Przydomki:
+<b>Klan Wiary, Setyci, Wyznawcy Seta, Klan Kłamstw, Tyfoniści, Węże, Wyzwoliciele, Judaszowie</b>",review,Kapitalizacja zgodnie z oryginałem.,,
+,,,,,,,,,,
+Ravnos,Glossary/Ravnos/Label,,Glossary/Ravnos/Description,Ravnos,,"Mistrzowie mylenia tropów - Ravnos wolą nie walczyć ani nie krwawić o coś, co można zdobyć subtelniejszymi sposobami. Potrafią oczarować i zniknąć w czasie jednego śmiertelnego oddechu, a raz oszukani szybko uczą się wątpić we własne zmysły w towarzystwie Kruków. Wiecznie w drodze, Ravnos nigdy nie mogą zbyt długo odpoczywać w jednym miejscu, bo klątwa podpali ich we śnie.
+
+Przydomki:
+<b>Szelmy, Kruki, Ryzykanci, Nawiedzeni</b>",review,,,
+,,,,,,,,,,
+Toreador,Glossary/Toreador/Label,,Glossary/Toreador/Description,Toreador,,"Znani z uwodzicielskiej natury, hipnotyzującego obejścia i wymownej gracji doprowadzonej do obsesji, Toreadorzy przeistaczają w swoje szeregi artystów i kochanków, wiecznie próbując poruszyć własne martwe serca. Nadprzyrodzenie pełne wdzięku i uroku, Diwy nieustannie szukają kolejnego dreszczyku, zostawiając za sobą tłumy porzuconych kochanków i ofiar.
+
+Przydomki:
+<b>Klan Diw, Degeneraci, Artyści, Nierządnice, Hedoniści, Sensualiści, Arikelici</b>",review,,,
+,,,,,,,,,,
+Sire,Glossary/Sire/Label,,Glossary/Sire/Description,Stwórca,,"Ten, kto spłodził wampira; Spokrewniony, który wprowadził go w nieumarłe istnienie.",review,Forma bazowa: stwórca. Kapitalizacja zgodnie z oryginałem.,,
+,,,,,,,,,,
+Cryptolect,Glossary/Cryptolect/Label,,Glossary/Cryptolect/Description,Żargon,,"Szyfr właściwy każdej bandzie Ravnos, pozwalający jej członkom porozumiewać się w kodzie.
+
+Koteria Kali posługuje się zmodyfikowanym kodem włóczęgów, rozpoznawalnym po trzech kreskach nad kropką - dzięki temu przesłanie ukryte w zmienionych symbolach rozumieją tylko wtajemniczeni.",review,"Kapitalizacja zgodna z oryginałem; w dialogach odmieniać opisowo jako `Żargon`, np. `znaki Żargonu`.",Kryptolekt,Lokalnie zatwierdzone dla Reckoning.
+,,,,,,,,,,
+Kindred,Glossary/Kindred/Label,,Glossary/Kindred/Description,Spokrewnieni,,"Termin, którym Camarilla określa pojedynczego wampira albo całą wampirzą społeczność. Anarchiści używają w podobnym znaczeniu słowa ""Pijawka"".",review,Wielka lub mała litera zgodnie z oryginałem.,Kindred; Potomni,
+,,,,,,,,,,
+Thin-blood,Glossary/Thin-Blood/Label,,Glossary/Thin-Blood/Description,Cienkokrwisty,,"Ani w pełni wampiry, ani śmiertelnicy - wiecznie zmienna natura Cienkokrwistych budzi w równej mierze litość, zazdrość i strach. Uznawani przez większość wampirów za niewiele więcej niż śmieci, cienkokrwiści zaczynają się jednoczyć, obracając przeciwko swoim ciemiężcom odporność na światło słoneczne i dziwaczną, zmienną plastyczność własnych mocy.
+
+Przydomki:
+<b>Zmierzchorodni, Merkurianie, Młodzi, Odpad, Kameleony, Poronienia</b>",review,,,
+,,,,,,,,,,
+Court,Glossary/Court/Label,,Glossary/Court/Description,Dwór,,"System społeczny Spokrewnionych z Camarilli w danym mieście, przypominający feudalny porządek śmiertelników. Na szczycie stoi Książę. Niżej: członkowie Rady Primogenów. Porządku w domenie strzeże Szeryf. Zgromadzenia odbywają się w sekretnych sanktuariach zwanych Elizjami.",review,,,
+,,,,,,,,,,
+Jyhad,Glossary/Jyhad/Label,,Glossary/Jyhad/Description,Wiekuisty Konflikt,,"Niekończąca się tajna wojna między pokoleniami Spokrewnionych. Napędzany osobistymi wendetami i utopijnymi ideałami, ten wiekuisty konflikt utkał całą historię Spokrewnionych i pozostawił blizny na świecie śmiertelników.
+
+W tym autodestrukcyjnym zmaganiu niezliczone starsze wampiry manipulowały pomniejszymi Spokrewnionymi i wykorzystywały ich jak pionki do własnych celów.",review,Kapitalizacja zgodna z oryginałem.,Odwieczna Walka; Wieczna Walka,Lokalnie zatwierdzone dla Reckoning.
+,,,,,,,,,,
+Hunger,Glossary/Hunger/Label,,Glossary/Hunger/Description,Głód,,"Po części apetyt, po części żądza, po części nałóg - Głód to pragnienie karmienia, które wypiera wszystkie inne popędy i przyjemności. Głód nieustannie woła wampiry, na przemian szepcząc i krzycząc o swojej potrzebie krwi.",review,Wielka lub mała litera zgodnie z oryginałem.,Głód krwi,
+,,,,,,,,,,
+Masquerade,Glossary/Masquerade/Label,,Glossary/Masquerade/Description,Maskarada,,"<i>Nie objawisz swej prawdziwej natury tym, którzy nie są z Krwi. Czyniąc to, wyrzekasz się swoich praw do Krwi.</i>
+
+Tradycja szanowana powszechnie zarówno przez Camarillę, jak i Anarchistów: śmiertelnicy nie mogą się nigdy dowiedzieć o istnieniu tego, co nadprzyrodzone, jeśli Spokrewnieni mają przetrwać w epoce technologii. Jedno niechlujne karmienie, jedno nieostrożne zachowanie uchwycone na transmisji na żywo albo jedno źle wyczute wyznanie przed śmiertelnym kochankiem może przesądzić o losie wszystkich zamieszanych.",review,Wielka lub mała litera zgodnie z oryginałem.,Maskarada wampirów,
+,,,,,,,,,,
+TheCouncilOfSeven,Glossary/TheCouncilOfSeven/Label,,Glossary/TheCouncilOfSeven/Description,Rada Siedmiu,,Siedmiu najstarszych i najwyżej postawionych czynnych członków Piramidy klanu Tremere.,review,,,
+,,,,,,,,,,
+FinalDeath,Glossary/FinalDeath/Label,,Glossary/FinalDeath/Description,Ostateczna Śmierć,,"Moment, w którym wampir przechodzi z nieżycia w prawdziwą śmierć, z której nie ma powrotu.
+
+Ostateczną śmierć niosą ogień, światło słoneczne, dekapitacja, poćwiartowanie lub całkowite zniszczenie ciała. Wampir, który nie ma jeszcze roku, zmienia się w gnijące zwłoki, starsze wampiry - w szkielet albo wręcz w pył.",review,W source często opisowo małą literą; w polskim śledzić oryginał.,Prawdziwa śmierć,
+,,,,,,,,,,
+Vitae,Glossary/Vitae/Label,,Glossary/Vitae/Description,Vitae,,Archaiczne określenie Krwi wampira.,review,,,
+,,,,,,,,,,
+TheEmbrace,Glossary/TheEmbrace/Label,,Glossary/TheEmbrace/Description,Przeistoczenie,,"Akt przemiany śmiertelnika w wampira. Spokrewniony osusza ofiarę i zastępuje jej krew częścią własnej, przekazując tym samym swój klan i klątwę. Świeżo przeistoczony wampir jest zawsze o jedną generację wyżej niż jego stwórca.",review,,,
+,,,,,,,,,,
+TheIvoryTower,Glossary/TheIvoryTower/Label,,Glossary/TheIvoryTower/Description,Wieża z Kości Słoniowej,,"Slangowe określenie Camarilli, wyśmiewające jej wyniosłość i rzekomy elitaryzm, wytykające jej oderwanie od realiów, z jakimi mierzy się reszta wampirzej społeczności.",review,,,
+,,,,,,,,,,
+Clan,Glossary/Clan/Label,,Glossary/Clan/Description,Klan,,"Linia krwi wampirów o wspólnych cechach przekazywanych przez Krew od stwórcy do potomka. W dzisiejszych nocach istnieje trzynaście odrębnych klanów, a obok nich Caitiffowie, cienkokrwiści i niezliczone pomniejsze linie krwi.",review,,,
+,,,,,,,,,,
+Sheriff,Glossary/Sheriff/Label,,Glossary/Sheriff/Description,Szeryf,,"Spokrewniony, który utrzymuje porządek w domenie Księcia, częściej działając jak płatny zabójca niż stróż pokoju. Ponieważ Camarilla krzywo patrzy na nowoczesne pomysły w rodzaju rzetelnego procesu, większość egzekucji odbywa się bez sądu i bez możliwości obrony dla oskarżonego.",review,,Sheriff,
+,,,,,,,,,,
+ThePrimogenCouncil,Glossary/ThePrimogenCouncil/Label,,Glossary/ThePrimogenCouncil/Description,Rada Primogenów,,"Składa się z przedstawicieli, zwykle najważniejszych klanów i kluczowych frakcji domeny. Mogą do niej należeć starsi klanów, ci, którzy kontrolują największe łowiska, albo osoby, które zaskarbiły sobie względy Księcia. Rada kontaktuje się z Księciem bezpośrednio i służy mu radą.",review,,,
+,,,,,,,,,,
+Regent,Glossary/Regent/Label,,Glossary/Regent/Description,Regent,,"Regent odpowiada za kształcenie wszystkich pozostałych Tremere w domenie. Nie musi uczyć ich osobiście, ale musi dopilnować, by żaden Tremere nie został bez edukacji. Do jego obowiązków należy też ochrona klanu w domenie, a czasem reprezentowanie go w Radzie Primogenów.",review,,,
+,,,,,,,,,,
+Chantry,Glossary/Chantry/Label,,Glossary/Chantry/Description,Fundacja,,"Tradycyjna nazwa siedziby Tremere w mieście - po trosze schronienia, po trosze biblioteki, po trosze laboratorium.",review,Forma bazowa: fundacja. Kapitalizacja zgodnie z oryginałem.,,
+,,,,,,,,,,
+Prince,Glossary/Prince/Label,,Glossary/Prince/Description,Książę,,"Wampir z Camarilli, który rości sobie prawo do władzy terytorialnej w obrębie domeny sekty - czy to jednej dzielnicy, czy całego miasta - musi budzić dość podziwu albo mieć dość sprytu, by uznano go za przywódcę. Bywa też po prostu uległy i przez całe swoje panowanie pozostaje marionetką w rękach własnego dworu.",review,,Prince,
+,,,,,,,,,,
+TheAnarchMovement,Glossary/TheAnarchMovement/Label,,Glossary/TheAnarchMovement/Description,Ruch Anarchistów,,"Pierwotnie nazywana Rewoltą Anarchistów, sekta ta jest równie stara jak sama rewolucja przeciwko Camarilli. Wszystkie wampiry pozostające poza kontrolą Wieży uchodzą za ""niezwiązane"", a Ruch Anarchistów to niewielki, lecz widoczny odłam niezwiązanych, który zamiast się ukrywać, postanowił stawić opór.",review,,,
+,,,,,,,,,,
+Baron,Glossary/Baron/Label,,Glossary/Baron/Description,Baron,,"Nieformalny tytuł przywódcy anarchistycznej domeny. Sposób zdobywania i sprawowania władzy bywa różny w zależności od domeny i grupy. Baronem może być charyzmatyczny herszt gangu, brutalny watażka albo wybrany przedstawiciel ogółu, ale największą nieufność budzi ten, kto rości sobie wyłączne prawo do całego miasta, niczym jego odpowiednik z Camarilli - Książę.",review,,,
+,,,,,,,,,,
+Neonate,Glossary/Neonate/Label,,Glossary/Neonate/Description,Neonata,,"Młody Spokrewniony, niedawno przeistoczony, ale zwolniony już spod opieki stwórcy.",review,,,
+,,,,,,,,,,
+Fledgling,Glossary/Fledgling/Label,,Glossary/Fledgling/Description,Żółtodziób,,"Świeżo stworzony wampir, wciąż pozostający pod opieką stwórcy.",review,,,
+,,,,,,,,,,
+CirculatorySystem,Glossary/CirculatorySystem/Label,,Glossary/CirculatorySystem/Description,Układ Krążenia,,"Układ Krążenia to międzynarodowa usługa handlu krwią dla Spokrewnionych, przewożąca naczynia między domenami wraz z rzadkimi i poszukiwanymi rocznikami.
+
+Krew, którą handlują, pochodzi wyłącznie od śmiertelników, choć po cichu padło już kilka zapytań o źródło bardziej treściwe. O długofalowe dobro swoich naczyń dbają tylko wtedy, gdy w grę wchodzą zyski.
+
+Wielu Spokrewnionych przymyka oko na to, co dzieje się w Układzie, ze względu na badania, które on umożliwia, oraz na nowe albo cenne możliwości Krwi, jakie te badania otwierają.",review,Kapitalizacja zgodnie z oryginałem.,,
+,,,,,,,,,,
+Raven,Glossary/Raven/Label,,Glossary/Raven/Description,Kruk,,Patrz: Ravnos,review,,,
+,,,,,,,,,,
+Elysium,Glossary/Elysium/Label,,Glossary/Elysium/Description,Elizjum,,"Miejsce, w którym wampiry mogą się gromadzić bez obawy o własne bezpieczeństwo. Dworskie ceremonie w Elizjum są ściśle oddzielone od śmiertelników i otoczone tajemnicą, ale sam budynek Elizjum może być publicznym muzeum, galerią albo klubem. Berghain jest Elizjum Anarchistów. Luwr jest Elizjum Camarilli.",review,,Elysium,
+,,,,,,,,,,
+Haven,Glossary/Haven/Label,,Glossary/Haven/Description,schronienie,,"Miejsce, w którym wampir przebywa w ciągu dnia.",review,Wielka lub mała litera zgodnie z oryginałem: Schronienie / schronienie.,azyl; kryjówka,
+,,,,,,,,,,
+Hound,Glossary/Hound/Label,,Glossary/Hound/Description,Ogar,,Pomocnik podlegający bezpośrednio Szeryfowi.,review,Forma bazowa: ogar. Kapitalizacja zgodnie z oryginałem.,,
+,,,,,,,,,,
+TheKiss,Glossary/TheKiss/Label,,Glossary/TheKiss/Description,Pocałunek,,"Akt picia krwi, zwykle od śmiertelnika. Pocałunek wywołuje u tych, którzy go otrzymują, uczucie ekstazy.",review,,,
+,,,,,,,,,,
+Hunter,Glossary/Hunter/Label,,Glossary/Hunter/Description,Łowca,,"Śmiertelnicy, którzy odkryli istnienie otaczających ich nadprzyrodzonych stworzeń i zamiast poddać się rozpaczy, postanowili działać.
+
+Łowcy pracują zwykle w <i>komórkach</i> - małych, zżytych grupach zjednoczonych dla ochrony, współdziałania albo wspólnej sprawy.",review,,,
+,,,,,,,,,,
+HunterOffensive,Glossary/HunterOffensive/Label,,Glossary/HunterOffensive/Description,Ofensywa łowców,,"Bezprecedensowa koalicja łowców z całych Stanów Zjednoczonych, zjednoczonych pod jednym przywódcą, dysponujących nieograniczonymi funduszami i mających wspólny cel: oczyścić Nowy Jork z <i>plugastwa</i>.",review,,,
+,,,,,,,,,,
+SpecialAffairsDivision,Glossary/SpecialAffairsDivision/Label,,Glossary/SpecialAffairsDivision/Description,Wydział Specjalny,,"Wydział Specjalny, znany też jako SAD, to komórka FBI powołana do neutralizowania zagrożenia ze strony Spokrewnionych. Aby dopaść swoje cele, SAD wykorzystuje nie tylko wpływy w organach ścigania, ale też obszerne akta spraw dotyczących działań antywampirzych oraz odrobinę finezji i pracy śledczej.
+
+Przejęte majątki Spokrewnionych dają im imponującą niezależność finansową od innych globalnych podmiotów zaangażowanych w to, co wampiry nazywają ""drugą inkwizycją.",review,,,
+,,,,,,,,,,
+Setite,Glossary/Setite/Label,,Glossary/Setite/Description,Setyta,,Patrz: Ministerium,review,,,
+,,,,,,,,,,
+BloodSorcery,Glossary/BloodSorcery/Label,,Glossary/BloodSorcery/Description,Magia Krwi,,"W odróżnieniu od innych Dyscyplin Magia Krwi nie rozwija się samoistnie - trzeba się jej nauczyć albo dojść do niej badaniami. To rzemiosło właściwe wyłącznie Tremere i Banu Haqim, którzy do dziś spierają się, kto stworzył je pierwszy: czy była to ""Taumaturgia"", jak nazywają ją Tremere, czy ""Quietus"" według Banu Haqim?
+
+Tremere potrafią za pomocą swoich zdolności zadawać potężne ciosy ciału przeciwnika albo ułatwiać sobie karmienie, ściągając jego krew wprost do ust bez dotykania go. Podobnie Banu Haqim mogą swoją Magią Krwi zamienić vitae w truciznę i użyć jej jako broni albo wyczytać z cudzej krwi jej sekrety.",review,,,
+,,,,,,,,,,
+Hecata,Glossary/Hecata/Label,,Glossary/Hecata/Description,Hekata,,"Barwna zbieranina nekromanckich linii krwi - klan Hekata jednoczy się wokół jednego tematu: Śmierci. To wskrzesiciele, badacze zaświatów, którzy sprzedają swoje usługi temu, kto da więcej, albo wykorzystują je do własnych celów. Niewielu zdoła się ukryć przed tymi, którzy przyzywają i rozkazują duchom zmarłych.
+
+Przydomki:
+<b>Klan Śmierci, Nekromanci, Hieny Cmentarne, Rodzina, Sztywniacy, Trupy, Diabelscy Spokrewnieni, Łazarzowie</b>",review,,,
+,,,,,,,,,,
+Salubri,Glossary/Salubri/Label,,Glossary/Salubri/Description,Salubri,,"Niegdyś znany z mądrości i wiedzy, dziś klan ten ledwie istnieje. Jego dziedzictwo to tragedia i bolesna nauka płynąca z wiekuistego konfliktu. Potomków mają we współczesnym świecie niewielu; zgodnie ze swoim obyczajem przeistaczają dopiero po osiągnięciu Golkondy - choć przy obecnym stanie spraw Spokrewnionych to wyłącznie domysły.
+
+Przydomki:
+<b>Cyklopi, Złodzieje Dusz, Dadżdżalowie, Potomstwo Saulota</b>",review,,,
+,,,,,,,,,,
+Thaumaturgy,Glossary/Thaumaturgy/Label,,Glossary/Thaumaturgy/Description,Taumaturgia,,Patrz: Magia Krwi,review,,,
+,,,,,,,,,,
+Torpor,Glossary/Torpor/Label,,Glossary/Torpor/Description,Torpor,,"Torpor to stan, w którym wampir jest martwy dla otoczenia i sprowadzony do postaci wyschniętych zwłok - nie może wtedy używać Dyscyplin ani reagować na bodźce. Nie jest to jednak ostateczna śmierć: wampir przebudzi się w czasie wyznaczonym przez jego Człowieczeństwo. ",review,,,
+,,,,,,,,,,
+Harpy,Glossary/Harpy/Label,,Glossary/Harpy/Description,Harpia,,"Herold domeny, czyli Harpia, zna wszystkich i wszystkie ich sekrety - i podzieli się nimi z innymi... za odpowiednią cenę. ""Harpia"" to pierwotnie pogardliwy przydomek, ale niektórzy noszą go z dumą, wiedząc, że rola handlarza informacją jest ceniona na każdym dworze.",review,Forma bazowa: harpia. Kapitalizacja zgodnie z oryginałem.,,
+,,,,,,,,,,
+Domain,Glossary/Domain/Label,,Glossary/Domain/Description,Domena,,"<i>Twoja domena jest twoją sprawą. Wszyscy inni winni ci w niej szacunek. Nikt nie może podważyć twego słowa w twojej domenie.</i>
+
+Obszar wpływów danego wampira. Książęta ogłaszają swoimi domenami całe miasta - zwane <i>regnum</i> - czasem pozwalając pomniejszym wampirom wydzielić w nich własne domeny.",review,,,
+,,,,,,,,,,
+BloodBond,Glossary/BloodBond/Label,,Glossary/BloodBond/Description,Więź Krwi,,"Mistycznie wymuszona relacja między wampirem a kimś innym - śmiertelnikiem lub Spokrewnionym. Trzykrotne wypicie Krwi wampira prosto z żyły wywołuje u pijącego gwałtowną lojalność przypominającą zauroczenie albo obsesję. Więź słabnie z czasem, ale każdy kolejny łyk od tego samego wampira ją wzmacnia.",review,,Więź krwi,
+,,,,,,,,,,
+Autarkis,Glossary/Autarkis/Label,,Glossary/Autarkis/Description,Autarkis,,"Spokrewnieni, którzy nie wiążą się z żadną sektą polityczną - albo dlatego, że nie wpuszczają obcych sekt do swojej domeny, albo po prostu dlatego, że nie chcą służyć żadnej sprawie poza własną. Ich ambicje zwykle sprowadzają się do ochrony własnego nieżycia lub rodu, a los innych mało ich obchodzi.",review,,,
+,,,,,,,,,,
+Zapathasura,Glossary/Zapathasura/Label,,Glossary/Zapathasura/Description,Zapathasura,,"Przedpotopowy z klanu Ravnos, który przebudził się podczas wydarzenia otwierającego Wojnę Gehenny, zwanego Tygodniem Koszmarów. Budząc się, zdołał na odległość wyssać vitae z własnego klanu, doprowadzając wielu jego członków do szału kanibalizmu i zniszczenia, a tym samym dziesiątkując własnych pobratymców. Zginął w Bangladeszu z rąk różnych stronnictw, w samo południe. Jego śmierć w świetle słońca na zawsze odmieniła klan, zostawiając ogień w jego żyłach.",review,"Nazwa własna. Nie tłumaczyć, odmieniać przez przypadki.",,
+,,,,,,,,,,
+WeekOfNightmares,Glossary/WeekOfNightmares/Label,,Glossary/WeekOfNightmares/Description,Tydzień Koszmarów,,"Nazwa, jaką wampiry nadały tygodniowi, w którym przebudził się Zapathasura, Przedpotopowy klanu Ravnos. 
+
+Uznawany powszechnie za początek Ostatnich Nocy - czasu znaków i wróżb prowadzących do Gehenny.",review,,,
+,,,,,,,,,,
+Antediluvians,Glossary/Antediluvians/Label,,Glossary/Antediluvians/Description,Przedpotopowi,,"Założyciele pierwotnych trzynastu klanów wampirów, znani też jako Trzecia Generacja. Przez ostatnie tysiąc lat wielu Spokrewnionych zakładało, że Przedpotopowi śpią; nieliczni wierzyli, że nadal toczą swoje zmagania podstępem, spiskiem i fortelem, głęboko za kulisami tajemnej historii. ",review,Forma bazowa: przedpotopowcy. Kapitalizacja zgodnie z oryginałem.,,
+,,,,,,,,,,
+Childe,Glossary/Childe/Label,,Glossary/Childe/Description,Potomek,,"Wampir stworzony przez Przeistoczenie - potomek swojego stwórcy. Termin ten bywa używany pogardliwie, jako wytknięcie braku doświadczenia.
+
+Liczba mnoga: potomkowie.",review,,,
+,,,,,,,,,,
+TheBlackHand,Glossary/TheBlackHand/Label,,Glossary/TheBlackHand/Description,Czarna Ręka,,Patrz: Sabbat,review,,,
+,,,,,,,,,,
+TheSabbat,Glossary/TheSabbat/Label,,Glossary/TheSabbat/Description,Sabbat,,"Wampirzy supremacjoniści, którzy uważają się za wyższych od śmiertelników i wolnych od wszelkich pojęć człowieczeństwa. To sekta, której sama nazwa budzi grozę, o ideologii całkowicie nieludzkiej. Ich celem jest zniszczyć Przedpotopowych i poddać śmiertelników światu, w którym na szczycie stoją wampiry.
+
+Znani jako:
+<b>Miecz Kaina, Czarna Ręka</b>",review,,,
+,,,,,,,,,,
+Famulus,Glossary/Famulus/Label,,Glossary/Famulus/Description,Famulus,,Zwierzę lub grupa stworzeń związanych Więzią Krwi ze Spokrewnionym za pomocą dyscypliny Animalizm.,review,,,
+,,,,,,,,,,
+Snake,Glossary/Snake/Label,,Glossary/Snake/Description,Wąż,,Patrz: Ministerium,review,,,
+,,,,,,,,,,
+Stray,Glossary/Stray/Label,,Glossary/Stray/Description,Bezklanowiec,,Patrz: Gangrel,review,,,
+,,,,,,,,,,
+BloodHunt,Glossary/BloodHunt/Label,,Glossary/BloodHunt/Description,Krwawe Łowy,,"Krwawe Łowy to wezwanie do broni, które pozwala pozostałym członkom społeczności Spokrewnionych dopaść jednego z nich i bezlitośnie go zabić. W tym czasie wszystkie chwyty są dozwolone, łącznie z Diablerie, a ogłosić je może wyłącznie najstarszy - czyli zwykle Książę.",review,W source bywa też opisowo; śledzić kapitalizację oryginału.,Polowanie krwi; Krwawe łowy,
+,,,,,,,,,,
+TheBeast,Glossary/TheBeast/Label,,Glossary/TheBeast/Description,Bestia,,"Wrodzony drapieżnik czający się w świadomości wampirów, przypominający im o niekończącym się głodzie i żądzy pochłaniania więcej.",review,Wielka lub mała litera zgodnie z oryginałem.,Bestia w człowieku,
+,,,,,,,,,,
+Ghoul,Glossary/Ghoul/Label,,Glossary/Ghoul/Description,Ghul,,Sługa stworzony przez podanie śmiertelnikowi odrobiny wampirzego vitae bez uprzedniego osuszenia go z krwi (co uczyniłoby z niego wampira).,review,,,
+,,,,,,,,,,
+Generation,Glossary/Generation/Label,,Glossary/Generation/Description,Generacja,,"Dystans dzielący Spokrewnionego od pierwszego wampira - liczba wskazująca, o ile pokoleń jest oddalony od pierwotnego protoplasty. Generacja nie mówi jednak nic o wieku wampira: wampir 10. generacji mógł zostać przeistoczony setki lat temu, a wampir niskiej generacji mógł przeistoczyć żółtodzioba w ciągu ostatniego roku.
+
+Jedynym czynem, który potrafi obniżyć czyjąś generację, jest diablerie.",review,,,
+,,,,,,,,,,
+Diablerie,Glossary/Diablerie/Label,,Glossary/Diablerie/Description,Diablerie,,"Czyn potępiany przez większość wampirów, polega bowiem nie tylko na osuszeniu innego wampira do sucha, lecz także na wykradzeniu mu samej esencji czy ducha - przy jednoczesnym narażeniu własnej tożsamości.",review,,,
+,,,,,,,,,,
+Traditions,Glossary/Traditions/Label,,Glossary/Traditions/Description,Tradycje,,"Sześć starożytnych Tradycji tworzy ramy ustroju Spokrewnionych z Camarilli. Choć w każdej domenie interpretuje się je nieco inaczej, a niektóre są ważniejsze od innych, znane są wszystkim Spokrewnionym z Camarilli.
+
+Pierwsza Tradycja: Maskarada
+Druga Tradycja: Domena
+Trzecia Tradycja: Potomstwo
+Czwarta Tradycja: Rozliczenie
+Piąta Tradycja: Gościnność
+Szósta Tradycja: Zniszczenie",review,,,
+,,,,,,,,,,
+Progeny,Glossary/Progeny/Label,,Glossary/Progeny/Description,Potomstwo,,"<i>Stworzysz kolejnego tylko za zgodą swego starszego. Jeśli stworzysz go bez zezwolenia Starszego, i ty, i twoje Potomstwo zostaniecie zgładzeni.</i>
+
+Zanim powstanie nowy wampir, zgodę musi wyrazić Książę. Przeludnienie zagraża Maskaradzie, a każdy dodatkowy Spokrewniony może szybko stać się poważnym zagrożeniem.",review,,,
+,,,,,,,,,,
+Accounting,Glossary/Accounting/Label,,Glossary/Accounting/Description,Rozliczenie,,"<i>Ci, których stworzysz, są twoimi dziećmi. Dopóki twoje Potomstwo nie zostanie Uwolnione, rozkazujesz mu we wszystkim. Jego grzechy są twoim brzemieniem.</i>
+
+Krnąbrnych potomków się karze, bo w przeciwnym razie za ich czyny często ginie stwórca. Ci, którzy przejdą próbę, wstąpią do Camarilli u boku swojego stwórcy; ci, którzy jej nie przejdą, zostają wypchnięci do Anarchistów - by ich tropiono, niszczono albo po prostu deptano.",review,,,
+,,,,,,,,,,
+Hospitality,Glossary/Hospitality/Label,,Glossary/Hospitality/Description,Gościnność,,"<i>Szanuj domenę bliźniego. Gdy przybywasz do obcego miasta, przedstaw się temu, kto tam włada. Bez słowa akceptacji jesteś niczym.</i>
+
+W dzisiejszej epoce uchodźców i obywateli świata trudno upilnować, kto przebywa w mieście. Jedni Książęta wznoszą mury albo próbują kontrolować granice środkami politycznymi, inni rezygnują z egzekwowania tego prawa.",review,,,
+,,,,,,,,,,
+Destruction,Glossary/Destruction/Label,,Glossary/Destruction/Description,Zniszczenie,,"<i>Zabrania ci się niszczyć innego z twego rodu. Prawo zniszczenia należy wyłącznie do twego Starszego. Tylko Starszy pośród was może ogłosić Krwawe Łowy.</i> 
+
+Krwawe Łowy to najwyższa kara w społeczeństwie wampirów. Zwykle zniszczenie innego Spokrewnionego uchodzi za grzech kardynalny, ale każdy może tropić i zabić tych, których wskazano jako cele <i>lex talionis</i>, prawa odwetu. Podczas Krwawych Łowów wszystkie chwyty są dozwolone, a jeśli ten, kto zabije cel, wypije go do sucha i przejmie część jego mocy - popełniając straszliwą zbrodnię diablerie - niech tak będzie.",review,,,
+,,,,,,,,,,
+Vicissitude,Glossary/Vicissitude/Label,,Glossary/Vicissitude/Description,Vicissitude,,"Wiele Smoków specjalizuje się w Vicissitude, mocy pozwalającej przekształcać własne ciało, a także ciała poddanych i niechętnych ofiar. Potrafią rzeźbić i wypaczać skórę, mięśnie, a nawet kości, uzyskując formy niepokojąco piękne, lecz częściej potworne. Spokrewnieni praktykujący Vicissitude tworzą przeróżne modyfikacje: od praktycznych narzędzi z żywego ciała po ozdoby <i>ekspresyjne</i>.",review,,,
+,,,,,,,,,,
+TheEternalStruggle,Glossary/TheEternalStruggle/Label,,Glossary/TheEternalStruggle/Description,Wiekuisty Konflikt,,"Niekończąca się tajna wojna między pokoleniami Spokrewnionych. Napędzany osobistymi wendetami i utopijnymi ideałami, ten wiekuisty konflikt utkał całą historię Spokrewnionych i pozostawił blizny na świecie śmiertelników.
+
+
+W tym autodestrukcyjnym zmaganiu niezliczone starsze wampiry manipulowały pomniejszymi Spokrewnionymi i wykorzystywały ich jak pionki do własnych celów.",review,Kapitalizacja zgodna z oryginałem.,Odwieczna Walka; Wieczna Walka,Lokalnie zatwierdzone dla Reckoning.
+,,,,,,,,,,
