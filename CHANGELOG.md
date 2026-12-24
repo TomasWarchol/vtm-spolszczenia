@@ -1,5 +1,14 @@
 # Historia zmian
 
+## 1.1.0 — redakcja Coteries of New York
+
+- redakcja wszystkich 71 rozmów: ponad 6 600 poprawionych kwestii (sens, płeć, styl, zgubione i nieprzetłumaczone fragmenty),
+- terminologia zgodna ze spolszczeniem *Night Road*, także w leksykonie gry (np. Nowicjusz, Spokrewnienie, Diabolizm),
+- 49 nowych wariantów żeńskich dla bohaterki klanu Ventrue,
+- wielowierszowe warianty żeńskie nie są już ucinane po pierwszym wierszu.
+
+Shadows i Reckoning bez zmian.
+
 ## 1.0.0 — pierwsze wydanie na GitHubie
 
 Wspólny instalator dla wszystkich trzech gier:

@@ -11,7 +11,7 @@ DIC_CLAN_TITLE	Klan
 DIC_CLAN_DESC	Wampirze drzewo genealogiczne, a dokładniej ci, którzy dzielą wspólną Krew. Wyobraź sobie wszystkich krewnych przy jednym stole w święta, wszystkich dzielących te same mocne i słabe strony. Jeśli rodzina jest duża, trudniej to ogarnąć, ale i tak zwykle mowa najwyżej o kilku tuzinach osób. W każdym klanie są setki Spokrewnionych, a może i więcej.
 DIC_COTERIE_TITLE	Koteria
 DIC_COTERIE_DESC	Mały, zżyty krąg Spokrewnionych, którzy wzajemnie kryją sobie plecy i mają coś wspólnego: hobby, zainteresowania, wspólne lokum, pragnienie ABSOLUTNEJ WŁADZY, cokolwiek.
-DIC_THEEMBRACE_TITLE	Przeistoczenie
+DIC_THEEMBRACE_TITLE	Spokrewnienie
 DIC_THEEMBRACE_DESC	Tak wampir robi ze swojej ludzkiej ofiary kolejnego Spokrewnionego, z dowolnego powodu. Jak ze wszystkim, szczegóły są trochę bardziej makabryczne niż te wszystkie romantyczne obrazki, które Hollywood latami wciskało ludziom do gardeł. No chyba że pełne wykrwawienie i zastąpienie wszystkich twoich życiowych płynów cudzymi brzmi dla ciebie romantycznie.
 DIC_FLEDGLING_TITLE	Żółtodziób
 DIC_FLEDGLING_DESC	Wampirze niemowlę, czyli ktoś tak nowy i tak mało ogarniający, że wciąż potrzebuje ochrony swojego Stwórcy. Taki etap zwykle kończy się gwałtownie, gdy ta ochrona znika i trzeba uczyć się wszystkiego samemu. Większość tych lekcji nie należy do przyjemnych.
@@ -25,7 +25,7 @@ DIC_PRINCE_TITLE	Książę
 DIC_PRINCE_DESC	Najwyższa instancja w konkretnej Domenie, zazwyczaj w mieście. To ci Spokrewnieni, z którymi lepiej nie zadzierać, bo zdobyli i utrzymali swoją pozycję mimo wszystkich rywali. „Książę” to wśród Spokrewnionych tytuł neutralny płciowo, dlatego nowojorska gruba ryba, Hellene Panhard, też tak siebie nazywa.
 DIC_SIRE_TITLE	Stwórca
 DIC_SIRE_DESC	Ten lub ta, którzy robią z człowieka krwiopijcę. Wampirzy odpowiednik „rodzica”. W historii Coteries tę rolę pełni Caren.
-DIC_ANTEDILUVIANS_TITLE	Przedpotopowi
+DIC_ANTEDILUVIANS_TITLE	Przedpotopowcy
 DIC_ANTEDILUVIANS_DESC	Praprzodkowie wszystkich Spokrewnionych należących do trzynastu klanów Spokrewnionych. Ci wredni skurwiele z trzeciej generacji stworzyli świat takim, jaki znamy, i mówi się, że część cech naszej Krwi pochodzi właśnie od nich. Łatwo zrzucić na nich winę za całe to przeklęte dziedzictwo, ale lepiej nie zakładać, że to tylko mit.
 DIC_THEANARCHMOVEMENT_TITLE	Ruch Anarchistów
 DIC_THEANARCHMOVEMENT_DESC	Luźno zorganizowana Sekta politycznych outsiderów sprzeciwiających się nowoczesnemu porządkowi zdominowanemu przez Camarillę. Chcą położyć kres tyranii starszych, ale z tego, co widać w NYC, po prostu zamienili jedną hierarchię na drugą, tylko mniej wyraźnie zarysowaną.
@@ -39,7 +39,7 @@ DIC_CAINE_TITLE	Kain
 DIC_CAINE_DESC	Patriarcha wszystkich Spokrewnionych, jeśli wierzyć legendom. Niektórzy Spokrewnieni nadal nazywają siebie kainitami, członkami rasy Kaina. Jak dotąd nie ma żadnego konkretnego dowodu, że był realną postacią historyczną, a sądząc po tym, co mówią starsi krwiopijcy, oni też takiego nie widzieli. Mimo to trudno całkiem wykluczyć, że jednak istniał.
 DIC_CHANTRY_TITLE	Fundacja
 DIC_CHANTRY_DESC	Miejsce, w którym przesiadują Tremere. Coś między biblioteką okultystyczną, laboratorium a twierdzą czarnoksiężników: stosy starych ksiąg i dymiące kolby.
-DIC_DIABLERIE_TITLE	Diablerie
+DIC_DIABLERIE_TITLE	Diabolizm
 DIC_DIABLERIE_DESC	Wampirzy kanibalizm. Dzieją się różne chore rzeczy, kiedy Spokrewniony wysysa Krew innego Spokrewnionego aż do Ostatecznej Śmierci. Ta praktyka jest powszechnie znienawidzona, ale mówi się, że w ten sposób wampir może wchłonąć najistotniejsze cechy drugiego. To także jeden ze sposobów na zwiększenie własnych mocy przez zagęszczenie Krwi, jeśli wypijesz kogoś starszego od siebie. Kuszące, ale jednocześnie potężnie obciążające w oczach społeczeństwa, które bardzo chce uchodzić za cywilizowane.
 DIC_DOMAIN_TITLE	Domena
 DIC_DOMAIN_DESC	Obszar, nad którym wampir rzekomo sprawuje kontrolę. Na najwyższym poziomie może to oznaczać całe miasto, czyli jurysdykcję Księcia. Zwykle Książęta pozwalają, by wewnątrz ich granic pojawiały się mniejsze „Domeny wasalne”, albo dzielą własne włości między lojalnych sług, jeśli im się to opłaca. Tyle że trudno mówić o domenie, jeśli nie umie się jej wyegzekwować. Bez tego nawet oficjalne roszczenia znaczą niewiele.
@@ -67,8 +67,8 @@ DIC_THEMASQUERADE_TITLE	Maskarada
 DIC_THEMASQUERADE_DESC	Systemowy kult tajemnicy stworzony przez Spokrewnionych po to, by ukryć nasz świat przed ludzkością i w ten sposób nas chronić. W praktyce Maskarada to tarcza chroniąca nas przed ludzkim strachem i ignorancją. Bez złudzeń: gdyby ogromna większość ludzi dowiedziała się, że istniejemy, wytępiliby nas do nogi.
 DIC_METHUSELAH_TITLE	Matuzalem
 DIC_METHUSELAH_DESC	Wampir, który istnieje od tysiąca lat lub dłużej; Starszy, który nie uczestniczy już w życiu społeczności Spokrewnionych. Plotka głosi, że Matuzalemy wywodzą się z czwartego i piątego Pokolenia.
-DIC_NEONATE_TITLE	Neonata
-DIC_NEONATE_DESC	„Nastolatek” w terminach Spokrewnionych. Wie więcej niż żółtodziób, ale nadal jest stosunkowo świeżo po Przeistoczeniu. Zanim wyrośnie się z tej etykietki, zwykle mija jeszcze parę dekad.
+DIC_NEONATE_TITLE	Nowicjusz
+DIC_NEONATE_DESC	„Nastolatek” w terminach Spokrewnionych. Wie więcej niż żółtodziób, ale nadal jest stosunkowo świeżo po Spokrewnieniu. Zanim wyrośnie się z tej etykietki, zwykle mija jeszcze parę dekad.
 DIC_RETAINER_TITLE	Sługus
 DIC_RETAINER_DESC	Ludzki pomagier. Spokrewnieni lubią trzymać takich kilka sztuk pod ręką do brudnej roboty. Czasami bardziej przypomina to lobbystę naciskającego polityka, zwłaszcza jeśli dany sługus jest kimś wpływowym.
 DIC_THESABBAT_TITLE	Sabbat
@@ -79,8 +79,8 @@ DIC_SECT_TITLE	Sekta
 DIC_SECT_DESC	Grupa Spokrewnionych związanych nie rodem, lecz ideologią. Dwa najbardziej znane przykłady to Anarchiści i Camarilla. Nic dziwnego, że te dwie grupy stoją naprzeciw siebie i z każdym rokiem oddalają się od siebie coraz bardziej.
 DIC_VESSEL_TITLE	Żywiciel
 DIC_VESSEL_DESC	Uprzejmy slang na źródło Krwi. Zwykle chodzi o coś dwunożnego.
-DIC_WHELP_TITLE	Smarkacz
-DIC_WHELP_DESC	Niewiele różni się od archaicznego ludzkiego użycia. „Smarkacz” to sposób, w jaki zwracasz się do dzieciaka, kiedy akurat daje ciała. Qadir uwielbia używać tego słowa, żeby od czasu do czasu sprowadzać innych do parteru.
+DIC_WHELP_TITLE	Szczeniak
+DIC_WHELP_DESC	Niewiele różni się od archaicznego ludzkiego użycia. „Szczeniak” to sposób, w jaki zwracasz się do dzieciaka, kiedy akurat daje ciała. Qadir uwielbia używać tego słowa, żeby od czasu do czasu sprowadzać innych do parteru.
 DIC_COURT_TITLE	Dwór
 DIC_COURT_DESC	Hierarchia władzy Spokrewnionych. W zasadzie feudalizm pod inną nazwą. Na szczycie stoi Książę. Pod nim są Primogeni i Szeryf, który również odpowiada przed Księciem. I tak dalej. Sprawy rozpatruje się w tajnych sanktuariach zwanych Elizjami. Uwaga: ta struktura działa na poziomie miasta; wyżej organizacja Camarilli staje się absurdalnie bizantyjska.
 DIC_SHERIFF_TITLE	Szeryf
@@ -106,13 +106,13 @@ DIC_THECOUNCILOFSEVEN_DESC	Siedmiu najstarszych i najwyżej postawionych aktywny
 DIC_THEIVORYTOWER_TITLE	Wieża z Kości Słoniowej
 DIC_THEIVORYTOWER_DESC	Inna nazwa Camarilli, zwykle używana w mniej oficjalnym, a czasem pogardliwym kontekście.
 DIC_CLANBRUJAH_TITLE	Klan Brujah
-DIC_CLANBRUJAH_DESC	Klan Brujah składa się z rewolucjonistów, kontrarian, uciśnionych i wywłaszczonych. Od zawsze przeistaczali tych, którzy szli pod prąd: od punków, przez członków gangów, po zawodowych bombiarzy. To jednak nie znaczy, że klan wyznaje jedną konkretną ideologię. Jak większość organizacji żerujących na surowych emocjach młodych i wykluczonych, zaangażowanie Brujahów w ideały osób, które przeistaczają, zwykle kończy się na powierzchni. Żółtodzioby przeistoczone do walki i protestu nazywa się często Rebeliantami, Punkami albo Motłochem.
+DIC_CLANBRUJAH_DESC	Klan Brujah składa się z rewolucjonistów, kontrarian, uciśnionych i wywłaszczonych. Od zawsze przeistaczali tych, którzy szli pod prąd: od punków, przez członków gangów, po zawodowych bombiarzy. To jednak nie znaczy, że klan wyznaje jedną konkretną ideologię. Jak większość organizacji żerujących na surowych emocjach młodych i wykluczonych, zaangażowanie Brujah w ideały osób, które Spokrewniają, zwykle kończy się na powierzchni. Żółtodzioby Spokrewnione do walki i protestu nazywa się często Rebeliantami, Punkami albo Motłochem.
 DIC_CLANGANGREL_TITLE	Klan Gangrel
 DIC_CLANGANGREL_DESC	Klan Gangrel tworzą ci, którzy wypadli przez szczeliny społeczeństwa. Za dom uznają najokrutniejsze dzielnice i są z tego dumni. Trzymają niewiele domen i nie słuchają żadnego Księcia. Gangrele przeistaczają ludzi, którzy przelewali Krew i sami ją tracili, którzy przetrwali najgorsze warunki, walczyli z potwornymi przeciwnościami i mimo wszystko wyszli na swoje: przywódców więziennych gangów, włóczęgów i innych śmiertelników, którzy widzieli najciemniejsze strony tego świata. Podobno czasem trafia się taki, który wyłamuje się z tego schematu i zamiast tego goni za wiedzą albo wpływami. Wśród Gangreli szacunek znaczy wszystko i zawsze trzeba na niego zasłużyć. Mówi się o nich Wilki, Dzikusy i Banici; a jeśli chcesz ich wkurwić, to Zwierzęta, Przybłędy albo Swołocz.
 DIC_CLANMALKAVIAN_TITLE	Klan Malkavian
-DIC_CLANMALKAVIAN_DESC	„Klan Księżyca” zapracował sobie na opinię miejsca dla kompletnych psycholi. A jednak w szaleństwie Dzieci Malkava kryje się jakaś pokręcona logika. Ich stan wydaje się wynikać z tego, że zaglądają zbyt głęboko w sieć powiązań rządzących światem: wiedzą za dużo, widzą za dużo, czują za dużo. Krew to ich forma samoleczenia. Każdy Malkavian przechodzi załamanie psychiczne po Przeistoczeniu. Często jest to nasilenie zaburzenia albo zaburzeń, które już wcześniej istniały. Ale czasem to coś zupełnie nowego. Najlepiej opisać ich jako „niestabilnych”: nigdy nie wiadomo, kiedy Malkavian pęknie albo rzuci jakąś niespodziewanie mądrą obserwacją. Jeśli ktoś chce być miły, nazwie ich Wyroczniami, Błaznami albo Wizjonerami; jeśli nie, to Wariatami, Balastem albo Lunatykami.
+DIC_CLANMALKAVIAN_DESC	„Klan Księżyca” zapracował sobie na opinię miejsca dla kompletnych psycholi. A jednak w szaleństwie Dzieci Malkava kryje się jakaś pokręcona logika. Ich stan wydaje się wynikać z tego, że zaglądają zbyt głęboko w sieć powiązań rządzących światem: wiedzą za dużo, widzą za dużo, czują za dużo. Krew to ich forma samoleczenia. Każdy Malkavian przechodzi załamanie psychiczne po Spokrewnieniu. Często jest to nasilenie zaburzenia albo zaburzeń, które już wcześniej istniały. Ale czasem to coś zupełnie nowego. Najlepiej opisać ich jako „niestabilnych”: nigdy nie wiadomo, kiedy Malkavian pęknie albo rzuci jakąś niespodziewanie mądrą obserwacją. Jeśli ktoś chce być miły, nazwie ich Wyroczniami, Błaznami albo Wizjonerami; jeśli nie, to Wariatami, Balastem albo Lunatykami.
 DIC_CLANNOSFERATU_TITLE	Klan Nosferatu
-DIC_CLANNOSFERATU_DESC	„Klan Ukrytych” to nietykalni naszego świata. Trędowaci. Szczury kanałowe. Dziwadła z jarmarku. Parchy. Orloki. Przeistoczenie przez Nosferatu kończy się skrajnym oszpeceniem, paskudnym skutkiem ubocznym ich Krwi. Ich groteskowość może przypominać wady wrodzone, nowotworowe narośla albo potworne obrażenia. A jednak Nosferatu są z definicji najbardziej współczujący spośród Spokrewnionych, pewnie dlatego, że na co dzień żyją z ciągłym upokorzeniem. Żeby się wtopić, niektórzy przywołują Krew, by nosić pożyczone twarze ofiar albo znikać całkowicie. Inni robią się piekielnie dobrzy w scenografii: kostiumach, protezach i makijażu.
+DIC_CLANNOSFERATU_DESC	„Klan Ukrytych” to nietykalni naszego świata. Trędowaci. Szczury kanałowe. Dziwadła z jarmarku. Parchy. Orloki. Spokrewnienie przez Nosferatu kończy się skrajnym oszpeceniem, paskudnym skutkiem ubocznym ich Krwi. Ich groteskowość może przypominać wady wrodzone, nowotworowe narośla albo potworne obrażenia. A jednak Nosferatu są z definicji najbardziej współczujący spośród Spokrewnionych, pewnie dlatego, że na co dzień żyją z ciągłym upokorzeniem. Żeby się wtopić, niektórzy przywołują Krew, by nosić pożyczone twarze ofiar albo znikać całkowicie. Inni robią się piekielnie dobrzy w scenografii: kostiumach, protezach i makijażu.
 DIC_CLANTOREADOR_TITLE	Klan Toreador
 DIC_CLANTOREADOR_DESC	Najbardziej artystyczny z klanów Spokrewnionych. Toreadorzy rekrutują się z klasy kreatywnej: od malarzy po twórców cyfrowych treści. Klan Róży może pochwalić się wieloma dawnymi i obecnymi aktorami, piosenkarzami, pisarzami, tancerzami, a nawet słynnymi pracownikami seksualnymi. Celem jest oczywiście zapełnianie klanu samą śmietanką, ale płytka obsesja na punkcie młodości i urody doprowadziła do wielu... pochopnych decyzji. Pewnie mają pod własnym dachem więcej jednorazowych cudów niż chcieliby przyznać. I masę nieznośnych diw oraz „influencerów”. Qadir jest jednym z nich, choć zaskakująco nie zdradza wielu typowych cech tego klanu, poza może tym, że zawsze wygląda nienagannie.
 DIC_CLANTREMERE_TITLE	Klan Tremere

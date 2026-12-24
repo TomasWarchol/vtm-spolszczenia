@@ -14,7 +14,7 @@ Instalator dodaje opcję **Polski** obok wbudowanych języków — angielski i f
 
 Płeć protagonisty wynika z wybranego klanu: **Brujah i Toreador** — mężczyzna, **Ventrue** — kobieta.
 Gra ma wbudowany mechanizm wariantów męskich i żeńskich; spolszczenie dostarcza osobną wersję
-żeńską dla ponad 1 600 kwestii. Audyt form płciowych (21.08.2026): 0 nierozstrzygniętych przypadków.
+żeńską dla ponad 1 700 kwestii. Audyt form płciowych (21.08.2026): 0 nierozstrzygniętych przypadków.
 
 ## Co zmienia instalator
 
