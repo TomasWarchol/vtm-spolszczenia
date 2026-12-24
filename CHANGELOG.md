@@ -5,6 +5,8 @@
 - redakcja wszystkich 71 rozmów: ponad 6 600 poprawionych kwestii (sens, płeć, styl, zgubione i nieprzetłumaczone fragmenty),
 - terminologia zgodna ze spolszczeniem *Night Road*, także w leksykonie gry (np. Nowicjusz, Spokrewnienie, Diabolizm),
 - 49 nowych wariantów żeńskich dla bohaterki klanu Ventrue,
+- ślepe czytanie całości: ponad 700 kwestii wygładzonych po uwagach czytelników, którzy nie znali oryginału,
+- „żółtodziób” jako jedna forma dla obu płci,
 - wielowierszowe warianty żeńskie nie są już ucinane po pierwszym wierszu.
 
 Shadows i Reckoning bez zmian.

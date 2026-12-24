@@ -3,29 +3,29 @@
 1	24	entry	Zostajesz sama i masz ledwie kilka sekund na ruch, zanim snop światła cię dosięgnie.
 1	39	entry	Uświadamiasz sobie, że wcale nie musiałaś biec tak daleko. Snop światła omiata miejsce, w którym stałaś jeszcze kilka sekund temu, ale nie zagłębia się dużo bardziej w park.
 1	61	entry	@hope_portrait_3.png: Twoje życie do tej pory? Wszystko, co znałaś? To była bardzo zaawansowana symulacja VR. Witaj w prawdziwym świecie.
-1	64	entry	[37;Druga Inkwizycja] porządnie cię urządziła. Zrobili nalot na twoje [26;schronienie] i wywieźli cię poza miasto. Mają gdzieś tam placówkę. To nie jest miejsce, do którego chciałabyś trafić.
+1	64	entry	[37;Druga Inkwizycja] porządnie cię urządziła. Zrobili nalot na twoje [26;schronienie] i wieźli cię poza miasto. Mają gdzieś tam placówkę. To nie jest miejsce, do którego chciałabyś trafić.
 1	74	entry	Może to mieć coś wspólnego z tym, że zadawałaś się ze mną... Odkąd zginęła Luca, jesteśmy na radarze [37;Drugiej Inkwizycji]. Albo po prostu kiedyś coś spierdoliłaś i oznaczyli cię jako potencjalny cel.
 1	75	entry	@bienware: „Nawaliłaś” z zabezpieczeniami? Następnym razem aktualizuj antywirusa, unikaj podejrzanych stron i pobieraj oprogramowanie tylko z zaufanych źródeł.
-1	99	entry	Hej, [7;żółtodziobko]. Tęskniłaś za mną?
+1	99	entry	Hej, [7;żółtodziobie]. Tęskniłaś za mną?
 1	101	entry	Właściwie... tak. Chyba trochę tęskniłam.
 1	104	entry	Ty akurat coś o tym wiesz, prawda... detektywie?
 1	108	entry	Co, za mało okazji, żeby naostrzyć te twoje pazury? Spokojnie, jeszcze może się trafić. Możesz nawet tego pożałować. Coś się święci, jak to mówią. A teraz słuchaj uważnie, [var=PlayerName]...
 1	119	entry	Jesteś tu teraz tylko dlatego, że dałem twojej obstawie cynk, że siedzisz po szyję w gównie. Ten van, którym cię wieźli? Bilet w jedną stronę do Bólville w Ałabamie. Wyciągnąłem cię stamtąd w ramach przysługi. Teraz masz u mnie dług. I to spory.
 1	128	entry-menu	Dlaczego nie obudziłam się wcześniej?
 1	131	entry	Podobno zgarnęli mnie dwie noce temu. Dlaczego nie obudziłam się wcześniej?
-1	133	entry	To miała być obelga, [7;żółtodziobko]? Wyjątkowo żałosna.
+1	133	entry	To miała być obelga, [7;żółtodziobie]? Wyjątkowo żałosna.
 1	139	entry	Zabrali cię do The Cloisters i trochę cię przebadali. Jeśli dziwnie chodzisz, to właśnie dlatego. Miałaś szczęście, bo mój człowiek w środku trochę poluzował kołek, zanim zapakowali cię do transportu.
 1	142	entry	Ha. To dopiero byłoby piękne. Sophie Langley zniżająca się do proszenia mnie o pomoc. „Och, proszę, mojej przybranej [3;potomkini] grozi niebezpieczeństwo! Ratuj, panie Kaiserze!”
-1	143	entry	Nie, [7;żółtodziobko].
+1	143	entry	Nie, [7;żółtodziobie].
 1	144	entry	Nie przyszła prosić o pomoc. Gdyby przyszła, kazałbym jej błagać. Kazałbym jej zrobić mi lap dance, o ile ta nadęta suka w ogóle wie, co to jest. A tego by nie zrobiła. Jesteś dla niej warta mniej niż jej duma.
-1	152	entry	Wcale nie trzymałaś się w cieniu, [7;żółtodziobko]. Rozumiem, jesteś nowa, nie miałaś o tym pojęcia, bla bla bla. Fakty są takie, że [37;Druga Inkwizycja] ma tego od cholery.
+1	152	entry	Wcale nie trzymałaś się w cieniu, [7;żółtodziobie]. Rozumiem, jesteś nowa, nie miałaś o tym pojęcia, bla bla bla. Fakty są takie, że [37;Druga Inkwizycja] ma tego od cholery.
 1	155	entry	Kaiser szczerzy się jak pirania w ludzkiej skórze. Ten uśmiech widziałaś już kilka razy.
 1	160	entry	No tak. Kto jak kto, ale ty wiesz na pewno.
 1	161	entry	Nigdy jeszcze nie widziałaś, żeby D'Angelo patrzył na kogoś tak morderczym wzrokiem jak teraz na Kaisera.
-1	174	entry	Tsk. Tsk. Tsk. Hamuj się, bo utnę tę rozmowę. I łeb [7;żółtodziobce]. No dalej, [var=PlayerName], wyduś to z siebie.
-1	176	entry	Ma się jak pączek w maśle.
+1	174	entry	Tsk. Tsk. Tsk. Hamuj się, bo utnę tę rozmowę. I łeb [7;żółtodziobowi]. No dalej, [var=PlayerName], wyduś to z siebie.
+1	176	entry	Żyje jak pączek w maśle.
 1	178	entry	A jak myślisz? To z mojego telefonu korzysta twoja protegowana, więc się streszczaj. Utrzymanie bezpiecznej sieci nie jest tanie. No dalej, [var=PlayerName], wyduś to z siebie.
-1	186	entry	Tsk. Tsk. Tsk. Hamuj się, bo utnę tę rozmowę. I łeb [7;żółtodziobce]. No dalej, [var=PlayerName], wyduś to z siebie.
+1	186	entry	Tsk. Tsk. Tsk. Hamuj się, bo utnę tę rozmowę. I łeb [7;żółtodziobowi]. No dalej, [var=PlayerName], wyduś to z siebie.
 1	191	entry	Gdyby nie [var=Ally1Name], dalej miałaby mnie [37;Druga Inkwizycja], Sophie. Tylko dlatego udało mi się uciec.
 1	193	entry	Kaiser uratował mnie przed [37;Drugą Inkwizycją], Sophie. Wyszłam z tego tylko dzięki niemu.
 1	200	entry	[var=PlayerName], zadzwoń pod ten numer z... miejsca, które odwiedziłaś przed naszym ostatnim spotkaniem. Przyjadę po ciebie.
@@ -38,28 +38,28 @@
 1	226	entry	Twój następny ruch to siedzieć na dupie w tym luksusowym wozie, kiedy nasza wspólna znajoma pójdzie w swoją stronę.
 1	233	entry	Skąd, kurwa, wiesz, że byłam tu dwie noce temu?
 1	236	entry	Chyba już wspominałem, że w sumie żyję z tego, że wiem o każdym gównie? Poza tym wcale nie robiłaś z tego wielkiej tajemnicy, prawda?
-1	238	entry	Słuchaj, [7;żółtodziobko]. Nie bez powodu rozegrałem dziś całą tę operację. Chciałem, żebyś miała u mnie dług. Chyba można śmiało powiedzieć, że już go masz i że będziesz go spłacać jeszcze przez jakiś czas.
+1	238	entry	Słuchaj, [7;żółtodziobie]. Nie bez powodu rozegrałem dziś całą tę operację. Chciałem, żebyś miała u mnie dług. Chyba można śmiało powiedzieć, że już go masz i że będziesz go spłacać jeszcze przez jakiś czas.
 1	243	entry	Dziękujesz za pomoc. Gdyby nie [var=Ally1Name], nie byłoby cię tu teraz. Kaiser udaje, że zbiera mu się na wymioty, i ponagla cię, żebyś wysiadła z auta.
-2	99	entry	Hej, [7;żółtodziobko]. Tęskniłaś za mną?
+2	99	entry	Hej, [7;żółtodziobie]. Tęskniłaś za mną?
 2	101	entry	Właściwie... tak. Chyba trochę tęskniłam.
-2	119	entry	Jesteś tu teraz tylko dzięki mnie. Chcę, żeby to było krystalicznie jasne. Ten van, którym cię wieźli? Bilet w jedną stronę do Bólville w Ałabamie. Wyciągnąłem cię stamtąd w ramach przysługi. Teraz masz u mnie dług. I to spory.
+2	119	entry	Jesteś tu teraz tylko dzięki mnie. Żeby to było jasne. Ten van, którym cię wieźli? Bilet w jedną stronę do Bólville w Ałabamie. Wyciągnąłem cię stamtąd w ramach przysługi. Teraz masz u mnie dług. I to spory.
 2	128	entry-menu	Dlaczego nie obudziłam się wcześniej?
 2	131	entry	Podobno zgarnęli mnie dwie noce temu. Dlaczego nie obudziłam się wcześniej?
-2	133	entry	To miała być obelga, [7;żółtodziobko]? Wyjątkowo żałosna.
+2	133	entry	To miała być obelga, [7;żółtodziobie]? Wyjątkowo żałosna.
 2	134	entry	Miałem na ciebie oko od czasu tego drobnego zlecenia ode mnie w NoLicie. Wiesz, na wypadek gdybym znowu cię do czegoś potrzebował. Musiałem znać twoje ruchy.
 2	142	entry	Ha. To dopiero byłoby piękne. Sophie Langley zniżająca się do proszenia mnie o pomoc. „Och, proszę, mojej przybranej [3;potomkini] grozi niebezpieczeństwo! Ratuj, panie Kaiserze!”
-2	143	entry	Nie, [7;żółtodziobko].
+2	143	entry	Nie, [7;żółtodziobie].
 2	144	entry	Nie przyszła prosić o pomoc. Gdyby przyszła, kazałbym jej błagać. Kazałbym jej zrobić mi lap dance, o ile ta nadęta suka w ogóle wie, co to jest. A tego by nie zrobiła. Jesteś dla niej warta mniej niż jej duma.
-2	152	entry	Wcale nie trzymałaś się w cieniu, [7;żółtodziobko]. Rozumiem, jesteś nowa, nie miałaś o tym pojęcia, bla bla bla. Fakty są takie, że [37;Druga Inkwizycja] ma tego od cholery.
-2	174	entry	Tsk. Tsk. Tsk. Hamuj się, bo utnę tę rozmowę. I łeb [7;żółtodziobce]. No dalej, [var=PlayerName], wyduś to z siebie.
+2	152	entry	Wcale nie trzymałaś się w cieniu, [7;żółtodziobie]. Rozumiem, jesteś nowa, nie miałaś o tym pojęcia, bla bla bla. Fakty są takie, że [37;Druga Inkwizycja] ma tego od cholery.
+2	174	entry	Tsk. Tsk. Tsk. Hamuj się, bo utnę tę rozmowę. I łeb [7;żółtodziobowi]. No dalej, [var=PlayerName], wyduś to z siebie.
 2	178	entry	A jak myślisz? To z mojego telefonu korzysta twoja protegowana, więc się streszczaj. Utrzymanie bezpiecznej sieci nie jest tanie. No dalej, [var=PlayerName], wyduś to z siebie.
-2	186	entry	Tsk. Tsk. Tsk. Hamuj się, bo utnę tę rozmowę. I łeb [7;żółtodziobce]. No dalej, [var=PlayerName], wyduś to z siebie.
+2	186	entry	Tsk. Tsk. Tsk. Hamuj się, bo utnę tę rozmowę. I łeb [7;żółtodziobowi]. No dalej, [var=PlayerName], wyduś to z siebie.
 2	193	entry	Kaiser uratował mnie przed [37;Drugą Inkwizycją], Sophie. Wyszłam z tego tylko dzięki niemu.
 2	200	entry	[var=PlayerName], zadzwoń pod ten numer z... miejsca, które odwiedziłaś przed naszym ostatnim spotkaniem. Przyjadę po ciebie.
 2	212	entry	Zadzwoń pod ten numer z miejsca, które odwiedziłaś przed naszym ostatnim spotkaniem. Przyjadę po ciebie.
 2	233	entry	Skąd, kurwa, wiesz, że byłam tu dwie noce temu?
 2	236	entry	Chyba już wspominałem, że w sumie żyję z tego, że wiem o każdym gównie? Poza tym wcale nie robiłaś z tego wielkiej tajemnicy, prawda?
-2	238	entry	Słuchaj, [7;żółtodziobko]. Nie bez powodu rozegrałem dziś całą tę operację. Chciałem, żebyś miała u mnie dług. Chyba można śmiało powiedzieć, że już go masz i że będziesz go spłacać jeszcze przez jakiś czas.
+2	238	entry	Słuchaj, [7;żółtodziobie]. Nie bez powodu rozegrałem dziś całą tę operację. Chciałem, żebyś miała u mnie dług. Chyba można śmiało powiedzieć, że już go masz i że będziesz go spłacać jeszcze przez jakiś czas.
 2	255	entry	Sama możesz go o to zapytać.
 2	261	entry	Daje ci znak, żebyś szła za nim, i wyprowadza cię bocznym przejściem między budynkami, tam gdzie już czeka limuzyna Kaisera. Jak zawsze otwarte tylne drzwi zapraszają do środka.
 3	80	entry	Ten widok to niemały szok. Gdyby miał do ciebie interes, spodziewałabyś się raczej zastać go już w środku albo w ogóle nie zauważyć, jak nadchodzi.
@@ -67,7 +67,7 @@
 3	94	entry	Oglądałaś ostatnio baseball? Gdybym miał zgadywać... powiedziałbym, że kibicujesz Red Sox.
 3	122	entry	Co Sophie w tobie zobaczyła? Dlaczego [11;książę] wciąż wypytuje mnie o twoje poczynania? Skąd ten nacisk, żebyś tak szybko zbudowała własną [5;koterię]?
 3	123	entry	Otaczają cię niejasne motywacje, których sama nie rozumiesz. To niepokoi mnie — i ciebie też powinno.
-3	132	entry	Czyli od ostatniego razu jednak nie oniemiałaś. To dobrze.
+3	132	entry	Czyli jednak nie odebrało ci mowy, odkąd się ostatnio widzieliśmy. To dobrze.
 3	134	entry	Poprzednim razem nie mogłem traktować cię jak równej sobie. Teraz jednak zostałaś przyjęta do [2;Camarilli], więc jaki mam wybór?
 3	161	entry	Ponieważ po rozstaniu zabrała ze sobą praktycznie wszystkich, których znałaś, wydawało ci się, że przejście do tego życia będzie bezbolesne. Zero bagażu. Myliłaś się?
 3	163	entry	Jedyna osoba, dzięki której przez te wszystkie lata jeszcze się trzymałaś. Jedyna, która stoi po twojej stronie w tej niekończącej się walce ze światem.
@@ -75,7 +75,7 @@
 3	181	entry	Zorganizuję wam jutro spotkanie, żebyś mogła uporządkować sytuację i pożegnać się z życiem, które porzuciłaś.
 3	186	entry	Oczywiście ma interes w tym, żeby być dla ciebie miłym. Albo otwarcie mówi o swoich egoistycznych pobudkach, żebyś sama nie zaczęła ich dociekać.
 4	9	entry	Puk, puk. Spytałabyś „kto tam?”, ale nie wiesz, czy [42;szeryf] Nowego Jorku zechciałby bawić się w takie rzeczy.
-4	11	entry	Gotowa do drogi, [7;żółtodziobko]?
+4	11	entry	Gotowa do drogi, [7;żółtodziobie]?
 4	15	entry	Wszystko w środku wygląda dokładnie tak, jak zapamiętałaś, łącznie z lusterkiem wstecznym odbijającym intensywne spojrzenie twojego przewodnika.
 4	196	entry	Po głowie wciąż krąży ci wszystko, co chciałaś powiedzieć Jessice.
 4	201	entry	Będę czuwał nad wami z bezpiecznej odległości, żeby mieć pewność, że trzymasz się zasad. Powinnaś znać je doskonale, ale i tak je powtórzę, żebyś nigdy nie mogła powiedzieć, że cię nie ostrzegałem.
@@ -113,20 +113,20 @@
 38	13	entry	A skoro Jessica się wyprowadza, za wszystko będziesz płacić z własnej kieszeni. Szybko podliczasz to w głowie i natychmiast żałujesz, że w ogóle zaczęłaś.
 38	14	entry	Nieważne. Znowu dostrzegasz Latynoskę. Teraz stoi przy jakimś facecie i najwyraźniej już zaiskrzyło. Twoja szansa, żeby nie iść dziś spać samej, przepadła, ot tak. Kurwa.
 38	33	entry	Byłaś na kilku wiecach i paru protestach, ale sądząc po tym, co mówi ta dziewczyna, w swojej karierze aktywistki rozbiła niejedną gębę i kopnęła w jaja więcej niż paru gliniarzy.
-38	34	entry	\nJej zapał jest zaraźliwy. Budzi w tobie tłumioną złość, o której istnieniu nie miałaś pojęcia. Głośny klub przestaje wam odpowiadać, więc wychodzicie na ulice.\n
+38	34	entry	\nJej zapał jest zaraźliwy. Budzi w tobie tłumioną złość, o której istnieniu nie miałaś pojęcia. Głośny klub przestaje wam odpowiadać, więc wychodzicie na ulicę.\n
 38	36	entry	Na zewnątrz jest chłodno, ale wkrótce jesteś już tak zasłuchana w głos dziewczyny, że nie obchodzi cię nic innego.
 38	42	entry	Na tym etapie jesteś gotowa na wszystko, byleby spędzić z nią jeszcze choć kilka minut.
 38	59	entry	To nie ten pokój, który widziałaś, zanim zamknęłaś oczy.
 38	82	entry	Mogłabyś przysiąc, że czujesz, jak uchodzi z niej życie. I przelewa się w ciebie.
 38	84	entry	Zgina cię spazm, gdy dociera do ciebie, co zrobiłaś. Zbiera ci się na wymioty, ale tylko się krztusisz.
-39	46	entry	Musisz się stąd wydostać. Kazać komuś wezwać karetkę. Chociaż dla siebie. Dla faceta na podłodze pewnie już za późno. Naprawdę go zabiłaś?
+39	46	entry	Musisz się stąd wydostać. Znaleźć kogoś, kto wezwie karetkę. Chociaż dla siebie. Dla faceta na podłodze pewnie już za późno. Naprawdę go zabiłaś?
 39	62	entry	Ach. Czyli nawet nie wiesz. Powinnaś się cieszyć, że dotarłem tu, zanim dałaś nogę.
-39	86	entry	Rozważasz swoje szanse, ale to nie wygląda obiecująco. Facet jest sprawny, zdeterminowany i wygląda, jakby nie żartował. Ty z kolei jesteś zdezorientowana, wyczerpana i o krok od ataku paniki.
+39	86	entry	Rozważasz swoje szanse, ale to nie wygląda obiecująco. Facet jest sprawny, zdeterminowany i ewidentnie nie żartuje. Ty z kolei jesteś zdezorientowana, wyczerpana i o krok od ataku paniki.
 39	105	entry	Przez ułamek sekundy wszystko się rozmywa. Powalona na ziemię, lądujesz na brudnym, oblepionym syfem chodniku. Gdy próbujesz się podnieść i wypluwasz krwistą ślinę, słyszysz pełne rozczarowania westchnienie.
 39	133	entry	Oboje wiemy, że wejdziesz.
 39	134	entry	Zaufaj mi, jeszcze niczego nie widziałaś. Zapamiętaj tylko jedno...
 39	142	entry	A byłaś tak blisko.
-39	149	entry	Już nie wiesz, co myśleć. Myśli pędzą ci jak szalone, ale jesteś zbyt wyczerpana, żeby dalej za nimi nadążać. W końcu napinasz się po raz ostatni, po czym odpływasz w niebyt.
+39	149	entry	Już nic nie rozumiesz. Myśli pędzą ci jak szalone, ale jesteś zbyt wyczerpana, żeby dalej za nimi nadążać. W końcu napinasz się po raz ostatni, po czym odpływasz w niebyt.
 39	187	entry	Nigdy nie garnęłaś się do klękania przed kimkolwiek, ale to... To coś innego. Sama obecność tego człowieka budzi w twoim sercu pierwotny lęk.
 39	199	entry	Przejdźmy dalej. Czy jest ktoś, kogo chciałabyś poinformować o swojej obecnej sytuacji? Dać mu znać, że nic ci nie jest?
 39	217	entry	Dociera do ciebie, że to test. Prowokuje cię, żebyś coś z tym zrobiła.
@@ -140,7 +140,7 @@
 40	49	entry	Nagle ogarnia cię uczucie, jakiego nigdy wcześniej nie doświadczyłaś. Upadasz na podłogę, wijąc się we wszechogarniającym bólu, i...
 40	65	entry	Po twoim ugryzieniu jego przedramię jest w strzępach — biedna Rita, cała we krwi, bez połowy twarzy. Czy ty... czy ty właśnie piłaś krew tego faceta?
 40	70	entry	Ledwo możesz się skupić, serce i płuca wciąż ani drgną, ale sięgasz po telefon i wybierasz 911.
-41	21	entry	Instynktownie zasłaniasz usta, rozglądając się za miejscem, gdzie mogłabyś zwymiotować. Zanim je znajdziesz, ciemnoczerwona fala zalewa twoją dłoń i palce. Uderza o podłogę, rozpryskując się grubymi, ciężkimi kroplami.
+41	21	entry	Instynktownie zasłaniasz usta, rozglądając się za jakimś odpowiednim miejscem. Zanim je znajdziesz, ciemnoczerwona fala zalewa twoją dłoń i palce. Uderza o podłogę, rozpryskując się grubymi, ciężkimi kroplami.
 41	23	entry	Kiedy dochodzisz do siebie i próbujesz zetrzeć z sukienki krople zwróconej krwi, słyszysz kliknięcie zamka i widzisz, jak otwierają się drzwi. W progu stoi ten elegancko ubrany nieznajomy, którego spotkałaś wczoraj.
 41	28	entry	Och. Czyżby catering nie sprostał twojemu wyrafinowanemu gustowi? Najmocniej przepraszam.
 41	33	entry	Grupa 0 Rh+. Wcale nie tak łatwo ją zdobyć. Wygląda na to, że swój ulubiony napój będziesz musiała odkryć sama.
@@ -161,21 +161,21 @@
 41	71	entry	To było straszne. Chyba najgorsze, co kiedykolwiek miałam w ustach.
 41	76	entry	Niewiele wiesz, ale tego jesteś pewna na sto procent: wyglądasz teraz jak gówno.
 42	1	entry	A potem klatkę piersiową rozsadza ci potworny ból. Nie masz ciała, a jednak czujesz, jak powoli zamyka cię w sobie przerażające, martwe mięso.
-42	6	entry	Pobudka, żółtodziobko. Pora w drogę.
-42	10	entry	Pobudka, żółtodziobko. Pora w drogę.
+42	6	entry	Pobudka, żółtodziobie. Pora w drogę.
+42	10	entry	Pobudka, żółtodziobie. Pora w drogę.
 42	18	entry	Wypełniłem swój święty obowiązek sędziego, ławy przysięgłych i kata. Złamałaś moje zasady, więc wymierzyłem karę.
-42	20	entry	Mimo twoich wcześniejszych wybryków uprzejmie podaję ci rękę, szczeniaku. Zanim ruszymy, uściśniesz ją: dobrowolnie albo po tym, jak twoją wyrwę ci ze stawu. Wybór należy do ciebie.
+42	20	entry	Mimo twoich wcześniejszych wybryków uprzejmie podaję ci rękę, szczeniaku. Zanim ruszymy, uściśniesz ją: dobrowolnie albo po tym, jak wyrwę ci rękę ze stawu. Wybór należy do ciebie.
 42	23	entry	Czekają na ciebie. Wsiadaj do auta. Masz więcej pytań? Tam, dokąd cię zabieram, dostaniesz odpowiedzi. Pewnie więcej, niż zdołasz udźwignąć.
 42	29	entry	To filozoficzna zagwozdka. Nie czuję się na siłach jej rozstrzygać. Z medycznego punktu widzenia? Nie żyjesz. A jednak stoisz tutaj i mówisz. Myślisz. Grasz na zwłokę.
 42	30	entry	Dobrze. Jesteś wolna.
 42	31	entry	Powściągnij ten napad histerii, szczeniaku. Już raz się tobą zająłem i zrobię to ponownie, jeśli będę musiał.
 42	42	entry	Po drodze zdążysz się do tego widoku przyzwyczaić. A teraz słuchaj uważnie, bo dziś w nocy powtarzam to ostatni raz.
 42	43	entry	Możesz pojechać ze mną z własnej woli albo z kołkiem w sercu, w bagażniku. Dopilnuję, żeby moja przełożona dowiedziała się, co wybrałaś. I od razu ci powiem: to drugie jej się nie spodoba.
-42	69	entry	Tym razem wstrząsa to tobą mniej, niż się spodziewałaś; to tylko kolejny element widowiska, które zdaje się prawie zupełnie ciebie nie dotyczyć.
+42	69	entry	Tym razem wstrząsa to tobą mniej, niż się spodziewałaś; to tylko kolejny element widowiska, które prawie wcale cię nie dotyczy.
 42	75	entry-menu	Jestem ciężko ranna.
 42	77	entry	Och, wreszcie zauważyłaś?
 42	78	entry	Powiedziałbym: uważaj na tapicerkę, ale nie sądzę, żeby wymioty jeszcze ci groziły. W każdym razie...
-42	84	entry	Po kilku minutach widok twojej otwartej klatki piersiowej staje się tylko kolejnym elementem widowiska, które zdaje się prawie zupełnie ciebie nie dotyczyć.
+42	84	entry	Po kilku minutach widok twojej otwartej klatki piersiowej staje się tylko kolejnym elementem widowiska, które prawie wcale cię nie dotyczy.
 42	89	entry	Wcześniej nie miałaś kiedy o tym myśleć, ale teraz uświadamiasz sobie, że jesteś... głodna? Nie, nie do końca. To nie burczenie w brzuchu przykuwa twoją uwagę.
 42	107	entry	Hej, stary, chyba jestem... ranna? I to poważnie?
 42	118	entry	Przypominasz sobie ostatnią rzecz, jaką poczułaś, patrząc mu w twarz: kości dłoni zgniatane na krwawą miazgę.
@@ -240,7 +240,7 @@
 45	186	entry	A może cię sprawdza i chce, żebyś pokazała, na co cię stać? Jakimś cudem przy nim wszystkie te możliwości wydają się równie prawdopodobne.
 45	188	entry	Czujesz ukłucie sumienia, ale nie z powodu strasznego losu swojej ofiary. Chodzi o to, że nie czujesz winy, choć wiesz, że powinnaś.
 45	189	entry	Coś ważnego w tobie, coś, co jeszcze wczoraj istniało, tej nocy definitywnie umarło. Zastanawiasz się, czy w ogóle rozpoznałabyś się w lustrze.
-45	197	entry	Rozmazany powidok mężczyzny, który kupił twój obraz, wciąż tam jest. To dziwne. Nigdy nie czułaś czegoś takiego do nikogo.
+45	197	entry	Rozmazany powidok mężczyzny, który kupił twój obraz, wciąż stoi ci przed oczami. To dziwne. Nigdy nie czułaś czegoś takiego do nikogo.
 45	202	entry	Na ten widok wykrzywiasz się z obrzydzenia, ale jesteś zbyt zmęczona, by się nie położyć. Boli cię całe ciało, tępym bólem, przez który każdy ruch wydaje się ciężki.
 45	204	entry	Gdzieś po drodze stało się jednak jedyną bronią, jaką miałaś do walki z egzystencjalną rozpaczą. Część twoich najlepszych prac powstała zamiast bezsilnego wypłakiwania się w poduszkę.
 46	4	entry	Mimowolnie czujesz lekkie ukłucie nostalgii, gdy wyobrażasz sobie to miejsce takim, jakim widywałaś je niezliczone razy: w biały dzień, tętniące życiem.
@@ -259,7 +259,7 @@
 46	158	entry	No, w moich ustach brzmiało to lepiej, ale tak, o to chodzi.
 47	3	entry	Nie myl mojej uprzejmości ze słabością. Jeszcze raz okażesz mu brak szacunku, a będziesz miała nas oboje na głowie.
 47	10	entry	Przez krótką chwilę patrzy gdzieś w pustkę. Widać, że trafiłaś w czuły punkt.
-47	26	entry	Słuchaj, wiem, że to niewiele, ale jak cholera przydałby mi się ktoś, kto pilnowałby moich pleców. Żebym i ja mogła pilnować jego.
+47	26	entry	Słuchaj, wiem, że to niewiele, ale jak cholera przydałby mi się ktoś, kto by mnie osłaniał. Żebym i ja mogła osłaniać jego.
 47	28	entry	Słuchaj, wiem, co spotkało twojego [12;stwórcę] i jak wydymano twoich ludzi. Ale ja nie przyszłam nikogo wykorzystać. Po prostu chcę iść własną drogą.
 47	35	entry	Słuchaj, nie jestem głupia. Wiem, że możesz wyjść stąd, kiedy chcesz, ze mną albo beze mnie. Proszę tylko, żebyś poświęciła mi kilka nocy.
 47	46	entry	Przeprosiny przyjęte. A teraz mów, po co przyszłaś.
@@ -278,28 +278,28 @@
 51	276	entry	Niezwykła. Miała w sobie ogień, siłę przekonań. Temperament. Uwiodła mnie. I to bez trudu. Uwierzyłam, że mnie pragnie. Dałam się nabrać i teraz tu jestem.
 51	277	entry	Był... piękny. Charyzmatyczny. Uroczy. Ciemne włosy, artystyczny nieład. Mówił z akcentem, którego nie udało mi się rozpoznać. Zainteresował się moimi pracami, kupił nawet jeden obraz. Chcę go jeszcze spotkać.
 51	287	entry	Powiedziałam, co wiem. Mogę już iść?
-51	290	entry	Teraz? Teraz pora zdecydować o twoim losie, żółtodziobko.
-51	301	entry	Co mam zrobić z tą żółtodziobką, mój książę?
-51	311	entry	Szeryfie. Zastanawiałam się, czy mogłabym zamienić słowo z tą żółtodziobką.
-51	318	entry	No cóż, żółtodziobko. Udało ci się zajść Qadirowi za skórę. To niełatwy wyczyn. Jesteś w niepewnym położeniu i potrzebujesz sojuszników. Masz szczęście, że postanowiłam zjawić się dziś na tym spotkaniu.
+51	290	entry	Teraz? Teraz pora zdecydować o twoim losie, żółtodziobie.
+51	301	entry	Co mam zrobić z tym żółtodziobem, mój książę?
+51	311	entry	Szeryfie. Zastanawiałam się, czy mogłabym zamienić słowo z tym żółtodziobem.
+51	318	entry	No cóż, żółtodziobie. Udało ci się zajść Qadirowi za skórę. To niełatwy wyczyn. Jesteś w niepewnym położeniu i potrzebujesz sojuszników. Masz szczęście, że postanowiłam zjawić się dziś na tym spotkaniu.
 51	320	entry	Sama sobie poradzę.
 51	325	entry	Nie potrzebuję sojuszników. Sama sobie poradzę.
 51	327	entry	Mogłabym przysiąc, że coś was kiedyś łączyło. O co chodziło z tą Bestią?
 51	330	entry	Tu się mylisz. Trafiłaś do jaskini potworów, tylko jeszcze o tym nie wiesz. Wydaje ci się, że wiesz, co cię czeka, ale najwyraźniej nie masz pojęcia.
 51	334	entry	Zeszłej nocy stałaś się wampirem.
 51	341	entry	W jakiś makabryczny sposób to ma sens. Zeszłej nocy piłaś krew, temu nie da się zaprzeczyć. Oddech ci nie wrócił. Serce nadal stoi.
-51	346	entry	Zaskoczyło cię to. Często odbywa się to właśnie tak, i to celowo: Qadir umyślnie trzyma cię w niewiedzy i tak dalej. Jeśli nic nie zrobimy, zetną cię. To tak pewne jak to, że po nocy nastaje dzień.
+51	346	entry	Zaskoczyło cię to. Często tak to wygląda i nie jest to przypadek: Qadir umyślnie trzyma cię w niewiedzy. Jeśli nic nie zrobimy, zetną cię. To pewne jak dzień po nocy.
 51	351	entry	Nie składam tej oferty lekkomyślnie. Jako twoja patronka wezmę za ciebie odpowiedzialność. Twoje czyny będą świadczyć o mnie. A jeśli źle, cóż... dopilnuję, żebyś poniosła konsekwencje.
 51	359	entry-menu	Zrobisz ze mnie swoją służącą?
 51	364	entry	Zaraz, czy dobrze rozumiem? Zrobisz ze mnie swoją służącą? W zamian za życie? Taki jest układ?
 51	371	entry	Skoro upierasz się przy tak przyziemnych określeniach... Tak, to właśnie jest ten „układ”, jak to elokwentnie ujęłaś. Alternatywą jest, obawiam się, ostateczna śmierć z ręki Qadira. Tutaj. Dziś w nocy.
 51	372	entry	Ależ biedactwo, ty już nie żyjesz. Mimo wszystko nie jest tak źle, jak może się wydawać. Mogę być twoją przewodniczką po tej nowej rzeczywistości. Musisz skorzystać z tej szansy... albo zginąć.
-51	373	entry	Miejmy nadzieję, że przekonasz się na własne oczy. Wiedz tylko tyle: są pewne tradycje i historia naszego społeczeństwa w tym mieście, do których mogę się odwołać.
-51	381	entry	Lojalni Spokrewnieni nowojorskiej Camarilli zgromadzeni tu tej nocy, podjęłam decyzję w sprawie tej żółtodziobki.
+51	373	entry	Miejmy nadzieję, że przekonasz się na własne oczy. Wiedz tylko tyle: nasza społeczność ma w tym mieście swoją historię i pewne tradycje, do których mogę się odwołać.
+51	381	entry	Lojalni Spokrewnieni nowojorskiej Camarilli zgromadzeni tu tej nocy, podjęłam decyzję w sprawie tego żółtodzioba.
 51	391	entry	Wszystko mogło potoczyć się inaczej, gdybyś okazała gotowość słuchania przełożonych. Niestety, twoja porywczość skazuje cię na okrutny, lecz nie niesprawiedliwy los.
 51	397	entry	To przykre, lecz konieczne. Wyrok brzmi: ostateczna śmierć. Do natychmiastowego wykonania. Qadirze?
 51	421	entry	Pogrążasz się w rozpaczy. Nie żyjesz. Ona sama to potwierdziła. A teraz masz jeszcze zostać niewolnicą?
-51	444	entry	Żółtodziobka jest już chyba gotowa odpowiadać na pytania, książę.
+51	444	entry	Żółtodziób jest już chyba gotów odpowiadać na pytania, książę.
 51	482	entry	Tak by się zdawało, Qadirze. Dobry wieczór, potomkini.
 51	490	entry	Zwraca się do ciebie książę Nowego Jorku, Hellene Panhard, potomkini Michaeli, szczeniaku.
 51	492	entry	Zwraca się do ciebie książę Nowego Jorku, Hellene Panhard, potomkini Michaeli, szczeniaku. Okaż szacunek.
@@ -309,14 +309,14 @@
 51	511	entry	A jeśli chcę je ubrudzić? Ten uparty szczeniak przyprawił mnie o niezły ból głowy. Mam ochotę się odwdzięczyć.
 51	515	entry	Wypada z sali tą samą drogą, którą tu trafiliście, a ty zostajesz z kobietą w czerwonej sukni. Bierze cię na stronę, a pozostali goście odprowadzają was wzrokiem.
 52	2	entry	Nagle zaczynasz zwracać uwagę na dźwięki i zapachy, które najpierw cię drażnią, a potem przyprawiają o mdłości. Od perfum kierowcy, których wcześniej nawet nie czułaś, zbiera ci się na wymioty. Warkot silnika działa ci na nerwy.
-52	7	entry	Uważaj na język, żółtodziobko.
+52	7	entry	Uważaj na język, żółtodziobie.
 52	17	entry	Samochód rusza dalej, a kierowca nie mówi już ani słowa. Czujesz się wyczerpana. Gniew, który z ciebie wybuchł, już tylko się tli. Ale głód nie znika.
-52	18	entry	Moja cierpliwość się kończy, żółtodziobko. Ostatnia szansa. Uspokój. Się.
-52	19	entry	Moja cierpliwość się kończy, żółtodziobko. Ostatnia szansa. Uspokój. Się.
+52	18	entry	Moja cierpliwość się kończy, żółtodziobie. Ostatnia szansa. Uspokój. Się.
+52	19	entry	Moja cierpliwość się kończy, żółtodziobie. Ostatnia szansa. Uspokój. Się.
 52	25	entry	Och, skończyłaś? Zabrakło przekleństw? Przeszła ci ochota, żeby rozwalić samochód? Dobrze. I niech tak zostanie.
 52	27	entry	Skończyłaś?
 52	36	entry	Z radia płynie klasyczny utwór. Masz pewność, że już kiedyś go słyszałaś. Erik Satie. Ta muzyka koi, pomaga się skupić. Odciąga myśli od głodu.
-52	55	entry	Trafiłaś w czuły punkt. Rzuca ci we wstecznym lusterku absolutnie wściekłe spojrzenie. Przez moment jego zawodowe opanowanie pęka.
+52	55	entry	Trafiłaś w czuły punkt. Rzuca ci we wstecznym lusterku spojrzenie pełne furii. Przez moment jego zawodowe opanowanie pęka.
 52	64	entry	Nigdy nie byłaś w środku, to nie do końca twój klimat, ale galeria ma oddanych wyznawców. Gorączkowo próbujesz sobie przypomnieć coś więcej, licząc, że pomoże ci to wybrnąć z tego, w co się wpakowałaś.
 52	72	entry	Znowu kopiesz w ściankę. Tym razem mocniej. Słyszysz trzask. Czy to ty zrobiłaś w niej wgniecenie?
 52	76	entry	Dobra. Jasne. Już dobrze. Wyrzuciłam to z siebie. Prawie. Kutafon.
@@ -328,46 +328,46 @@
 53	32	entry	Ile razy ktoś już cię oceniał, beznamiętnie albo kategorycznie, przez pryzmat twojej sztuki? Dzieliłaś się ze światem kawałkiem siebie, a w zamian czułaś się jak śmieć.
 53	34	entry	Teraz, rozglądając się wokół, masz wrażenie, że sama stałaś się kolejnym dziełem na sprzedaż, które oceni banda obrzydliwie bogatych, oderwanych od życia dupków. Chce ci się wrzeszczeć.
 53	38	entry	Dobry wieczór, Qadirze. I tobie również, potomkini.
-53	50	entry	Mój szeryfie, ta surowość jest zbędna. Ta żółtodziobka ma pełne prawo być zdezorientowana.
-53	52	entry	Mój szeryfie, ta surowość jest zbędna. Ta żółtodziobka wyraźnie nie pojmuje subtelniejszych aspektów naszego żargonu.
-53	56	entry	Dziękuję, mój szeryfie, ale potrafię przedstawić się sama. Poza tym ta żółtodziobka ma pełne prawo być zdezorientowana.
+53	50	entry	Mój szeryfie, ta surowość jest zbędna. Ten żółtodziób ma pełne prawo być zdezorientowany.
+53	52	entry	Mój szeryfie, ta surowość jest zbędna. Ten żółtodziób wyraźnie nie pojmuje subtelniejszych aspektów naszego żargonu.
+53	56	entry	Dziękuję, mój szeryfie, ale potrafię przedstawić się sama. Poza tym ten żółtodziób ma pełne prawo być zdezorientowany.
 53	58	entry	Możesz zwracać się do mnie per książę, potomkini. Wiem, że twoje wejście w nieżycie było gwałtowne, a z tego, co rozumiem, stwórca wkrótce potem cię zostawił.
 53	67	entry	Zaraz, nic nie rozumiem. O czym ty mówisz?
 53	68	entry	Uznajesz, że najlepiej milczeć i słuchać, jak sprawa się rozwinie. Masz wrażenie, że to wszystko cię przerasta.
 53	70	entry	Zaraz, mój... stwórca? Chodzi ci o tego faceta, którego poznałam w galerii?
 53	72	entry	Myślę, że za chwilę wszystko stanie się jasne. Wepchnięto cię bez ostrzeżenia w świat, o którego istnieniu nie miałaś pojęcia. Zanim jednak staniesz się jego częścią, musi odbyć się sąd.
-53	77	entry	Za chwilę będzie cię sądził dwór Nowego Jorku. Qadirze, opowiedz, proszę, jak znalazłeś tę żółtodziobkę i co się wydarzyło w drodze tutaj.
-53	80	entry	Kiedy przyjechałem to sprawdzić, jego już nie było. Została za to ta żółtodziobka.
-53	84	entry	Sama żółtodziobka okazała się wyjątkowo bezczelna i pyskliwa.
-53	91	entry	Najwyraźniej tamta pierwsza lekcja nie wystarczyła. Kiedy przyszedłem dziś po tę żółtodziobkę, nadal próbowała stawiać opór.
-53	92	entry	Najwyraźniej tamta pierwsza lekcja nie wystarczyła. Kiedy przyszedłem dziś po tę żółtodziobkę, nadal próbowała stawiać opór.
-53	95	entry	Zamieniliśmy kilka słów, ale zależało mi, żeby jak najszybciej się tu stawić, więc wezwałem ją, by poszła ze mną, co uczyniła bez oporu. To kolejna miła odmiana w mojej... zwykłej rutynie.
-53	109	entry	Najwyraźniej tamta pierwsza lekcja nie wystarczyła. Kiedy przyszedłem dziś po tę żółtodziobkę, nadal próbowała stawiać opór.
+53	77	entry	Za chwilę będzie cię sądził dwór Nowego Jorku. Qadirze, opowiedz, proszę, jak znalazłeś tego żółtodzioba i co się wydarzyło w drodze tutaj.
+53	80	entry	Kiedy przyjechałem to sprawdzić, jego już nie było. Został za to ten żółtodziób.
+53	84	entry	Sam żółtodziób okazał się wyjątkowo bezczelny i pyskliwy.
+53	91	entry	Najwyraźniej tamta pierwsza lekcja nie wystarczyła. Kiedy przyszedłem dziś po tego żółtodzioba, nadal próbowała stawiać opór.
+53	92	entry	Najwyraźniej tamta pierwsza lekcja nie wystarczyła. Kiedy przyszedłem dziś po tego żółtodzioba, nadal próbowała stawiać opór.
+53	95	entry	Zamieniliśmy kilka słów, ale zależało mi, żeby jak najszybciej się tu stawić, więc wezwałem ją, by poszła ze mną, co uczyniła bez oporu. To kolejna miła odmiana od mojej... zwykłej rutyny.
+53	109	entry	Najwyraźniej tamta pierwsza lekcja nie wystarczyła. Kiedy przyszedłem dziś po tego żółtodzioba, nadal próbowała stawiać opór.
 53	152	entry	Miała w sobie ogień, siłę przekonań. Temperament. Uwiodła mnie. I to bez trudu. Uwierzyłam, że mnie pragnie. Dałam się nabrać i teraz tu jestem.
 53	161	entry	Ostatnie zdanie wyrywa ci się niemal mimowolnie. Natychmiast robi ci się wstyd, bo brzmisz jak smutny szczeniak skomlący za swoim panem.
 53	162	entry	Tak, naprawdę chcesz jeszcze spotkać tego mężczyznę. To pragnienie głębsze niż wszystko, co dotąd czułaś. Może nawet... miłość?
 53	164	entry	Czujesz zmęczenie i gniew. Cała ta sytuacja, dzień spędzony na jakimś podziemnym parkingu, spojrzenia pełnej sali obcych ludzi... to prawie zbyt wiele, żeby przyjąć to ze spokojem.
 53	168	entry	Miała w sobie ogień, siłę przekonań. Temperament. Uwiodła mnie. I to bez trudu. Uwierzyłam, że mnie pragnie. Dałam się nabrać i teraz tu jestem.
 53	179	entry	Powiedziałam, co wiem. Mogę już iść?
-53	182	entry	Teraz? Teraz pora zdecydować o twoim losie, żółtodziobko.
-53	193	entry	Co mam zrobić z tą żółtodziobką, mój książę?
+53	182	entry	Teraz? Teraz pora zdecydować o twoim losie, żółtodziobie.
+53	193	entry	Co mam zrobić z tym żółtodziobem, mój książę?
 53	196	entry	...jestem gotów wypełnić swój obowiązek.
-53	203	entry	Szeryfie. Zastanawiałam się, czy mogłabym zamienić słowo z tą żółtodziobką.
-53	210	entry	No cóż, żółtodziobko. Jesteś w nie lada tarapatach.
+53	203	entry	Szeryfie. Zastanawiałam się, czy mogłabym zamienić słowo z tym żółtodziobem.
+53	210	entry	No cóż, żółtodziobie. Jesteś w nie lada tarapatach.
 53	217	entry	Zaraz, dobrze usłyszałam? Co on mówił o mieczu?
 53	219	entry	Mówiłaś tak, jakbyś dokładnie wiedziała, czego mu trzeba. Mogłabym przysiąc, że coś was kiedyś łączyło.
 53	226	entry	Zeszłej nocy stałaś się wampirem.
 53	233	entry	W jakiś makabryczny sposób to ma sens. Zeszłej nocy piłaś krew, temu nie da się zaprzeczyć. Oddech ci nie wrócił. Serce nadal stoi.
-53	238	entry	Zaskoczyło cię to. Często odbywa się to właśnie tak, i to celowo: Qadir umyślnie trzyma cię w niewiedzy i tak dalej. Jeśli nic nie zrobimy, zetną cię. To tak pewne jak to, że po nocy nastaje dzień.
+53	238	entry	Zaskoczyło cię to. Często tak to wygląda i nie jest to przypadek: Qadir umyślnie trzyma cię w niewiedzy. Jeśli nic nie zrobimy, zetną cię. To pewne jak dzień po nocy.
 53	240	entry	Wezmę cię pod swoje skrzydła. Jeśli będziesz miała szczęście, książę będzie dziś w dobrym nastroju, a skargi Qadira na twoje zachowanie nie wpłyną na jej osąd. To społeczeństwo ceni sobie... potulność.
 53	241	entry	Wezmę cię pod swoje skrzydła. Jeśli będziesz miała szczęście, książę będzie dziś w dobrym nastroju, a twoja uległość wobec Qadira zadziała na twoją korzyść. Może zgodzić się na ten układ, ale tylko jeśli przysięgniesz mi wierność.
 53	243	entry	Nie składam tej oferty lekkomyślnie. Jako twoja patronka wezmę za ciebie odpowiedzialność. Twoje czyny będą świadczyć o mnie. A jeśli źle, cóż... dopilnuję, żebyś poniosła konsekwencje.
 53	246	entry-menu	Zrobisz ze mnie swoją służącą?
 53	251	entry	Zaraz, czy dobrze rozumiem? Zrobisz ze mnie swoją służącą? W zamian za życie? Taki jest układ?
-53	256	entry	Chyba wiem, co postanowi książę. I jestem pewna, że Qadir wypełni swój obowiązek. Ty, moja biedna żółtodziobko, umrzesz. Tym razem na dobre.
+53	256	entry	Chyba wiem, co postanowi książę. I jestem pewna, że Qadir wypełni swój obowiązek. Ty, mój biedny żółtodziobie, umrzesz. Tym razem na dobre.
 53	258	entry	Skoro upierasz się przy tak przyziemnych określeniach... Tak, to właśnie jest ten „układ”, jak to elokwentnie ujęłaś. Alternatywą jest, obawiam się, ostateczna śmierć z ręki Qadira. Tutaj. Dziś w nocy.
 53	259	entry	Ależ biedactwo, ty już nie żyjesz. Mimo wszystko nie jest tak źle, jak może się wydawać. Mogę być twoją przewodniczką po tej nowej rzeczywistości. Musisz skorzystać z tej szansy... albo zginąć.
-53	268	entry	Lojalni Spokrewnieni nowojorskiej Camarilli zgromadzeni tu tej nocy, podjęłam decyzję w sprawie tej żółtodziobki.
+53	268	entry	Lojalni Spokrewnieni nowojorskiej Camarilli zgromadzeni tu tej nocy, podjęłam decyzję w sprawie tego żółtodzioba.
 53	278	entry	Chcę, żebyś wiedziała, że nie była to łatwa decyzja. Ty sama nie zrobiłaś nic, by zasłużyć na nasz gniew. Naprawdę przykro mi z powodu tego, co musi się stać.
 53	309	entry	Pogrążasz się w rozpaczy. Nie żyjesz. Ona sama to potwierdziła. A teraz masz jeszcze zostać niewolnicą?
 53	324	entry	Coś w jej głosie sprawia, że jej ufasz. Uświadamiasz sobie, że nie masz żadnego powodu, by się jej sprzeciwiać, absolutnie żadnego, i słyszysz, jak zaczynasz mówić.
@@ -375,22 +375,22 @@
 54	95	entry	Dobra. Spokojnie. Będę grzeczna.
 54	104	entry	No ja myślę.
 54	204	entry	Nagle zaczynasz zwracać uwagę na dźwięki i zapachy, które najpierw cię drażnią, a potem przyprawiają o mdłości. Od perfum kierowcy, których wcześniej nawet nie czułaś, zbiera ci się na wymioty. Warkot silnika działa ci na nerwy.
-54	209	entry	Uważaj na język, żółtodziobko.
+54	209	entry	Uważaj na język, żółtodziobie.
 54	213	entry	Bezsilną? No to patrz, draniu.
 54	219	entry	Samochód rusza dalej, a kierowca nie mówi już ani słowa. Czujesz się wyczerpana. Gniew, który z ciebie wybuchł, już tylko się tli. Ale głód nie znika.
-54	220	entry	Moja cierpliwość się kończy, żółtodziobko. Ostatnia szansa. Uspokój. Się.
-54	221	entry	Moja cierpliwość się kończy, żółtodziobko. Ostatnia szansa. Uspokój. Się.
+54	220	entry	Moja cierpliwość się kończy, żółtodziobie. Ostatnia szansa. Uspokój. Się.
+54	221	entry	Moja cierpliwość się kończy, żółtodziobie. Ostatnia szansa. Uspokój. Się.
 54	227	entry	Och, skończyłaś? Zabrakło przekleństw? Przeszła ci ochota, żeby rozwalić samochód? Dobrze. I niech tak zostanie.
 54	229	entry	Skończyłaś?
 54	238	entry	Z radia płynie klasyczny utwór. Masz pewność, że już kiedyś go słyszałaś. Erik Satie. Ta muzyka koi, pomaga się skupić. Odciąga myśli od głodu.
-54	256	entry	Trafiłaś w czuły punkt. Rzuca ci we wstecznym lusterku absolutnie wściekłe spojrzenie. Przez moment jego zawodowe opanowanie pęka.
+54	256	entry	Trafiłaś w czuły punkt. Rzuca ci we wstecznym lusterku spojrzenie pełne furii. Przez moment jego zawodowe opanowanie pęka.
 54	265	entry	Nigdy nie byłaś w środku, to nie do końca twój klimat, ale galeria ma oddanych wyznawców. Gorączkowo próbujesz sobie przypomnieć coś więcej, licząc, że pomoże ci to wybrnąć z tego, w co się wpakowałaś.
 54	273	entry	Znowu kopiesz w ściankę. Tym razem mocniej. Słyszysz trzask. Czy to ty zrobiłaś w niej wgniecenie?
 54	277	entry	Dobra. Jasne. Już dobrze. Wyrzuciłam to z siebie. Prawie. Kutafon.
 54	286	entry	Och, jestem pewna, że taki nikt jak ty, zwykła płotka od brudnej roboty, dobrze wie, jak to jest nie mieć nikomu nic do zaoferowania.
 54	294	entry	Znów daje o sobie znać ten tępy głód. Bezsilność boli. Przywykłaś do tego, że ludzie cię słuchają. Albo przynajmniej udają, że obchodzą ich twoje żądania.
 54	295	entry	Można by spróbować wyciągnąć coś z mężczyzny za kierownicą, ale dociera do ciebie, że wolisz rozkoszować się wspomnieniem ostatniego posiłku.
-54	296	entry	Kto by się spodziewał, ale resztę drogi spędzasz pogrążona w myślach. Wiele z nich dotyczy krwi.
+54	296	entry	Wbrew oczekiwaniom resztę drogi spędzasz pogrążona w myślach. Wiele z nich dotyczy krwi.
 54	297	entry	Wcześniej nie miałaś kiedy o tym myśleć, ale teraz uświadamiasz sobie, że jesteś... głodna? Nie, nie do końca. To nie burczenie w brzuchu przykuwa twoją uwagę.
 58	2	entry	Przez chwilę pozwalasz sobie zastanowić się, czy nadejdzie kiedyś noc, kiedy go po prostu nie będzie. Biorąc pod uwagę to, czego się dotąd dowiedziałaś, masz chyba tyle samo szans co na uruchomienie serca kablami rozruchowymi.
 58	3	entry	Zamykasz za sobą drzwi i kierujesz się do mieszkania Sophie. Obiecałaś, że ją odwiedzisz, a damie nie wypada kazać czekać. Zresztą co innego masz do roboty?
@@ -406,7 +406,7 @@
 58	76	entry	Tobie jednak... dobrze by zrobiło, gdybyś poznała kilkoro młodszych [27;Spokrewnionych] z tego miasta i sprawdziła, czy nawiążesz z kimś więź. Dla kogoś tak młodego to doświadczenie wręcz konieczne.
 58	77	entry	Ale jeśli kiedyś będziesz potrzebowała pomocy, wiedzy albo po prostu kogoś do rozmowy, możesz boleśnie się przekonać, że nikogo takiego nie masz.
 58	93	entry	„Czarownicy krwi”? Mogłabyś przysiąc, że kiedyś widziałaś ich koncert w Apollo. Chyba jednak nie chodzi o tych samych czarowników krwi.
-58	96	entry	Och, [3;potomkini], nie daj się przyłapać z taką miną, kiedy spotkasz [58;Czarnoksiężnika] twarzą w twarz. Naprawdę biegle posługują się [9;vitae] — zarówno własną, jak i cudzą — osiągając unikalne i potężne efekty.
+58	96	entry	Och, [3;potomkini], nie daj się przyłapać z taką miną, kiedy spotkasz [58;Czarnoksiężnika] twarzą w twarz. Oni naprawdę biegle posługują się [9;vitae] — zarówno własną, jak i cudzą — osiągając unikalne i potężne efekty.
 58	106	entry	W każdym razie, jeśli będziesz chciała skontaktować się z młodym [58;Tremere], słyszałam, że zwykle można go znaleźć w pewnej księgarni new age na Broadwayu. Tremere mają tam jeden ze swoich warsztatów. Gregory poda ci szczegóły.
 58	115	entry	Czy ona właśnie zadrżała? Trudno to stwierdzić przy jej zwykłej cerze, ale mogłabyś przysiąc, że nagle zrobiła się jeszcze bardziej trupio blada.
 58	130	entry	Być może słyszałaś wcześniej o klanie [54;Gangrel]. To dziki [4;klan], pozostający w kontakcie ze swoją [0;Bestią] w sposób, na który inni by się nie odważyli. Na ogół trzymają się z dala od wielkich miast, ale zdarzają się wyjątki.
@@ -415,7 +415,7 @@
 58	159	entry	Jeden z moich współpracowników opowiedział mi o niej. Uważa ją za osobę wyjątkowo utalentowaną i... świetnie zorientowaną w tym, co akurat modne wśród [28;śmiertelników]. Mnie osobiście to nie interesuje, jak już pewnie zdążyłaś zauważyć.
 58	161	entry	Jak już mówiłam, gdyby nie to, że chcę, żebyś poznała członków różnych [4;klanów] i usłyszała ich punkt widzenia, Hope niekoniecznie trafiłaby na moją listę.
 58	162	entry	Ale jeśli to, co o niej słyszałam, jest prawdą, powinnaś przynajmniej jej poszukać i dać jej szansę. Możesz być mile zaskoczona.
-58	164	entry	Cóż, to chyba już wszyscy. Mam jeszcze dziś w planach kilka wizyt towarzyskich, więc resztę zostawiam tobie. Wykorzystaj dzisiejszą i jutrzejszą noc, żeby też złożyć kilka kurtuazyjnych wizyt.
+58	164	entry	Cóż, to chyba już wszyscy. Mam jeszcze dziś w planach kilka wizyt towarzyskich, więc resztę zostawiam tobie. Wykorzystaj dzisiejszą i jutrzejszą noc, na własne kurtuazyjne odwiedziny.
 58	178	entry	Załóżmy, że nie jestem typem towarzyskim i wolałabym działać samotnie. Co wtedy?
 58	189	entry	Odniosłam wrażenie, że kontaktowanie się z wampirami spoza [2;Camarilli] jest źle widziane, ale mówisz, że ci [54;Gangrel] nie należą już do [38;sekty]. Jak to działa?
 58	195	entry	A, właśnie. Będziesz potrzebowała samochodu. Dołączysz do nas na dole?
@@ -428,13 +428,13 @@
 60	116	entry-menu	Wiem. Przyszłam pomóc.
 60	144	entry	Jeszcze mnie nie przekonałaś, ale widzę, że masz potencjał. Więc będzie tak.
 60	158	entry	Jeszcze jedna sprawa. Wciąż masz nade mną przewagę. Wygląda na to, że trochę o mnie powęszyłaś, a ja o tobie nie wiem prawie nic. Kapujesz, do czego zmierzam?
-60	169	entry	A więc to ty? [7;Żółtodziobka], którą oszczędziła ta dama z klanu [57;Toreador]. Tak, to by się zgadzało. Nie sądzę, żeby jej się spodobało, że tak swobodnie rzucasz jej nazwiskiem. Dzięki za szczerość, dzieciaku.
+60	169	entry	A więc to ty? [7;Żółtodziób], którego oszczędziła ta dama z klanu [57;Toreador]. Tak, to by się zgadzało. Nie sądzę, żeby jej się spodobało, że tak swobodnie rzucasz jej nazwiskiem. Dzięki za szczerość, dzieciaku.
 60	170	entry	Taa, jasne, dzieciaku. Nie odkrywaj kart, jeśli nie chcesz. Ta odpowiedź i tak powiedziała mi więcej, niż byś chciała.
 60	172	entry	Jedno mrugnięcie wystarcza, żebyś przegapiła, jak D'Angelo znika z fotela. Ledwie zaczynasz się rozglądać, a on już pojawia się tuż obok ciebie. Z bliska jego uśmiech jest jeszcze bardziej niepokojący.
 61	5	entry	No... jesteśmy. Czas, żebyś zdobyła pierwsze szlify.
 61	38	entry	Powiedz mi... gdybyś miała zgadywać, do którego [4;klanu] należy nasz zabójca?
 61	92	entry	Jezu, ty naprawdę jesteś zielona, co? Larson? Ten Robert Larson? [43;Primogen] [60;Cienkokrwistych]?
-61	101	entry	Na chwilę milknie i coś mamrocze do siebie, ale zbyt cicho, byś cokolwiek zrozumiała. W końcu odpala świeże cygaro. Zaciąga się i wypuszcza dym przez swój krzywy uśmiech.
+61	101	entry	Na chwilę milknie i coś mamrocze do siebie, ale zbyt cicho, byś cokolwiek zrozumiała. W końcu odpala świeże cygaro. Zaciąga się i z krzywym uśmiechem wypuszcza dym.
 62	7	entry-menu	Miałam się tu spotkać z Hope.
 62	10	entry	Gdybym powiedziała ci, że miałam się tu spotkać z Hope, to co byś mi odpowiedział?
 62	23	entry	To zwyczajny widok, na który jeszcze kilka tygodni temu nie zwróciłabyś większej uwagi, ale teraz wydaje się niepokojąco staroświecki. Czy ci ludzie nadal spędzaliby czas w ten sposób, gdyby byli nieśmiertelni?
@@ -448,7 +448,7 @@
 62	61	entry	Wygląda na to, że twoje moce nie działają przez internet. Kto by pomyślał. Gdyby twoje policzki jeszcze mogły się rumienić, byłyby teraz czerwone jak krew.
 62	69	entry	Trafiłaś do niewłaściwego pokoju, suko.
 62	80	entry	Tylko dlatego, że jesteś [27;Spokrewnioną]? Mam dla ciebie złą wiadomość.
-62	95	entry	I już znów wraca do telefonu. Przy jej drobnej budowie trudno uwierzyć, że miałaś problem, żeby ją fizycznie obezwładnić.
+62	95	entry	I już znów wraca do telefonu. Przy jej drobnej budowie aż się wierzyć nie chce, że nie dało się jej łatwo obezwładnić.
 62	96	entry	Z drugiej strony, przy nieumarłych nic nie jest tym, czym się wydaje. Zresztą nawet na tle wampirów, których dotąd spotkałaś, wygląda na ekscentryczkę i budzi ciekawość.
 62	108	entry	A tak w ogóle to jestem Hope. Skoro tu jesteś, to pewnie już o mnie słyszałaś, więc darowałam sobie uprzejmości. Chociaż jak się tak zastanowić, może darowałam ich sobie trochę za dużo.
 62	110	entry	Nadal nie mogę uwierzyć, że tak się odpaliłaś w sieci. Naprawdę próbowałaś użyć swoich mocy na ludziach, którzy jechali po tobie z cholera wie skąd. Jezu.
@@ -466,14 +466,14 @@
 62	170	entry	Dobra, wynocha. Za drzwiami w prawo, potem prosto aż do schodów i czerwone drzwi po lewej. Dalej już powinnaś trafić.
 62	175	entry	Przez minutę konfiguruje komputer, z którego wcześniej korzystałaś, po czym pogania cię, żebyś usiadła.
 62	201	entry	Czyli teraz zaczyna się striptiz? Unosisz głowę, ciekawa, jaki rodzaj występu szykuje.
-62	206	entry	Gdyby taką ranę odniósł zwykły człowiek, spodziewałabyś się też gejzeru krwi. Ale nic takiego się nie dzieje. Hope to w zasadzie trup, więc to niemożliwe.
+62	206	entry	Gdyby taką ranę odniósł ktoś żywy, spodziewałabyś się też gejzeru krwi. Ale nic takiego się nie dzieje. Hope to w zasadzie trup, więc to niemożliwe.
 62	218	entry	Seks...? Co, liczyłaś, że zacznę się przy tobie rozbierać? Kochanie, dopiero co się poznałyśmy.
 62	220	entry	Jeśli spodziewałaś się striptizu, to wybacz, rozczaruję cię. To raczej, no wiesz... transmitowana na żywo sztuka cyfrowa. Podtekst erotyczny oczywiście tu jest...
 62	236	entry	Za co, do cholery, wyrzuciłaś Masochista? To normalne, że ludzie czasem tak okazują ekscytację.
 62	254	entry	A czemu nie? Trzeba wykorzystywać każdą chwilę do maksimum, jeśli nie chcesz czuć się tak martwa, jak naprawdę jesteś. I tak czekam, więc równie dobrze mogę cię czegoś nauczyć o świecie, do którego właśnie wchodzisz.
-62	255	entry	No tak, w sumie logiczne. Raczej nie od tego zaczyna się naukę, eee, [7;żółtodziobki].
+62	255	entry	No tak, w sumie logiczne. Raczej nie od tego zaczyna się naukę, eee, [7;żółtodzioba].
 62	277	entry	Musieli ją usłyszeć. Dałaś ciała.
-62	285	entry	...ale jeśli nie uważałaś, nawet najbardziej niewinne korzystanie z sieci mogło skończyć się karą [10;ostatecznej śmierci].
+62	285	entry	...ale jeśli się nie uważało, nawet najbardziej niewinne korzystanie z sieci mogło skończyć się karą [10;ostatecznej śmierci].
 62	292	entry	Gotowa? Trzy, dwa, jeden...
 62	309	entry	Wzdycha z rezygnacją i sama wyrzuca typa z pokoju. Raczej nie jest zachwycona tym, jak to rozegrałaś. Show trwa dalej.
 62	342	entry	Szczerze mówiąc, spodziewałam się już, że wyjdziesz albo komuś o tym doniesiesz... ale tego nie zrobiłaś, prawda?
@@ -496,11 +496,11 @@
 63	179	entry	Nie sądzę, żebyś wiedziała, z kim rozmawiasz, więc wypada się przedstawić. Nazywam się Aisling Sturbridge i jestem wysoką [46;regentką] [19;Fundacji] Pięciu Dzielnic.
 63	181	entry	Słyszałam, jak rozmawiałaś z dziewczyną na dole. Ten tekst o wampirach był całkiem zgrabny. A teraz powiedz mi: czy poza beztroskim łamaniem [32;Maskarady] interesuje cię coś jeszcze?
 63	185	entry	Zakładam jednak, że nie przyszłaś tu szukać brudów na swojego [12;stwórcę]? To byłoby nierozsądne.
-63	189	entry	Aisling mierzy cię wzrokiem od stóp do głów. Jej twarz pozostaje niezmienna, ale widać, że ocenia to, co właśnie powiedziałaś.
+63	189	entry	Aisling mierzy cię wzrokiem od stóp do głów. Wyraz jej twarzy się nie zmienia, ale widać, że ocenia to, co właśnie powiedziałaś.
 63	192	entry	W jakiej sprawie tu przyszłaś?
 63	193	entry-menu	Słyszałam o Agathonie sporo dobrego.
 63	194	entry	Słyszałam o Agathonie sporo dobrego. Pomyślałam, że wpadnę i sprawdzę, ile w tym prawdy.
-63	195	entry	Mhm, schlebianie naszej próżności, jakież oryginalne. Lepiej się postaraj, [7;żółtodziobko], bo Nowy Jork pożre cię żywcem.
+63	195	entry	Mhm, schlebianie naszej próżności, jakież oryginalne. Lepiej się postaraj, [7;żółtodziobie], bo Nowy Jork pożre cię żywcem.
 63	196	entry	Rozumiem, że to wszystko wciąż jest dla ciebie nowe, więc uznam to za młodzieńczą niewiedzę, a nie chybioną próbę sarkazmu.
 63	197	entry	Najciemniej jest pod latarnią. Widziałaś witrynę. Powiedz mi, czy to nie ostatnie miejsce, w którym szukałabyś prawdziwej mistyczki.
 63	198	entry	Nie żeby edukowanie zagubionych [34;nowicjuszy] mnie nie bawiło, ale czy mogę wreszcie zapytać, po co tu przyszłaś?
@@ -510,12 +510,12 @@
 63	225	entry	Szukam sojuszników w tym mieście. Zastanawiałam się, czy rozważyłbyś współpracę.
 63	237	entry-menu	Mogłabym pomóc ci w pracy.
 63	238	entry	Mogłabym pomóc ci w pracy. Potrafię być całkiem użyteczna, a dobrze jest mieć kogoś, kto w razie czego odwzajemni przysługę.
-63	256	entry	Uprzejmie proszę, żebyś już wyszła, [7;żółtodziobko]. Mamy wiele spraw do omówienia. Spraw nieprzeznaczonych dla... niewtajemniczonych uszu.
+63	256	entry	Uprzejmie proszę, żebyś już wyszła, [7;żółtodziobie]. Mamy wiele spraw do omówienia. Spraw nieprzeznaczonych dla... niewtajemniczonych uszu.
 63	258	entry	Mierzy cię wzrokiem, jakby oceniała twoją wartość. Robi to wystarczająco długo, byś zdążyła poczuć dyskomfort.
-63	270	entry	Uprzejmie proszę, żebyś już wyszła, [7;żółtodziobko]. Mamy wiele spraw do omówienia. Spraw nieprzeznaczonych dla... niewtajemniczonych uszu.
+63	270	entry	Uprzejmie proszę, żebyś już wyszła, [7;żółtodziobie]. Mamy wiele spraw do omówienia. Spraw nieprzeznaczonych dla... niewtajemniczonych uszu.
 63	271	entry	Mierzy cię wzrokiem, jakby oceniała twoją wartość. Trwa to akurat dość długo, byś zdążyła poczuć się niekomfortowo. Gdy wreszcie odwraca spojrzenie, zwraca się do Agathona.
-63	280	entry	Uprzejmie proszę, żebyś już wyszła, [7;żółtodziobko]. Mamy wiele spraw do omówienia. Spraw nieprzeznaczonych dla... niewtajemniczonych uszu.
-63	284	entry	Wiem, że ta [7;żółtodziobka] jest kompletnie beznadziejna, jeśli chodzi o robienie dobrego pierwszego wrażenia. Ale sądzę, że powinieneś dać jej szansę, by udowodniła swoją wartość. Tylko jedną. Dziś w nocy.
+63	280	entry	Uprzejmie proszę, żebyś już wyszła, [7;żółtodziobie]. Mamy wiele spraw do omówienia. Spraw nieprzeznaczonych dla... niewtajemniczonych uszu.
+63	284	entry	Wiem, że ten [7;żółtodziób] jest kompletnie beznadziejny, jeśli chodzi o robienie dobrego pierwszego wrażenia. Ale sądzę, że powinieneś dać jej szansę, by udowodniła swoją wartość. Tylko jedną. Dziś w nocy.
 63	285	entry-menu	Zaraz, nie chciałam okazać braku szacunku.
 63	288	entry	Zaczekaj. Proszę. Nie chciałam okazać braku szacunku. Przepraszam, jeśli źle zaczęliśmy.
 63	289	entry	Pierwsze wrażenie robi się tylko raz, a ty spartoliłaś je koncertowo. Więc jeśli potrafisz powiedzieć coś naprawdę błyskotliwego, to jest właśnie ten moment. W przeciwnym razie wiesz, gdzie są drzwi.
@@ -523,17 +523,17 @@
 63	292	entry	Mijasz osłupiałą Aisling, która jednym gestem powstrzymuje wściekłego Agathona. Jakby nie patrzeć, to najwięcej emocji, jakie udało ci się z niego wycisnąć od chwili, gdy tu przyszłaś.
 63	297	entry-menu	Liczyłam raczej na partnerstwo.
 63	308	entry	Przyszłam z zamiarem zaoferowania pomocy, jeśli okaże się potrzebna. Ta oferta nadal obowiązuje.
-63	313	entry	Proszę, wyjdź, [7;żółtodziobko]. Najlepiej natychmiast, jeśli można. Poświęciliśmy ci już więcej czasu, niż mogliśmy.
-63	318	entry	Wiem, że ta [7;żółtodziobka] jest kompletnie beznadziejna, jeśli chodzi o robienie dobrego pierwszego wrażenia, ale sądzę, że powinieneś dać jej szansę, by udowodniła swoją wartość. Tylko jedną. Dziś w nocy.
+63	313	entry	Proszę, wyjdź, [7;żółtodziobie]. Najlepiej natychmiast, jeśli można. Poświęciliśmy ci już więcej czasu, niż mogliśmy.
+63	318	entry	Wiem, że ten [7;żółtodziób] jest kompletnie beznadziejny, jeśli chodzi o robienie dobrego pierwszego wrażenia, ale sądzę, że powinieneś dać jej szansę, by udowodniła swoją wartość. Tylko jedną. Dziś w nocy.
 63	320	entry	Źle mnie zrozumiałaś. Nie chodzi o to, co jesteś gotowa powiedzieć. Słowa nic nie kosztują.
-63	324	entry	Proszę, wyjdź, [7;żółtodziobko]. Najlepiej natychmiast, jeśli można. Poświęciliśmy ci już więcej czasu, niż mogliśmy.
+63	324	entry	Proszę, wyjdź, [7;żółtodziobie]. Najlepiej natychmiast, jeśli można. Poświęciliśmy ci już więcej czasu, niż mogliśmy.
 63	327	entry	Ale jeśli naprawdę jesteś gotowa coś dla nas zrobić, możesz okazać się użyteczna w naszym obecnym... położeniu.
 63	329	entry	Rzecz w tym, że liczyłam raczej na układ partnerski. Na razie bardziej przypomina to rozmowę kwalifikacyjną. Nie jesteśmy tu przecież na równej stopie.
 63	330	entry	Aisling i Agathon odwracają się do ciebie tak równo, jakby mieli to wyćwiczone. Miny im kwaśnieją i od razu wiesz, że nadepnęłaś im na odcisk.
-63	333	entry	Przychodzisz do nas, nie oferując nic wartościowego, i oczekujesz równych warunków? Jakież to naiwne... Czuję, że nieżycie okaże się dla ciebie okrutnym nauczycielem, [7;żółtodziobko].
+63	333	entry	Przychodzisz do nas, nie oferując nic wartościowego, i oczekujesz równych warunków? Jakież to naiwne... Czuję, że nieżycie okaże się dla ciebie okrutnym nauczycielem, [7;żółtodziobie].
 63	334	entry	Niestety, nie sądzę, żebyś czegokolwiek nauczyła się od nas.
 63	353	entry	Chodzi nam o jej badania. Na tym powinnaś się skupić.
-63	369	entry	Proszę, wyjdź, [7;żółtodziobko]. Najlepiej natychmiast, jeśli można. Muszę wracać do pracy. Myślę, że wiesz, gdzie jest wyjście.
+63	369	entry	Proszę, wyjdź, [7;żółtodziobie]. Najlepiej natychmiast, jeśli można. Muszę wracać do pracy. Myślę, że wiesz, gdzie jest wyjście.
 63	379	entry	Agathon kłania się raz jeszcze i rusza do wyjścia, dając ci znak, żebyś szła za nim. Wysoka [46;regentka] obserwuje, jak wychodzicie.
 64	8	entry	Musimy wyciągnąć tu Larsona bez zamieszania i tak, żeby nie zobaczyła nas jego rodzina. Jak to zawalimy, zamknie się przed nami jak nielegalny szynk w noc nalotu. Wierz mi, wiem, co mówię.
 64	14	entry	Wiesz co... Może ty to rozegrasz? Jestem ciekaw, jak sobie poradzisz.
@@ -557,20 +557,20 @@
 64	186	entry	I wreszcie, kiedy sytuacja wymagała subtelności, rozpętałaś dziewięć kręgów piekła i dorzuciłaś jeszcze dwa ekstra. Fuszerka. Nie lubię fuszerki. Przez fuszerkę giną ludzie.
 64	191	entry	Odezwę się. Dam ci znać, jak będę miał coś od Larsona. Bądź gotowa spotkać się ze mną w biurze.
 64	195	entry	Odezwę się. Dam ci znać, jak będę miał coś od Larsona. Bądź gotowa spotkać się ze mną w biurze.
-66	13	entry	Ta żółtodziobka jest ciężarem, ale przy odpowiednim prowadzeniu może stać się atutem naszej domeny.
+66	13	entry	Ten żółtodziób jest ciężarem, ale przy odpowiednim prowadzeniu może stać się atutem naszej domeny.
 66	15	entry	Czy mam rozumieć, że zgłasza się pani na ochotnika, by wziąć pod opiekę tę [3;potomkinię] bez stwórcy?
 66	16	entry	Tak. Jestem gotowa dać jej szansę i udowodnić całej domenie, że potrafi sprostać naszym oczekiwaniom. Oczywiście nie zadowoli mnie nic poza pełną współpracą.
-66	22	entry	Tak, jestem gotowa poprowadzić tę żółtodziobkę i dać naszej sekcie cenną sojuszniczkę w trudnych czasach. Ale jeśli książę pozwoli, chciałabym otrzymać nad nią Prawo Zniszczenia.
+66	22	entry	Tak, jestem gotowa poprowadzić tego żółtodzioba i dać naszej sekcie cenną sojuszniczkę w trudnych czasach. Ale jeśli książę pozwoli, chciałabym otrzymać nad nią Prawo Zniszczenia.
 66	29	entry	Warto zostawić mnie przy życiu, książę! Daj mi szansę się wykazać!
-66	47	entry	O? Więc o tym rozmawiałyście, Sophie, o jakiejś umowie? A ja sądziłem, że chcesz pomóc tej żółtodziobce z dobroci serca.
+66	47	entry	O? Więc o tym rozmawiałyście, Sophie, o jakiejś umowie? A ja sądziłem, że chcesz pomóc temu żółtodziobowi z dobroci serca.
 66	49	entry	Zaproponowałam jedynie, że wstawię się za tą potomkinią w zamian za lojalność. Nic więcej i nic mniej. Nawet do niej nie dotarło, że jest [27;Spokrewnioną]. Nie zna naszego społeczeństwa ani naszych zasad.
-66	52	entry	Przychylam się do pani prośby. Niech wszyscy wiedzą: Sophie Langley z klanu Róży zostanie patronką tej żółtodziobki. Będą traktowane jak [12;stwórca] i [3;potomkini].
+66	52	entry	Przychylam się do pani prośby. Niech wszyscy wiedzą: Sophie Langley z klanu Róży zostanie patronką tego żółtodzioba. Będą traktowane jak [12;stwórca] i [3;potomkini].
 66	53	entry	Pani Langley weźmie za nią pełną odpowiedzialność, a ja przyznaję jej Prawo Zniszczenia, jeśli uzna za stosowne z niego skorzystać.
 66	59	entry	Jak masz na imię, potomkini?
-66	70	entry	O, TERAZ pytasz o moje imię? Teraz, kiedy już nie jestem bydłem prowadzonym na rzeź, „żółtodziobka” i „potomkini” wam się znudziły?
+66	70	entry	O, TERAZ pytasz o moje imię? Teraz, kiedy już nie jestem bydłem prowadzonym na rzeź, „żółtodziób” i „potomkini” wam się znudziły?
 66	85	entry	...jeśli będziesz tak uprzejma i nam je zdradzisz.
-66	90	entry	Dobrze zatem. Ten wieczór okazał się jeszcze bogatszy w wydarzenia, niż przypuszczałam, ale skoro los [7;żółtodziobki] został rozstrzygnięty, sądzę, że możemy zakończyć nasze spotkanie.
-66	93	entry	Posyła ci spojrzenie z ukosa, którego nie da się źle zrozumieć. Będą cię obserwować. Będą cię oceniać. A w razie potrzeby cię ukarzą. Oboje opuszczają galerię.
+66	90	entry	Dobrze zatem. Ten wieczór okazał się jeszcze bogatszy w wydarzenia, niż przypuszczałam, ale skoro los [7;żółtodzioba] został rozstrzygnięty, sądzę, że możemy zakończyć nasze spotkanie.
+66	93	entry	Posyła ci spojrzenie z ukosa, którego nie da się źle zrozumieć. Będą cię obserwować. Będą cię oceniać. A w razie potrzeby cię ukarzą. Szeryf i książę opuszczają galerię.
 66	94	entry	Gdyby nie zwykła duma, z miejsca wycofałabym ofertę. Co ci przyszło do głowy, żeby tak się odszczekiwać?
 66	99	entry	Nalewa go do dwóch wysokich kieliszków. To znowu krew, co do tego nie masz wątpliwości. Wahasz się, czy ją wypić, ale na wspomnienie zeszłonocnego [8;Głodu] aż się krzywisz. Bierzesz ostrożny łyk.
 66	100	entry	Spodziewałaś się tego samego mdłego smaku co kilka godzin temu, ale tą krwią naprawdę można się delektować. Jest dymna i ciepła, przywodzi ci na myśl przytulną chatę w lesie.
@@ -589,7 +589,7 @@
 66	207	entry	Traktuj mnie jak mentorkę i zwierzchniczkę, a ja będę traktować cię jak lojalną służkę i uczennicę. Ze mną możesz zajść daleko. Beze mnie zagubisz się w bezlitosnej nocy. A do tego nie możemy dopuścić.
 66	211	entry	Mimo to będę wymagać, byś we wszystkim podporządkowała się mojej woli. Ale skoro jestem twoją mentorką i zwierzchniczką, będę też traktować cię jak lojalną służkę i uczennicę. Ze mną możesz zajść daleko.
 66	212	entry	Beze mnie i bez odpowiedniego prowadzenia stałabyś się oczywistym zagrożeniem dla [32;Maskarady]. Właśnie dlatego po zniknięciu twojego [12;stwórcy] [11;książę] chciała pozbyć się również ciebie.
-66	215	entry	Uśmiech, który przybiera, przypomina ci to, co działo się z tobą przy Latynosce. Nie jest jednak podniecający, raczej magnetyczny. Trudno ci się sprzeciwić.
+66	215	entry	Uśmiech, który ci posyła, przypomina ci to, co działo się z tobą przy Latynosce. Nie jest jednak podniecający, raczej magnetyczny. Trudno ci się sprzeciwić.
 66	220	entry	Sophie prowadzi cię do luksusowego srebrnego Rolls-Royce'a i zaprasza, byś usiadła z tyłu. Szofer, barczysty, gładko ogolony facet w średnim wieku, natychmiast rusza.
 66	243	entry	Ale nie wszystko, co słyszałaś o wampirach, jest prawdą. Niektóre zagrożenia znane z ludowych podań to tylko legendy albo, z rzadka, drobna niedogodność. Czosnek, płynąca woda...
 66	316	entry	Chyba pogrąża się w myślach i na chwilę milknie, a ty rozważasz wszystko, czego udało ci się dziś dowiedzieć.
@@ -597,14 +597,14 @@
 66	318	entry	W głowie kłębi ci się mnóstwo pytań, ale jedno wraca uparcie: jakie miejsce powinnaś zająć w tej nowej rzeczywistości?
 66	331	entry	Mam mieszkanie, do którego mogłabym wrócić. Spać tam. Zresztą mam tam wszystkie swoje rzeczy.
 66	333	entry	Po tej całej rozmowie o służbie i bezpieczeństwie będę rozczarowana, jeśli nikt nie będzie tam czekał, żeby rano zrobić mi kawę...
-66	335	entry	Nie bądź śmieszna. Nie jesteś już [7;żółtodziobką] bez [12;stwórcy] na łasce surowego Qadira — a nawet on, jak sądzę, nie trzymałby cię tam ani chwili dłużej, niż to konieczne. Chodź na górę.
+66	335	entry	Nie bądź śmieszna. Nie jesteś już [7;żółtodziobem] bez [12;stwórcy] na łasce surowego Qadira — a nawet on, jak sądzę, nie trzymałby cię tam ani chwili dłużej, niż to konieczne. Chodź na górę.
 66	338	entry	W środku jest wszystko, czego można oczekiwać od nowoczesnego mieszkania, a nawet kilka rzeczy, które jeszcze poprzedniej nocy uznałabyś za zbędne, w tym grube rolety w oknach.
 66	347	entry	Tak, całkiem nieźle. Zmieniłabym tu parę rzeczy. Podmieniłabym ze dwa obrazki. Może pomalowałabym ściany na inny kolor...
 66	349	entry	A to ma jakieś znaczenie? Dostałabym inne, gdybym powiedziała „nie”?
 66	353	entry	Cóż, byłabym wdzięczna, gdybyś powstrzymała się od zmian. Naprawdę bardzo lubię tutejszy wystrój.
 66	354	entry	Nie wątpię, ale byłabym wdzięczna, gdybyś powstrzymała się od zmian. A przynajmniej najpierw skonsultowała je ze mną...
 66	370	entry	Wciąż wracasz myślami do życia, które zostawiłaś za sobą. Do ludzi, z którymi powinnaś się skontaktować, do rzeczy, które chciałabyś zabrać ze swojego mieszkania... zastanawiasz się, kiedy w ogóle będziesz mieć na to szansę.
-66	375	entry	Nalewa go do dwóch wysokich kieliszków. Ledwo możesz się doczekać, aż poda ci twój. Skupiasz na nim całą uwagę. To krew, co do tego nie masz wątpliwości, ale tym razem wcale ci to nie przeszkadza.
+66	375	entry	Nalewa go do dwóch wysokich kieliszków. Nie możesz się doczekać, aż poda ci twój. Skupiasz na nim całą uwagę. To krew, co do tego nie masz wątpliwości, ale tym razem wcale ci to nie przeszkadza.
 68	6	entry	Czyli wysoka [46;regentka] jest twoim [12;stwórcą]? Dobrze zrozumiałam?
 68	14	entry-menu	Nie wiem, po prostu spróbowałam.
 68	17	entry	Bez konkretnego powodu. Miałam krótką listę i po prostu trafiło na ciebie.
@@ -651,14 +651,14 @@
 69	143	entry	To wszystko jest nie w porządku. Mam wrażenie, że ją skrzywdziłam. Że ją wykorzystałam.
 69	150	entry-menu	Próbowałam, ale...
 69	159	entry	Żartujesz sobie? Nie piłam jej krwi. Tej dziewczynie trzeba pomóc. Jesteście chorzy.
-69	162	entry	Takim podejściem trafisz prosto w objęcia [0;Bestii]. Dobrze. Zapomnij, że kiedykolwiek znowu podzielę się z tobą kimkolwiek z mojego stada. Niewdzięczny [40;szczeniaku].
+69	162	entry	Takim podejściem trafisz prosto w objęcia [0;Bestii]. Dobrze. Zapomnij, że jeszcze kiedyś podzielę się z tobą kimś z mojego stada. Niewdzięczny [40;szczeniaku].
 69	165	entry	Próbowałam, ale... nie potrafiłam. Nie mogłam znieść zapachu. Ani smaku.
 69	172	entry	Tamci ludzie w sali. Wszyscy byli jak zaczarowani. Nawet ja byłam pod twoim urokiem. Co to było?
 69	177	entry	Przy Julie mogłaś poćwiczyć pożywianie się w kontrolowanych warunkach. Teraz czas na prawdziwe łowy. A to będzie wymagało od ciebie większego wysiłku.
 69	186	entry	Czas pokaże. Musisz odkryć je sama. Gdy dotrzemy na miejsce, eksperymentuj. Próbuj różnych rzeczy. Idź za instynktem i intuicją — one poprowadzą Krew.
 69	215	entry	Jak przypuszczałaś, para graczy — dwóch mężczyzn, sprawnych, ale starszych, może pod sześćdziesiątkę — kończy właśnie mecz. Są tam sami. Czas działać.
 69	224	entry	A przynajmniej tak wyobrażałaś sobie dalszy ciąg. Zamiast tego kobieta zauważa cię wcześniej i omija szerokim łukiem. Ruszasz za nią, a ona przechodzi z pospiesznego marszu w nerwowy trucht.
-69	237	entry	Ale wtedy coś się w tobie budzi. Pewność siebie, urok, który może już kiedyś miałaś, ale który teraz urósł wielokrotnie.
+69	237	entry	Ale wtedy coś się w tobie budzi. Pewność siebie, urok, który może już kiedyś miałaś, ale który teraz stał się wielokrotnie silniejszy.
 69	255	entry	Kiedy wgryzasz się w odsłoniętą szyję, ogarnia cię melancholia. Nie chodzi nawet o poczucie winy, że wybrałaś właśnie ją — choć to też — ale o nieoczekiwany przypływ empatii, jaki wywołuje smak jej krwi.
 69	283	entry	Nie masz zbyt wiele czasu, by się nią nacieszyć, bo bliskość kumpli skejtera sprawia, że czujesz się odsłonięta. W pośpiechu kończysz pić i zaciągasz chłopaka pod pawilon.
 69	284	entry	Kiedy się odwracasz, uświadamiasz sobie, że nie jesteś sama.
@@ -698,13 +698,13 @@
 69	478	entry-menu	Próbowałam, ale ta krew była okropna.
 69	479	entry	Moje „wybredne gusta” znowu dały o sobie znać. Nie potrafiłam się zmusić, żeby napić się krwi tego faceta, chociaż go ugryzłam.
 69	480	entry	To pech. Obawiam się, że nie mam gotowego rozwiązania. Będziesz musiała zaufać swoim instynktom. Im szybciej zrozumiesz, czego właściwie szukasz u [39;żywiciela], tym lepiej.
-69	484	entry	Czy wcześniej nieświadomie mijałaś na ulicy podobne sytuacje? Ile innych tajemnic minęłaś, nie znając ich prawdziwej natury?
+69	484	entry	Czy wcześniej nieświadomie ocierałaś się o podobne sytuacje? Obok ilu innych tajemnic zdarzyło ci się przejść na ulicy, nie znając ich prawdziwej natury?
 69	485	entry	Twoje [26;schronienie] wygląda dokładnie tak, jak zostawiłaś je kilka godzin temu. Chociaż do świtu jeszcze daleko, czujesz zmęczenie. Dzisiaj dowiedziałaś się o sobie czegoś ważnego i potrzebujesz czasu, żeby to przetrawić.
 70	6	entry-menu	Poradzę sobie sama.
 70	7	entry-menu	Próbowałam ubrać się niepozornie.
 70	8	entry-menu	Miałam ważniejsze rzeczy na głowie.
 70	9	entry	Nie musisz się tak nade mną trząść, Sophie. Poradzę sobie sama.
-70	10	entry	Jestem pewna, że tak, mała [7;żółtodziobko].
+70	10	entry	Jestem pewna, że tak, mały [7;żółtodziobie].
 70	11	entry	Próbowałam ubrać się niepozornie, ze względu na [32;Maskaradę].
 70	13	entry	Miałam ważniejsze rzeczy na głowie niż zakupy.
 70	18	entry-menu	Kiedyś przyjaźniłam się z dziennikarzem.
@@ -715,7 +715,7 @@
 70	54	entry	Będziesz cieszyła się moją ochroną.
 70	56	entry	Pora, żebyś już poszła. Mam własne sprawy do załatwienia.
 70	69	entry	„Hej!” — wrzeszczysz i przebiegasz przez ulicę. To mężczyzna, którego na pewno już gdzieś widziałaś: okrągły, blady, taki, co spędził zbyt wiele czasu w źle wietrzonych pomieszczeniach przesiąkniętych dymem papierosowym.
-70	75	entry	Pamiętasz tę twarz, przyciemniane okulary z fotografii obok podpisu pod artykułem w jakiejś brukowej gazecie, którą czytałeś kiedyś tylko po to, żeby zabić czas. Coś o celebrytach, skandalu, seksie...
+70	75	entry	Pamiętasz tę twarz i przyciemniane okulary. Takie zdjęcie widniało obok nazwiska autora w jakiejś brukowej gazecie, którą czytałaś kiedyś tylko po to, żeby zabić czas. Coś o celebrytach, skandalu, seksie...
 70	76	entry	Nazywa się Frank Dougherty. Widziałaś go kiedyś na ulicy z aparatem przed klubem nocnym. Pewnie czekał, aż wyjdzie stamtąd ktoś ważny, żeby zrobić mu zdjęcie.
 70	79	entry	Ty też tam byłaś, a zabawne było to, że zdjęcie Dougherty'ego pokazywało ledwie czubek góry lodowej. W końcu obowiązywała zasada: ciężko pracować i ostro się bawić.
 70	84	entry-menu	Jestem twoją wielką fanką!
@@ -731,8 +731,8 @@
 70	200	entry	Kiedyś przyjaźniłam się z dziennikarzem.
 70	215	entry	Od chwili, gdy cię zobaczyłam, miałam ochotę ci przywalić.
 71	259	entry	Nie byłaś w kościele od chwili, gdy stałaś się wampirem. Albo [27;Spokrewnioną], jak to się eufemistycznie mówi. Musiałaś skupić się na rzeczach konkretnych i praktycznych, takich jak przetrwanie i pożywianie się.
-71	260	entry	Poznałaś podstawy wampirzego istnienia, ale wciąż nie masz jasnego pojęcia, co to wszystko naprawdę znaczy.
-71	261	entry	Katedra św. Jana Teologa to jeden z symboli Nowego Jorku. Raz już zdarzyło ci się wejść do środka, gdy byłaś dużo młodsza. Zachwyciła cię wtedy jej gotycka fasada.
+71	260	entry	Poznałaś podstawy wampirzego istnienia, ale wciąż nie do końca rozumiesz, co to wszystko naprawdę znaczy.
+71	261	entry	Katedra św. Jana Teologa to jeden z symboli Nowego Jorku. Raz już zdarzyło ci się wejść do środka, gdy byłaś dużo młodsza. Już wtedy zachwyciła cię jej gotycka fasada.
 71	264	entry	Dyskretnie wchodzisz do katedry. Szybko nauczyłaś się, że dla wampira to kluczowa umiejętność — poruszać się tak, by nikt cię nie zauważył.
 71	265	entry	Architektura katedry uderza cię z całą siłą, gdy idziesz między ławami. Jeśli architekt chciał, byś poczuła się mała wobec chwały Boga, to cel osiągnął.
 71	274	entry	Minęło wiele czasu, odkąd się modliłaś. Zastanawiasz się, czy Bóg w ogóle słucha stworzeń takich jak ty.
@@ -746,8 +746,8 @@
 71	357	entry	Chciałem, żebyś poznała ojca Anthony'ego. A przynajmniej go zobaczyła, poczuła jego obecność. Zastanawiałaś się, skąd się wzięło to uczucie?
 71	361	entry	Na początku myślałam, że to przez ten kościół, ale potem dotarło do mnie, że to bije od niego. Od księdza.\n
 71	367	entry	To jego wiara sprawia, że tak się czujesz. Jego chroni to, w co wierzy, a ty należysz do potępionych. Zastanawiałaś się kiedyś, jaka jest rola wampira w Bożym dziele stworzenia?\n
-71	368	entry	Zastanawiasz się nad tym. Oczywiście myślałaś już, o co w tym wszystkim chodzi. Czy to sprawa Boga, czy natury — wciąż nie masz pojęcia, co naprawdę znaczy być wampirem.
-71	382	entry	Sama zadajesz sobie te same pytania. Wiem, że tak.
+71	368	entry	Milkniesz na moment. Oczywiście zastanawiałaś się już, o co w tym wszystkim chodzi. Czy to sprawa Boga, czy natury — wciąż nie masz pojęcia, co naprawdę znaczy być wampirem.
+71	382	entry	Ty też zadajesz sobie te pytania. Wiem, że tak.
 71	403	entry	Zadaj sobie tylko jedno pytanie — czy w obecności ojca Anthony'ego czułaś się boska?
 71	404	entry-menu	Czy ja tu przyszłam tylko po to, żeby gadać o religii?
 71	420	entry	Łatwiej byłoby zignorować jego słowa, gdyby to, czego doświadczyłaś, nie było tak realne. Ojciec Anthony był święty. Wiesz, że to prawda. Ale co to właściwie znaczy?
@@ -763,14 +763,14 @@
 72	123	entry	Głos Franka staje się piskliwy. Wiesz, że trafiłaś w punkt już przy pierwszym strzale.
 72	134	entry	Frank nie jest pięknym mężczyzną, ale zdążyłaś się już nauczyć, że żyły każdego śmiertelnika potrafią być fascynujące, jeśli patrzeć na nie dostatecznie długo. Wobec krwi wszyscy są równi. Młody czy stary, bogaty czy biedny, każdy jest dla ciebie pożywieniem.
 72	139	entry	Mimo wszystko zdążyłaś polubić Franka. Chcesz, żeby jego ostatnie chwile były przyjemne.
-72	145	entry	Nauczyłaś się już, że każdy śmiertelnik smakuje trochę inaczej, bo życie zostawia ślady w krwi płynącej w jego żyłach. Przebijają się przez nią emocje, sprawiając, że każde żerowanie jest inne.
-72	148	entry	W jego krwi była głębia, którą potrafisz docenić. Nauczyłaś się już, że ocenianie jakości krwi po wyglądzie śmiertelnika to błąd, a Frank jest na to doskonałym dowodem.
+72	145	entry	Nauczyłaś się już, że każdy śmiertelnik smakuje trochę inaczej, bo życie zostawia ślady we krwi płynącej w jego żyłach. Przebijają się przez nią emocje, sprawiając, że każde żerowanie jest inne.
+72	148	entry	W jego krwi była głębia, którą potrafisz docenić. Zdajesz sobie sprawę, że ocenianie jakości krwi po wyglądzie śmiertelnika to błąd, a Frank jest na to doskonałym dowodem.
 72	151	entry	W chwili gdy postanowiłaś wyssać Franka do sucha, przestałaś widzieć w nim człowieka. To tylko posiłek, nic więcej.
 72	164	entry	Wgryzasz się głęboko w szyję Franka i pijesz do ostatniej kropli. Rozkoszujesz się tym, napawasz się zabijaniem i wmawiasz sobie, że zrobiłaś to, by chronić Sophie.
 72	165	entry	Potem zostawiasz ciało tam, gdzie leży. Pobiłaś go tak mocno, że przyczyna śmierci nie pozostawia wątpliwości.
 72	204	entry	Mówisz jak zawodowiec. Robiłeś już coś takiego.
-72	222	entry	Wrzeszcząc z pierwotnego strachu, Frank odwraca się i ucieka. W panice potyka się, próbując biec szybciej, niż pozwalają mu nogi. Jesteś niemal pewna, że już nie wróci — przynajmniej nie z własnej woli. Coś w pokazie twojej siły naprawdę do niego dotarło.
-72	223	entry	Dobrze jest poczuć moc, jaką dysponujesz jako jedna z [27;Spokrewnionych]. Mimo to zastanawiasz się, czy ostentacyjne demonstrowanie swoich możliwości było dobrym pomysłem.
+72	222	entry	Wrzeszcząc z pierwotnego strachu, Frank odwraca się i ucieka. W panice potyka się, próbując biec szybciej, niż pozwalają mu nogi. Jesteś niemal pewna, że już nie wróci — przynajmniej nie z własnej woli. Twój pokaz siły naprawdę zrobił na nim wrażenie.
+72	223	entry	Dobrze jest poczuć moc, jaką dysponujesz jako jedna ze [27;Spokrewnionych]. Mimo to zastanawiasz się, czy ostentacyjne demonstrowanie swoich możliwości było dobrym pomysłem.
 73	1	entry	Od ostatniego spotkania z Benoitem inaczej patrzysz na kościoły. Nie wiesz do końca, co wydarzyło się wtedy w środku, ale było prawdziwe ponad wszelką wątpliwość. Poczułaś to.
 73	1	entry-menu	Od ostatniego spotkania z Benoitem inaczej patrzysz na kościoły. Nie wiesz do końca, co wydarzyło się wtedy w środku, ale było to nieuniknienie realne. Poczułaś to.
 73	2	entry	Kiedy Benoit wspomniał, że zbyt długie przebywanie w pobliżu kogoś o takiej wierze jak ojciec Anthony w końcu zabiłoby nieumarłą istotę taką jak ty, uwierzyłaś mu.
@@ -797,25 +797,25 @@
 73	167	entry	Patrzysz na Benoita. Wiedziałaś, że coś przed tobą ukrywa, ale wśród rozmów o [18;Kainie] i Pierwszym Mieście zupełnie o tym zapomniałaś. Teraz pozostaje tylko pytanie: co to właściwie znaczy?
 75	1	entry	Już w drodze do katedry robisz się nerwowa. Byłaś tu dwa razy i dwa razy wydarzyło się coś złego. Albo prawie się wydarzyło, bo w obu przypadkach uciekłaś.
 75	3	entry	Być może ma rację. Może to tchórzostwo chować się za racjonalizacjami, skoro wiesz, co czułaś. Świętość księdza i własne potępienie.
-75	4	entry	Idąc ku drzwiom katedry, spoglądasz na ławkę, na której siedziałaś, gdy pierwszy raz spotkałaś Benoita. Czeka na ciebie, siedząc i kontemplując gotycką architekturę świątyni.
+75	4	entry	Idąc ku drzwiom katedry, spoglądasz na ławkę, na której siedziałaś, gdy pierwszy raz spotkałaś Benoita. Czeka na ciebie, zapatrzony w gotycką architekturę świątyni.
 75	5	entry-menu	Nie byłam pewna, czy przyjdę.
 75	9	entry	Nie byłam nawet pewna, czy po ostatnim razie chcę jeszcze z tobą rozmawiać.
 75	12	entry	Rozumiem. Cieszę się, że jednak zdecydowałaś się przyjść.
 75	15	entry	Miałaś trochę czasu, żeby pomyśleć o tym, o czym rozmawialiśmy.
-75	24	entry	Powinnaś wystrzegać się pychy. To odwrotna strona pobożności.
+75	24	entry	Powinnaś wystrzegać się pychy. To druga strona pobożności.
 75	35	entry	Zostawiasz Benoita przy ławce w parku i szybkim krokiem odchodzisz. Było już z tym tyle kłopotów, że po prostu nie możesz dłużej ryzykować.
 75	39	entry	Jednego o [27;Spokrewnionych] nauczyłaś się na pewno: nie brakuje im wysokiego mniemania o sobie.
-75	59	entry	Odkąd zostałaś [6;Spokrewniona], gorąco i zimno właściwie przestały mieć znaczenie, a jednak teraz czujesz, jakby całą twoją skórę zalewała fala bodźców. Strach i przerażenie cię paraliżują.
+75	59	entry	Odkąd zostałaś [6;Spokrewniona], gorąco i zimno właściwie przestały mieć znaczenie, a jednak teraz czujesz, jakby całą twoją skórę zalewała fala bodźców. Paraliżuje cię przerażenie.
 75	80	entry	Nadszedł czas, moja przyjaciółko. Musisz zdecydować, czy jesteś gotowa na zbawienie. Dowiedź swojej wiary: obejmij ojca i pozwól, by otoczył cię jego blask.
 75	83	entry-menu	Tak! Jestem gotowa!
-75	85	entry	Coś uderza cię w twarz i upadasz na kolana. Gdybyś była człowiekiem, krew zalałaby ci ubranie. Teraz czujesz tylko w ustach odłamki własnych zębów.
+75	85	entry	Coś uderza cię w twarz i upadasz na kolana. Gdybyś była człowiekiem, krew zalałaby ci ubranie. Teraz czujesz w ustach tylko odłamki własnych zębów.
 75	89	entry	Jesteś potępiona. To ma boleć. Klęknij i przyjmij błogosławieństwo.
 75	91	entry	Tak! Jestem gotowa!
 75	100	entry	Proszę, ojcze... ona nawet nie wierzy. Nie tak naprawdę.
 75	121	entry	Maska opada i rozumiesz, że chce, żebyś płonęła pod dotykiem ojca Anthony'ego, nawet jeśli będzie musiał cię do tego zmusić.
 75	122	entry	Poruszasz się tak szybko, że dla większości przechodniów jesteś tylko rozmazaną smugą, ruchem, który znika, zanim zdążą zwrócić na niego uwagę.
 75	127	entry	Leżysz nieruchomo w smrodzie śmieci. W takich chwilach jesteś wdzięczna za to, że nie musisz oddychać.
-75	132	entry	Jesteś bezpieczna, ale to, co wynika z tego przeżycia, budzi niepokój. Co to właściwie znaczy? Czy to w wymiarze praktycznym, czy duchowym, będziesz musiała długo o tym myśleć.
+75	132	entry	Jesteś bezpieczna, ale to, co wynika z tego przeżycia, budzi niepokój. Co to właściwie znaczy? W wymiarze praktycznym czy duchowym, tak czy inaczej będziesz musiała długo o tym myśleć.
 75	142	entry	W normalnych okolicznościach mogłabyś zabić ojca Anthony'ego bez większego wysiłku. Nieważne, jak silny ma umysł, fizycznie to tylko stary człowiek.
 75	153	entry	Trudno powiedzieć, co w dzisiejszych czasach znaczą słowa takie jak zbawienie czy potępienie, ale to, co czułaś w obecności ojca Anthony'ego, jest faktem, któremu nie da się zaprzeczyć.
 75	154	entry	Kluczem jest ojciec Anthony i jego wiara. Mogłabyś wejść do kościoła i przyciskać krzyż do serca, ile dusza zapragnie.
@@ -829,20 +829,20 @@
 75	206	entry	A teraz powinnaś już iść.
 75	208	entry	Jako wampir masz chronić [32;Maskaradę] i właśnie to zrobiłaś.
 75	209	entry	Postąpiłaś słusznie.
-76	8	entry	Idąc śladem tylu śmiertelników wokół, zatrzymujesz się na rogu ulicy i niby od niechcenia rozglądasz po okolicy, jakbyś próbował przypomnieć sobie, gdzie skręcić.
+76	8	entry	Jak wielu śmiertelników wokół zatrzymujesz się na rogu ulicy i niby od niechcenia rozglądasz po okolicy, jakbyś próbował przypomnieć sobie, gdzie skręcić.
 76	10	entry	Kawałek dalej, tam, skąd przyszedłeś, grupka pijanych młodych mężczyzn głośno kłóci się o baseball. Za nimi stoi niewyraźna postać, prawie nie do zauważenia.
 77	4	entry	Wychodzisz na ulicę, żeby pokazać stalkerowi, że wiesz o jego obecności. Czas skończyć tę niedorzeczną szopkę.
 77	5	entry	To najwyraźniej coś poważnego i sama tego nie rozgryziesz. Musisz poprosić Sophie o pomoc. Z pewnością ma doświadczenie z różnego rodzaju prześladowcami, niewidzialnymi i nie tylko.
-77	10	entry	Krążysz po ulicach i na przemian masz pewność, że każdy napotkany człowiek to wrogi agent, który na ciebie poluje, albo że twój stalker zrobił sobie wolną noc.
+77	10	entry	Krążysz po ulicach i raz masz pewność, że każdy napotkany człowiek to wrogi agent, który na ciebie poluje, a raz, że twój stalker zrobił sobie wolną noc.
 77	18	entry	Mogłabyś spędzić jeszcze kilka godzin, próbując znaleźć kobietę, która cię śledzi, ale w swoim skurczonym, nieumarłym sercu wiesz, że to daremne. Już jej nie ma.
-77	19	entry	[25;Ghul] wpuszcza cię do mieszkania Sophie. Nie jesteś pewna, ilu ma służących, ale od ich służalczości przechodzą cię ciarki. To efekt wampirzej krwi czy po prostu osobowości Sophie?
+77	19	entry	[25;Ghul] wpuszcza cię do mieszkania Sophie. Nie jesteś pewna, ilu jest tu służących, ale od ich uniżoności przechodzą cię ciarki. To efekt wampirzej krwi czy po prostu osobowości Sophie?
 77	25	entry-menu	Jestem śledzona!
 77	28	entry	Jestem śledzona! Jakiś świr włóczy się za mną od kilku nocy i nie potrafię go zgubić.
 77	29	entry	Czyli przyprowadziłaś go tutaj? Doceniam inicjatywę.
 77	41	entry	Powinnaś bardziej uważać. Przydzielę jednego z moich sług, żeby pilnował twojego [26;schronienia].
 77	41	entry-menu	Powinnaś bardziej uważać. Przydzielę jednego z moich sług, żeby pilnował twojego [26;schronienia].
 78	2	entry	Gdy odwiedzasz [26;schronienie] Sophie, zatrzymuje cię portier. Bywałaś tu już tyle razy, że cię rozpoznaje. Mówi, że ktoś zostawił dla ciebie wiadomość.
-78	8	entry	„Mam to, o co prosiłaś. Wszystko, każdy szczegół. To większe szaleństwo, niż możesz sobie wyobrazić. Spotkajmy się w motelu Beautiful View w Queens. Czekam na ciebie.”
+78	8	entry	„Mam to, o co prosiłaś. Wszystko, każdy szczegół. To większe szaleństwo, niż możesz sobie wyobrazić. Spotkajmy się w motelu Beautiful View w Queens. Czekam na ciebie”.
 78	10	entry	Pod wpływem impulsu wracasz na ulicę. I tak nie miałaś u Sophie nic pilnego do zrobienia. O wiele lepiej będzie wrócić z prawdziwymi informacjami.
 78	17	entry	W głębi motelu trafiasz na salonik, który w czasach świetności mógł aspirować do luksusu i przepychu. Teraz wszystko się tu lepi i masz wrażenie, że po wyjściu trzeba będzie wyprać ubranie.
 78	32	entry	Zatrzymujesz się na moment, zastanawiając się, co robić. Nie jesteś przyzwyczajona do Franka w takim stanie.
@@ -855,7 +855,7 @@
 78	116	entry	Półprzytomna z bólu zataczasz się w stronę holu, gdy nóż błyskawicznie wbija ci się w bark i zaraz się cofa, gotowy do następnego pchnięcia.
 78	123	entry	Jedno jest jasne: omal nie zginęłaś.
 78	124	entry	Każdy człowiek umarłby od ran, które odniosłaś. Ty wciąż tu jesteś i zastanawiasz się, co założyć, zanim wyruszysz na spotkanie z Sophie.
-78	127	entry	Na szczęście błogosławieństwom Krwi wszystko jedno, czy wykazujesz się odwagą, czy tchórzostwem.
+78	127	entry	Na szczęście Krew wspiera cię tak samo, czy wykazujesz się odwagą, czy tchórzostwem.
 78	130	entry	Komandosi są szybsi, niż się spodziewałaś. Kiedy udaje ci się podnieść, są już przy drzwiach na zaplecze. Zataczając się, chwytasz mijany regał i przewracasz go za sobą.
 78	143	entry	Znasz na pewno tylko jedno wyjście: to, którym tu weszłaś. Przebiegasz obok napastników w stronę holu.
 78	155	entry	Dopiero po sekundzie dociera do ciebie, że kule wbiły ci się w plecy. Jesteś ranna, obolała, ale nie ma czasu o tym myśleć.
@@ -881,16 +881,16 @@
 79	41	entry	Witam, Sophie... [var=PlayerName]. Czy dobrze zapamiętałam? Dobry wieczór wam obu. Rozumiem, że jest ktoś jeszcze, kogo chcecie dziś przedstawić [41;dworowi]?
 79	60	entry	[42;Szeryf] roztacza aurę czystej grozy. Wygląda jak pierwotna siła natury, która przyszła po ciebie, a ty nie możesz zrobić absolutnie nic, tylko kulić się ze strachu.
 79	61	entry	[0;Bestia] w tobie wrzeszczy i mogłabyś przysiąc, że wtórują jej instynkty niektórych innych gości.
-79	62	entry	To zupełnie coś innego niż wszystko, czego doświadczyłaś w jego obecności podczas swojej burzliwej pierwszej nocy jako wampir. Biorąc wszystko pod uwagę, naprawdę potraktował cię wtedy łagodnie.
+79	62	entry	To coś zupełnie innego niż wszystko, czego doświadczyłaś w jego obecności podczas swojej burzliwej pierwszej nocy jako wampir. Jeśli się nad tym zastanowić, naprawdę potraktował cię wtedy łagodnie.
 79	67	entry	Słyszałeś [11;księcia]. Wstawaj. Idziemy.
 79	82	entry	Zostajesz sama. Szybko rozglądasz się wokół.
 79	84	entry	Głośny, piskliwy śmiech przyciąga twoją uwagę do mężczyzny w okularach, którego widziałaś z Sophie w noc wydania wyroku. Krąży po sali i zagaduje kolejnych gości.
 79	85	entry	Czujesz na sobie czyjś wzrok. Zwyczajnie ubrany, niepozorny mężczyzna stoi samotnie przy kolumnie i cię obserwuje. Kiedy zauważa, że go dostrzegłaś, speszony odwraca wzrok.
-79	90	entry	Mężczyzna zauważa twoje zainteresowanie, ale mija kilka minut, zanim robi sobie przerwę w obchodzeniu gości i możesz do niego podejść. Patrzy na ciebie pytająco.
+79	90	entry	Mężczyzna zauważa twoje zainteresowanie, ale mija kilka minut, zanim robi sobie przerwę w rozmowach z gośćmi i możesz do niego podejść. Patrzy na ciebie pytająco.
 79	94	entry-menu	Chciałam ci podziękować.
 79	95	entry-menu	Chciałam zapytać o Sophie.
 79	96	entry-menu	Chciałam zapytać o Camarillę.
-79	97	entry	Chciałabym ci podziękować za to, że mnie oszczędziłaś, [11;książę]. Rozumiem, że to nie była łatwa decyzja, i chciałam wyrazić swoją szczerą wdzięczność.
+79	97	entry	Chciałabym ci podziękować za to, że mnie oszczędziłaś, [11;książę]. Rozumiem, że to nie była łatwa decyzja, i jestem szczerze wdzięczna.
 79	102	entry	Chciałam zapytać o Sophie. Wiele uczy mnie o tym... społeczeństwie i jego zwyczajach, ale sama o sobie mówi niewiele.
 79	104	entry	Przez moment boisz się, że popełniłaś gafę, nadepnęłaś [11;księciu] na odcisk, obraziłaś ją. Ale wtedy na jej twarzy pojawia się protekcjonalny uśmiech.
 79	106	entry	Gdybyś zadała to samo pytanie dwadzieścia lat temu, z przyjemnością uraczyłabym cię całą masą pikantnych szczegółów na jej temat, ale dziś? W mojej sytuacji nie mogę plotkować o poddanych. To niestosowne.
@@ -900,7 +900,7 @@
 79	154	entry	Mam wrażenie, że nie zrozumiałaś, co miałem na myśli. To okulary. Na co się zdadzą, jeśli są brudne?
 79	179	entry	Nie jestem tu... szczególnie lubiany. Dziwi mnie, że w ogóle chciałaś ze mną rozmawiać. Ale jesteś nowa, więc pewnie nie wiesz.
 79	184	entry	Nie wiem, czy uważałaś tamtej nocy, ale kiedy [11;książę] wspomniała, że część jej rady jest „innego zdania” w kwestii tego, czy należy cię stracić... chodziło o mnie. To ja byłem tym „innym zdaniem”.
-79	191	entry	Moje powody? Zwykły zdrowy rozsądek. Nie powinno się obwiniać cię za to, że zostałaś napadnięta, a do tego w gruncie rzeczy zamordowana. Ale, jak uwielbia powtarzać Qadir: „[44;Tradycje] są jasne”...
+79	191	entry	Moje powody? Zwykły zdrowy rozsądek. Nie należy cię winić za to, że zostałaś napadnięta, a do tego w gruncie rzeczy zamordowana. Ale, jak uwielbia powtarzać Qadir: „[44;Tradycje] są jasne”...
 79	194	entry	Słuchaj, nie chcę być niegrzeczny i doceniam, że podeszłaś, ale... dobra rada? Trzymaj się ode mnie z daleka.
 79	212	entry	Hej, [11;książę], nie chciałem, nie wiedziałem, ja nie...
 79	214	entry	Odruch bezwarunkowy: twój wzrok przykleja się do czerwonych kropli i czujesz ukłucie [8;Głodu]. Choć piłaś dziś krew, najwyraźniej wciąż za mało, by naprawdę kontrolować instynkt.
@@ -915,15 +915,15 @@
 79	276	entry	Fanka mojej roboty? Ciekawe. Byłaś o włos od poznania jej na własnej skórze... Myślałem, że wrócą do ciebie raczej paskudne wspomnienia.
 79	277	entry	Muszę jednak przyznać, że byłem równie zaskoczony jak [11;książę], kiedy tak ochoczo rzuciłaś się powstrzymać tamtego [14;Anarchistę] przed ucieczką... byłem pewien, że Valerie cię ubiegnie.
 79	278	entry	Ciekawe, jak to jest zaprowadzić jagnię na rzeź, tak jak zrobiłaś to dziś. Czujesz jakiś żal? Wyrzuty sumienia? Z przyjemnością będę zgadywał.
-79	285	entry	Dobranoc, [7;żółtodziobko].
+79	285	entry	Dobranoc, [7;żółtodziobie].
 79	291	entry	Zastanawiam się, czy mógłbyś powiedzieć mi coś o Sophie. Dużo mówi o [2;Camarilli] i różnych innych sprawach, ale sama prawie nic o niej nie wiem.
 79	292	entry	Och, o Sophie mogę ci powiedzieć co nieco. Rzeczy, których nie chciałaby, żebyś usłyszała. Na przykład to, że jest mściwą manipulantką. Ale z drugiej strony, kto z nas, [27;Spokrewnionych], taki nie jest?
-79	294	entry	To właśnie robimy, [7;żółtodziobko]. Istniejemy przez stulecia i kłamiemy. Swoim rodzinom, przyjaciołom, kochankom; innym [27;Spokrewnionym], [12;stwórcom] i [3;potomkom]. Samym sobie.
+79	294	entry	To właśnie robimy, [7;żółtodziobie]. Istniejemy przez stulecia i kłamiemy. Swoim rodzinom, przyjaciołom, kochankom; innym [27;Spokrewnionym], [12;stwórcom] i [3;potomkom]. Samym sobie.
 79	297	entry	I uważaj na siebie. Namieszałaś mi w statystykach, więc będę ci się bacznie przyglądał.
 79	319	entry	Nie jestem tu... szczególnie lubiany. Dziwi mnie, że w ogóle chciałaś ze mną rozmawiać. Ale jesteś nowa, więc pewnie nie wiesz.
 79	326	entry	Nie wiem, czy uważałaś tamtej nocy, ale kiedy [11;książę] wspomniała, że część jej rady jest „innego zdania” w kwestii tego, czy należy cię stracić... chodziło o mnie. To ja byłem tym „innym zdaniem”.
 79	332	entry	Nie żeby brakowało mi wdzięczności, ale z czystej ciekawości... jakie miałeś powody?
-79	333	entry	Moje powody? Zwykły zdrowy rozsądek. Nie powinno się obwiniać cię za to, że zostałaś napadnięta, a do tego w gruncie rzeczy zamordowana. Ale, jak uwielbia powtarzać Qadir: „[44;Tradycje] są jasne”...
+79	333	entry	Moje powody? Zwykły zdrowy rozsądek. Nie należy cię winić za to, że zostałaś napadnięta, a do tego w gruncie rzeczy zamordowana. Ale, jak uwielbia powtarzać Qadir: „[44;Tradycje] są jasne”...
 79	336	entry	Słuchaj, nie chcę być niegrzeczny i doceniam, że podeszłaś, ale... dobra rada? Trzymaj się ode mnie z daleka.
 79	350	entry	Kiedy ja stanęłam przed sądem, [11;książę] naradziła się z [43;primogenami]. Czemu nie zrobiła tego dziś?
 79	360	entry	Nie zrozum mnie źle, ale... trochę mnie rozczarowałaś. Swoje powody możesz zachować dla siebie, ale muszę powiedzieć, że to, jak ochoczo rzuciłaś się na tamtego faceta... było trochę bez serca.
@@ -951,13 +951,13 @@
 79	447	entry	Przyprowadziłam cię tu, bo chcę, żebyś mi zaufała. Kiedy mówiłam, że musisz zachowywać się nienagannie, by nie zaszkodzić mojej pozycji na [41;dworze], mówiłam serio. Ale to nie wszystko.
 79	449	entry	Możesz przychodzić tu zawsze, kiedy będziesz chciała mnie o coś zapytać. Także wtedy, gdy wpadniesz w kłopoty... choć mam nadzieję, że to nie będzie się zdarzać często.
 79	450	entry	Chciałabym, żebyś przyszła tu jutro, kiedy się obudzisz. Będę miała z tobą coś do omówienia.
-79	459	entry	Muszę jeszcze dopilnować kilku spraw, zanim porozmawiamy. Cierpliwości, [7;żółtodziobko].
+79	459	entry	Muszę jeszcze dopilnować kilku spraw, zanim porozmawiamy. Cierpliwości, [7;żółtodziobie].
 80	5	entry	Nie ma żadnych innych informacji. Wygląda na to, że dostałaś tajemnicze zaproszenie na następną noc.
 81	2	entry	Gdyby ktoś mnie zapytał o los, kiedy jeszcze byłem człowiekiem, odpowiedziałbym, że to zabobon i bzdury. Że każdy jest kowalem swojego losu.
 81	3	entry	Ta wiara rozsypała się w chwili, gdy najbogatsza kobieta w Stanach Zjednoczonych — ta naprawdę najbogatsza, a nie taka, której twarz widuje się w gazetach, rzecz jasna — zatopiła mi zęby głęboko w szyi.
 81	6	entry	Proszę, naprawdę nie ma powodu do wrogości. Posłuchaj jeszcze chwilę.
 81	18	entry	Pewnie cię ciekawi, skąd wiem o twoim przylocie na lotnisko JFK.
-81	20	entry	Zabrać cię tu prosto z samolotu i pozwolić ci się obudzić w tak obcym miejscu, to było nieco... desperackie, za co przepraszam.
+81	20	entry	To, że trafiasz tu prosto z samolotu i budzisz się w tak obcym miejscu, jest nieco... desperackie, za co przepraszam.
 81	23	entry	Ale właśnie dlatego, że ją cenię, poproszę cię o zwrot przysługi. Tylko tobie mogę zaufać, że zrobisz to dobrze... i nie zwrócisz przy tym na siebie uwagi.
 82	2	entry	Hej. Przyjechałem po ciebie. Pani Langley chce się z tobą zobaczyć.
 82	12	entry	Te ostatnie dwie noce były miłe. Miałam wolność, inicjatywę... no cóż, wszystko, co dobre, szybko się kończy.
@@ -981,15 +981,15 @@
 82	124	entry	Wygląda na to, że właśnie ciebie szukałam. Może znowu zadzwonisz do swojego szefa, tym razem dla mnie?\n
 82	125	entry	Hę? Nie, źle słyszałaś. Spadaj.
 82	126	entry	Słyszałam przed chwilą, jak rozmawiasz... „Pan K” to przypadkiem nie Kaiser?
-82	146	entry	Z kimś, kto będzie ostro wkurwiony, że polowałeś w jego [21;domenie], koleś. Mówię ci, nie zazdroszczę.
+82	146	entry	Z kimś, kto będzie ostro wkurwiony, że polowałaś w jego [21;domenie], mała. Mówię ci, nie zazdroszczę.
 82	176	entry	Trzeba się chwilę poszarpać — facet jest silniejszy, niż się spodziewałaś — ale dzięki swoim mocom dajesz radę go obezwładnić. Po kilku uderzeniach w szczękę mężczyzna odpływa z bólu.
-82	204	entry	Przez moment jesteś niemal pewien, że to, co widzisz w środku samochodu, to tylko naćpana krew menela, która jeszcze raz daje o sobie znać.
+82	204	entry	Przez moment jesteś niemal pewna, że to, co widzisz w środku samochodu, to tylko naćpana krew menela, która jeszcze raz daje o sobie znać.
 82	208	entry	Na obitej skórą kanapie nagle znikąd pojawia się mężczyzna, który usiłuje zachować coś na kształt dostojnej pozy. Jesteś absolutnie pewna — to Kaiser.
 82	209	entry	W otoczeniu przygaszonych ekranów jego rysy wyglądają jeszcze potworniej, niż sobie wyobrażałaś — same ostre kąty poskręcanej kości, zmasakrowane ciało i krzywe zęby.
 82	214	entry	O, gratulacje, imbecylu. Mogłeś to zrobić, zanim oddałeś pieprzony telefon. Puść ją wreszcie.
 82	223	entry	No więc przyjechałem i jestem wkurwiony. O ile nie szukasz śmierci, zakładam, że coś dla mnie masz. Dawaj to albo zacznij kombinować, jak będziesz pić krew z kłami wepchniętymi we własną dupę.
 82	240	entry	Dzieciaku, jesteś tu nowa, więc uznam, że tego nie słyszałem. Chcesz ten adres? Będziesz musiała sobie na niego zapracować.
-82	241	entry	Mam nawet świetny pomysł. Tak. Coś odpowiedniego dla tak gorliwej [7;żółtodziobki] jak ty. Więcej wkrótce. Czekaj na wieści.
+82	241	entry	Mam nawet świetny pomysł. Tak. Coś odpowiedniego dla tak gorliwego [7;żółtodzioba] jak ty. Więcej wkrótce. Czekaj na wieści.
 82	246	entry	A teraz bądź tak uprzejma i wypierdalaj z mojego samochodu.
 82	249	entry	Dźwięk, który wydaje z siebie [56;Nosferatu], ma być śmiechem... chyba. Jeśli to cokolwiek innego, to jesteś prawie pewna, że zaraz padnie trupem.
 82	255	entry	Ale teraz, jeśli nie chcesz, żebym się naprawdę wkurwił, sama trafisz do wyjścia.
@@ -999,7 +999,7 @@
 82	263	entry	Lepiej się zastanów. Przyniosłam ci to, czego chciałeś. A ty jesteś nam coś winien. Nie bądź głupi.
 82	267	entry	Chcesz ten adres? Będziesz musiała sobie na niego zapracować. A teraz, skoro mnie wkurwiłaś, będziesz musiała napracować się jeszcze bardziej.
 82	269	entry	Posyła ci najbrzydszy i najbardziej odrażający uśmiech, jaki w życiu widziałaś. Przez niego wygląda jak antropomorficzna pirania.
-82	270	entry	Wypierdalaj, zanim zmienię zdanie i zrobię sobie z ciebie przekąskę, [7;żółtodziobko].
+82	270	entry	Wypierdalaj, zanim zmienię zdanie i zrobię sobie z ciebie przekąskę, [7;żółtodziobie].
 82	271	entry	Jesteś prawie pewna, że to już koniec. Wysiadasz, zamykasz za sobą drzwi, a samochód natychmiast zaczyna cofać. Nieprzezroczyste szyby przesuwają się obok ciebie i wkrótce limuzyna odjeżdża.
 83	36	entry	Wspomnienie lodowato błękitnych oczu twojego [12;stwórcy] szydzi z ciebie, kusi, by pokazać, kto tu rządzi, i udowodnić, że masz dość odwagi, by brać to, czego chcesz.
 83	45	entry	Jedna twarz na nocnych ulicach Nowego Jorku przyciąga twój wzrok. Nie potrafisz oderwać oczu. Miałaś robić coś innego, ale co dokładnie... to teraz nieistotne.
@@ -1009,7 +1009,7 @@
 84	10	entry	Tej nocy zabiłaś człowieka. I zrobiłaś to bardzo blisko swojego [26;schronienia].
 84	15	entry	Nie możesz dopuścić, by to się powtórzyło. Nie możesz już ignorować [8;Głodu] tak długo jak ostatnio.
 85	2	entry	To Jackie, pomagier Kaisera, którego poznałaś niedawno. Kiwnięciem głowy zachęca cię, żebyś podeszła.
-85	3	entry	Widać, że po tym, co kazałaś mu zrobić przy waszym ostatnim spotkaniu, jest spięty i podejrzliwy. Ręce trzyma jednak na widoku — oznaka dobrej woli?
+85	3	entry	Widać, że po tym, co kazałaś mu zrobić przy waszym ostatnim spotkaniu, jest spięty i podejrzliwy. Ręce trzyma za to na widoku — oznaka dobrej woli?
 85	5	entry	Na jego twarz wróciły kolory, które zniknęły, gdy się na nim pożywiłaś. Mimo to widać, że po tamtym spotkaniu nadal jest spięty i podejrzliwy.
 85	18	entry	Ręce trzyma na widoku i wygląda na dość rozluźnionego. Nie spuszcza jednak wzroku z ulicy, jakby chciał się upewnić, że jesteś sama.
 85	26	entry	„Dostaniesz butelkę. Weź ją, powiedz «Grazie» i wyjdź. Nie pytaj o cenę ani o nic innego, po prostu wyjdź. Kiedy będziesz ją miała, wróć do naszego Jackiego i daj mu znać”.
@@ -1031,28 +1031,28 @@
 85	131	entry	Musiałaś przekroczyć ograniczenia prędkości, żeby zdążyć na czas, ale jesteś. Willets Point to zupełnie inna sceneria. Choć tuż obok stoi stadion, okolica to jedno wielkie poprzemysłowe śmietnisko.
 85	151	entry	Słyszałem, że na Mulberry była strzelanina. Mówiłem ci, żebyś trzymała się pieprzonego scenariusza, nie? Masz tę butelkę? Dawaj.
 85	155	entry	Tak, to jest to. Widzę, że umiesz się przydać nie tylko dzięki temu swojemu wdziękowi subtelnemu jak taran. Dobrze wiedzieć.
-85	156	entry	Tak, to jest to. Dobrze. Już miałem ci spuścić solidny wpierdol, gdybyś nie dowiozła towaru, ale widzę, że nie jesteś całkiem bezużyteczna.
-85	167	entry	Jasne, [7;żółtodziobko], skoro tak na to patrzysz. Jeśli kiedyś znowu będę czegoś od ciebie potrzebował, wyślę Jackiego, pasuje?
+85	156	entry	Tak, to jest to. Dobrze. Byłem gotów spuścić ci solidny wpierdol, gdybyś nie dowiozła towaru, ale widzę, że nie jesteś całkiem bezużyteczna.
+85	167	entry	Jasne, [7;żółtodziobie], skoro tak na to patrzysz. Jeśli kiedyś znowu będę czegoś od ciebie potrzebował, wyślę Jackiego, pasuje?
 85	169	entry	Czas, żebyś wysiadła.
 85	173	entry	Thomas Arturo. Poznałaś go kilka nocy temu w [23;Elizjum]. Tego piskliwego śmiechu nie da się pomylić z żadnym innym.
 85	174	entry	To ten mężczyzna z [23;Elizjum], ten w okularach i z nienagannym gustem do garniturów. Ostatnio nie miałaś okazji zamienić z nim słowa.
 85	177	entry	Ależ oczywiście! I jakież wspaniałe pierwsze wrażenie zrobiłaś! Pani Langley bez wątpienia postąpiła słusznie, biorąc cię pod swoje skrzydła. Jestem pewien, że ona też tak uważa, prawda, Sophie?
 85	185	entry	Thomas Arturo. Słyszałem o tobie. Miło, bardzo miło.
 85	189	entry	Oczywiście żartuję. Żartuję. I tak już miałem wychodzić, więc nie będę wam przeszkadzał. Dobranoc, Sophie. [var=PlayerName]. Greguś.
-85	197	entry	Nie byłabym aż tak surowa, [7;żółtodziobko]. Ale rzeczywiście, trzeba się do niego przyzwyczaić.
+85	197	entry	Nie byłabym aż tak surowa, [7;żółtodziobie]. Ale rzeczywiście, trzeba się do niego przyzwyczaić.
 85	202	entry-menu	Tak, ale najpierw musiałam zrobić dla niego jeszcze jedną robotę.
 85	203	entry	Tak, mam to, ale dane, które mu zaproponowałaś, już znał. Musiałam zrobić dla niego jeszcze jedną robotę, zanim dał mi tę kartę.
 85	205	entry	Mam to. Dał mi tę kartę. Wybacz, że kazałam ci czekać.
 85	207	entry	Hej, to nie fair. Narobiłam się jak wół, żeby zdobyć dla ciebie tę kartę. Przydałoby się trochę więcej wdzięczności.
 85	214	entry-menu	Musiałam zdobyć dla niego butelkę.
-85	215	entry	Wysłał mnie na całą osobną wyprawę po butelkę wina do sklepu w NoLicie. Musiałam używać haseł i tak dalej...
+85	215	entry	Wysłał mnie na osobną wyprawę po butelkę wina do sklepu w NoLicie. Musiałam używać haseł i tak dalej...
 85	216	entry-menu	Najpierw musiałam uporać się z jego sługą.
 85	225	entry	Jak myślisz, czemu chciałam, żebyś to TY się nim zajęła? Doceniam twoje poświęcenie, naprawdę.
 85	226	entry	Otwiera kopertę i patrzy na kartę. Rozpoznajesz to samo pismo, które widziałaś wcześniej w liście Kaisera, ale nie dostrzegasz szczegółów. Sophie szeroko otwiera oczy.
-85	227	entry	Tak. Doskonale. Muszę poprosić o zwrot kilku przysług. Przez najbliższe noce będę zapewne zajęta. Pozwalam ci wykazać się odrobiną inicjatywy, moja droga podopieczna. Wkrótce się z tobą skontaktuję.
+85	227	entry	Tak. Doskonale. Muszę upomnieć się o kilka przysług. Przez najbliższe noce będę zapewne zajęta. Pozwalam ci wykazać się odrobiną inicjatywy, moja droga podopieczna. Wkrótce się z tobą skontaktuję.
 85	228	entry	Po tych słowach Sophie odprowadza cię do wyjścia. Resztę nocy możesz spędzić, jak tylko chcesz.
 86	1	entry	Sophie prosi cię dziś o spotkanie i wygląda na to, że sprawa jest pilna. Kiedy przychodzisz, już czeka, wyraźnie pogrążona w myślach. Mija kilka minut niezręcznej ciszy, zanim się odzywa.
-86	26	entry	Myślę, że najlepiej będzie, jeśli przedstawisz się jako ktoś, kto chciałby dołączyć do [14;Anarchistów]. [7;Żółtodziobka], która szuka swojego miejsca. O mnie i o spotkaniu wspomnij dopiero wtedy, gdy porozmawiasz bezpośrednio z Torque'iem.
+86	26	entry	Myślę, że najlepiej będzie, jeśli przedstawisz się jako ktoś, kto chciałby dołączyć do [14;Anarchistów]. [7;Żółtodziób], który szuka swojego miejsca. O mnie i o spotkaniu wspomnij dopiero wtedy, gdy porozmawiasz bezpośrednio z Torque'iem.
 86	34	entry	Sposób pozostawiam tobie, ale pamiętaj, że musisz to załatwić sama. Ja nie mogę się w to mieszać, stawka jest zbyt wysoka.
 86	37	entry	W sprawie z Kaiserem udowodniłaś, że potrafisz doprowadzić rzecz do końca, nawet jeśli wymaga to dodatkowego zachodu. Ufam, że to zadanie załatwisz jak najszybciej i w jak największej tajemnicy.
 86	42	entry-menu	Jeszcze się na to nie zgodziłam.
@@ -1063,7 +1063,7 @@
 86	60	entry	Sporo słyszałaś o [14;Anarchistach] i o ich miejscu w polityce [27;Spokrewnionych], ale własne zdanie o tej frakcji możesz oprzeć tylko na krótkim spotkaniu w Corona Park.
 86	67	entry	Okazji jest tu aż nadto. Uznajesz, że najłatwiej będzie znaleźć kogoś lekko podpitego, kto wpadnie ci w oko, i sprawdzić, czy zechce spełnić twoją zachciankę.
 86	79	entry	W młynie, który właśnie rozkręcił się pod sceną, miga ci czyjaś twarz. To były... kły? Jesteś niemal pewna, że u jednej z dziewczyn widziałaś kły.
-86	90	entry	Wciąż kipi złością i na moment szczerzy kły, ale nauczyłaś się już, na co zwracać uwagę u [27;Spokrewnionych]. Jesteś niemal pewna, że jest jedną z was.
+86	90	entry	Wciąż kipi złością i na moment szczerzy zęby. Wiesz już, na co zwracać uwagę u [27;Spokrewnionych]. Jesteś niemal pewna, że jest jedną z was.
 86	95	entry	Szukam dziewczyny o imieniu Mia. Słyszałam, że często bywa w tym klubie.
 86	103	entry-menu	Słyszałam, że ma kontakty.
 86	104	entry	Słyszałam co nieco o jej kontaktach. Chciałabym przez nią poznać pewną osobę.
@@ -1071,7 +1071,7 @@
 86	108	entry-menu	Chciałam poznać lokalną legendę.
 86	109	entry	Po prostu chciałam ją poznać. Jest tu trochę lokalną legendą.
 86	111	entry-menu	Słyszałam, że jest niezła.
-86	112	entry	Hej, bez ściemy? Słyszałam, że jest całkiem niezła.
+86	112	entry	Hej, tak bez ściemy: słyszałam, że jest całkiem niezła.
 86	118	entry	Kiedy odchodzi grupka, która wcześniej zamawiała drinki, zajmujesz po niej stolik i dalej obserwujesz, co się dzieje przy barze. Mija jakieś dwadzieścia minut, zanim podchodzi do ciebie kobieta.
 86	120	entry	Carol powiedziała mi, że chciałaś pogadać. Chodź za mną za bar.
 86	124	entry-menu	Słyszałam, że kręci cię Anarchia.
@@ -1081,7 +1081,7 @@
 86	152	entry-menu	Jestem niezależna.
 86	153	entry	Jestem niezależna. Nikomu się nie kłaniam.
 86	154	entry	Chyba z [2;Camarillą]. Ale chciałabym to zmienić.
-86	162	entry	Jakie to urocze. Słuchaj, [7;żółtodziobko], nie możesz być aż tak świeża w tej grze i nie stanąć po czyjejś stronie. Te skurwysyny z [37;Drugiej Inkwizycji] aż się palą, żeby dobrać się do takich naiwnych dzieciaków jak ty.
+86	162	entry	Jakie to urocze. Słuchaj, [7;żółtodziobie], z tak krótkim stażem nie możesz sobie pozwolić na to, żeby nie stanąć po czyjejś stronie. Te skurwysyny z [37;Drugiej Inkwizycji] aż się palą, żeby dobrać się do takich naiwnych dzieciaków jak ty.
 86	166	entry	Jeśli to jakiś sprytny podstęp, żeby wygryźć mnie z mojej [21;domeny], albo jeśli przyszłaś tu szpiegować mnie i [14;Ruch], dopilnuję, żebyś nie cieszyła się nieżyciem zbyt długo. Jasne?
 86	190	entry	Ja pierdolę, od jak dawna ty nie żyjesz, że już gadasz jak jakaś cholerna [22;starsza]!
 86	192	entry	To, co właśnie powiedziałaś? Kompletna bzdura. Fałszywa alternatywa. Większość z nas jest ostatnio całkiem nieźle zorganizowana pod wodzą Bossa Callihana.
@@ -1091,7 +1091,7 @@
 86	252	entry	Jeszcze jedna drobna rzecz. Torque będzie wiedział, że o niego pytałaś. Potrafię bardzo dokładnie opisywać ludzi. Jeśli zobaczy cię choćby w pobliżu swojej meliny, pożałujesz.
 87	7	entry	Barmankę już znasz. Ona jednak chyba cię nie rozpoznaje. Tamtej nocy musiałaś być dla niej tylko kolejną klientką w morzu obcych twarzy.
 87	35	entry	I rzeczywiście, przy toaletach prawie nieprzytomny klient aż prosi się o czyjąś uwagę. Podtrzymujesz go, jakbyś chciała pomóc mu ustać prosto. Z ust jedzie mu alkoholem.
-87	36	entry	Wpijasz się w jego szyję tuż nad podkoszulkiem. Pijesz ostrożnie, tylko odrobinę i szybko, więc nie masz czasu naprawdę rozsmakować się w krwi. Ale i tak od dawna nie piłaś nic, co tak bardzo przypominałoby piwo.
+87	36	entry	Wpijasz się w jego szyję tuż nad podkoszulkiem. Ostrożnie i szybko upijasz tylko odrobinę, więc nie masz czasu naprawdę rozsmakować się we krwi. Ale i tak od dawna nie piłaś nic, co tak bardzo przypominałoby piwo.
 87	39	entry	Wymyka się przez główną salę i wychodzi na zewnątrz. Na pewno wie, czym jesteś. Idziesz za nim, gotowa puścić się w pościg, ale on po prostu stoi pod barem i pali papierosa.
 87	42	entry	Heh, tak myślałem. Gapiłaś się na mnie wcześniej w barze. Czego chcesz?
 87	52	entry	Tak, byłam tu ostatnio na koncercie.
@@ -1147,7 +1147,7 @@
 88	162	entry	Jesteś ledwo przytomna. Nie da się stwierdzić, dokąd cię zabierają ani jak długo to potrwa.
 88	165	entry	Zabawne. Myślałem, że próbuje zwiać. Nieważne. Pakować ją na łódź, chłopcy.
 88	166	entry	Jesteś ledwo przytomna. Nie da się stwierdzić, dokąd cię zabierają ani jak długo to potrwa.
-88	182	entry	No proszę, wracamy do siebie, co? Podobno masz charakterek, hę? Vincencie, powiedziałbyś, że ta [7;żółtodziobka] ma charakterek?
+88	182	entry	No proszę, wracamy do siebie, co? Podobno masz charakterek, hę? Vincencie, powiedziałbyś, że ten [7;żółtodziób] ma charakterek?
 88	191	entry	Pięść trafia cię w brzuch jak meteoryt. Jesteś niemal pewna, że gdyby cios był choć trochę mocniejszy, kręgosłup pękłby ci jak gałązka.
 88	200	entry-menu	Bo chciałam spotkać się z Torque'iem?
 88	201	entry	Czy chodzi o to, że chciałam spotkać się z Torque'iem?
@@ -1155,7 +1155,7 @@
 88	207	entry	A, owszem. Głupia nie jesteś. Miła odmiana.
 88	213	entry-menu	Skończyłeś już ten obrzydliwy wywód?
 88	217	entry	Skończyłeś już ten obrzydliwy wywód?
-88	220	entry	Och, [7;żółtodziobko]. Nie masz pojęcia, z kim zadarłaś.
+88	220	entry	Och, [7;żółtodziobie]. Nie masz pojęcia, z kim zadarłaś.
 88	231	entry	Czyżby? Interesujące. Ciekawe, dlaczego chciałaby, żeby jej protegowana rozmawiała z kimś takim jak Mia?
 88	232	entry	Naprawdę? A w jakim celu chciałaś się z nią spotkać?
 88	234	entry-menu	Chciałam skontaktować się z Torque'iem.
@@ -1170,9 +1170,9 @@
 88	252	entry	Po prostu chciałam dowiedzieć się czegoś o [14;Anarchistach], więc zapytałam ją o Ruch.
 88	253	entry	Och, [3;potomkini], trzeba było przyjść z tym do mnie! To ja jestem [14;Ruchem Anarchistów] w Nowym Jorku i nikt tego nie ukrywa. Postawiłaś na złego konia, o czym z pewnością wkrótce się przekonasz.
 88	254	entry	Właściwie o niczym. Kazała mi spierdalać. No to spierdoliłam.
-88	256	entry	Widzisz, nie było to takie trudne, prawda? Oczywiście nie mam pewności, ile z tego, co mi powiedziałaś, było prawdą, a ile warte jest tyle, co końskie gówno z zeszłej nocy...
+88	256	entry	Widzisz, nie było to takie trudne, prawda? Oczywiście nie mam pewności, ile z tego, co mi powiedziałaś, było prawdą, a ile jest warte tyle, co końskie gówno z zeszłej nocy...
 88	260	entry	Wystarczy, Vincencie. Zostaw ją.
-88	266	entry	Czas się zbierać, Vincencie. Wracaj łodzią. Zostaw tu [7;żółtodziobkę]. Myślę, że ma sporo do przemyślenia.
+88	266	entry	Czas się zbierać, Vincencie. Wracaj łodzią. Zostaw tu [7;żółtodzioba]. Myślę, że ma sporo do przemyślenia.
 88	275	entry	Ciągle odmawiasz, myśląc tylko o tym, że gdybyś poprosiła go o pięć minut postoju, mogłabyś raczyć się jego ciepłą krwią, aż nasyciłabyś [0;Bestię]. Wysączyć go do cna. Nikt by się nie dowiedział.
 88	287	entry	Wciąż jesteś słaba. Wciąż nie do końca poskładana. Musisz odpocząć. Jutro znów będziesz musiała się pożywić.
 88	294	entry	Innej nocy może byś się oparła. Dziś jesteś zbyt zmęczona, zbyt sfrustrowana, zbyt słaba.
@@ -1214,7 +1214,7 @@
 89	118	entry	Kto wie, może. Rozejrzałam się i wyglądało czysto.
 89	120	entry	Wystawiliśmy. Dostałam znać o twoim przyjściu kilka minut temu. Po prostu sprawdzam, czy uważałaś.
 89	123	entry	Powinnaś wiedzieć, że to Torque chciał się z tobą spotkać. Ja byłam temu przeciwna. Przy Bruce'ie okazałaś się dość bezużyteczna. Carol, barmanka, wspomniała jednak, że przynajmniej próbowałaś, więc dobre i to.
-89	124	entry	Nie spodobał mi się twój żart moim kosztem. Kiedy skontaktowałam się z Kaiserem, żeby przycisnąć go w sprawie Bruce'a, ten drań po prostu ryczał ze śmiechu. Jesteś mi coś winna za urażoną dumę, dupku.
+89	124	entry	Nie spodobał mi się twój żart moim kosztem. Kiedy skontaktowałam się z Kaiserem, żeby przycisnąć go w sprawie Bruce'a, ten drań po prostu ryczał ze śmiechu. Jesteś mi coś winna za urażoną dumę, małpo.
 89	125	entry	Powinnam rozwalić ci ten głupi łeb za to, że w wiadomości wskazałaś Panhard. Chwilę trwało, zanim do mnie dotarło, że po prostu wpisałaś pierwsze, co przyszło ci do głowy. I tak musiałam trochę zaryzykować, żeby to sprawdzić.
 89	126	entry	Powinnam rozwalić ci ten głupi łeb za to, że w wiadomości wskazałaś Qadira. Chwilę trwało, zanim do mnie dotarło, że po prostu wpisałaś pierwsze, co przyszło ci do głowy. Musiałam uważać, żeby nie podpaść naszemu drogiemu [42;szeryfowi].
 89	130	entry	Nie okazałaś się szczególnie pomocna w barze. Carol, barmanka, wspomniała, że się starałaś, ale jak się domyślasz, w tym mieście jest mnóstwo [30;pijawek], które używają żeńskich zaimków.
@@ -1224,7 +1224,7 @@
 89	138	entry	Chyba że po prostu strzelałaś na oślep, a jeśli tak, to pierdol się za to, że przez ciebie musiałam prześwietlać tego obleśnego typa. Chodź, Torque jest tam.
 89	139	entry	Chyba że po prostu strzelałaś na oślep, a jeśli tak, to skopię ci dupę, kiedy się o tym przekonam. Chodź, Torque jest tam.
 89	140	entry	Chyba że po prostu strzelałaś na oślep, a jeśli tak, to skopię ci dupę, kiedy się o tym przekonam. Chodź, Torque jest tam.
-89	161	entry	Wieści szybko się rozchodzą, jeśli chce się słuchać, [7;żółtodziobko]. Nie rozmawialibyśmy dziś wieczorem, gdybym nie nauczył się tego dawno temu.
+89	161	entry	Wieści szybko się rozchodzą, jeśli chce się słuchać, [7;żółtodziobie]. Nie rozmawialibyśmy dziś wieczorem, gdybym nie nauczył się tego dawno temu.
 89	169	entry	Widzisz, spotkałam się wczoraj z Bossem Callihanem. Kazał mnie pobić i zostawił poobijaną gdzieś na zadupiu. Powiedział, że nie wolno mi się z tobą spotykać. Więc przyszłam tu tylko po to, żeby udowodnić samej sobie, że mogę.
 89	170	entry	Może i jestem częścią „[2;Cam]”, ale przyszłam tutaj, żeby dowiedzieć się więcej o [14;Ruchu]. Spotkałam kilku twoich ludzi i zrobili fatalne pierwsze wrażenie. Ale ty i Mia... wy wydajecie się inni.
 89	181	entry	W porządku. Doceniam szczerość, nawet jeśli nie byłaś szczera z moją zastępczynią. Tego akurat nie doceniam.
@@ -1233,23 +1233,23 @@
 89	197	entry	Hej, grunt, że zadziałało. Przekazałam wiadomość i tylko to się liczy.
 89	198	entry	Wolałabym zrobić to inaczej, ale wyszło jak wyszło. Nie jestem z siebie dumna.
 89	199	entry	Może i zaczęło się od zadania dla Sophie, ale cieszę się, że mogłam poznać ciebie i Torque'a. Nie miej mi tego za złe.
-89	200	entry	Dopiąć celu za wszelką cenę, nawet jeśli trzeba kłamać i wkradać się ludziom w łaski? Ja pierdolę, [2;Cam] już cię pięknie urobiła, [7;żółtodziobko].
+89	200	entry	Dopiąć celu za wszelką cenę, nawet jeśli trzeba kłamać i wkradać się ludziom w łaski? Ja pierdolę, [2;Cam] już cię pięknie urobiła, [7;żółtodziobie].
 89	201	entry	I nie powinnaś. Zrobiłaś ze mnie frajerkę przy Torque'u.
 89	202	entry	A właśnie że będę mieć ci to za złe, i to długo. Zrobiłaś ze mnie frajerkę przy Torque'u.
 89	203	entry	A już zaczynałam myśleć, że pasowałabyś do naszej małej rodziny. Teraz będziesz musiała najpierw porządnie zapracować na nasze zaufanie.
 89	209	entry	Czy miałaś już tę wątpliwą przyjemność poznać pana Ceruttiego, [var=PlayerName]?
-89	218	entry	Pieprz się! Już po tobie! Szef się dowie, że ta tępa, zasrana [7;żółtodziobka] tu przyszła. Wie, że jest z Langley. Wiesz, co to znaczy, Torque!
+89	218	entry	Pieprz się! Już po tobie! Szef się dowie, że ten tępy, zasrany [7;żółtodziób] tu przyszedł. Wie, że jest z Langley. Wiesz, co to znaczy, Torque!
 89	238	entry	Żaden problem. Ale w takim razie może lepiej wróć na główną salę. Mia?
-89	255	entry	Czujesz, jakby macki wciskały ci się do gardła — paskudne i odpychające. A mimo to pijesz dalej, bo samo doświadczenie nie przypomina niczego, czego kiedykolwiek zaznałaś.
+89	255	entry	Czujesz, jakby macki wciskały ci się do gardła — paskudne i odpychające. A mimo to pijesz dalej, bo nigdy dotąd nie zaznałaś niczego podobnego.
 89	268	entry	Łamiesz kij na kolanie — kurwa, zawsze chciałaś to zrobić — i podchodzisz do zbira Callihana z ostrym kawałkiem drewna w dłoni.
-89	269	entry	Nie rób tego, kurwa, [7;żółtodziobko]! Nie...!
+89	269	entry	Nie rób tego, kurwa, [7;żółtodziobie]! Nie...!
 89	276	entry	Słyszałaś kiedyś o Operacji Zgaszone Światła, [var=PlayerName]? To była akcja [37;Drugiej Inkwizycji] tutaj, w Nowym Jorku. Jedna noc nalotów na skalę, jakiej nie widziano nigdy wcześniej ani później.
 89	287	entry	Mówiłaś coś o ofercie Langley dla mnie. Po części to może i twoja wina, że stoję teraz na tym rozdrożu, ale trudno o lepszy moment, by wysłuchać, co ma do powiedzenia.
-89	290	entry	Sam to powiedziałeś. To wszystko wina tej [7;żółtodziobki]. To ona ściągnęła nam to na głowę. Więc użyjmy jej jako karty przetargowej. Callihan chce ją dorwać. Langley jej potrzebuje. Jest cenna.
+89	290	entry	Sam to powiedziałeś. To wszystko wina tego [7;żółtodzioba]. To ona ściągnęła nam to na głowę. Więc użyjmy jej jako karty przetargowej. Callihan chce ją dorwać. Langley jej potrzebuje. Jest cenna.
 89	291	entry-menu	Ja? Cenna? Przecież jestem tylko pionkiem.
-89	297	entry	Tak, tobie, idiotko! To tobie warto było ryzykować! Ale teraz naraziłaś na niebezpieczeństwo nas wszystkich, a na to się nie piszę! Od lat robimy wszystko, żeby nasza rodzina była bezpieczna!
-89	304	entry	Jeśli tak jest, to i tak nie ma już odwrotu. No i co z tego, że Callihan chce tej [7;żółtodziobki]? On chce usunąć nas z planszy. Jeśli nie dziś, to wkrótce i tak znajdzie powód.
-89	308	entry	Uderza cię świadomość, że właśnie podsumowałaś całe ostatnie dwa tygodnie, ale jeśli kiedykolwiek był moment, by być ze sobą szczerą, to właśnie teraz.
+89	297	entry	Tak, dla ciebie, idiotko! Dla ciebie było warto! Ale teraz naraziłaś na niebezpieczeństwo nas wszystkich, a na to się nie piszę! Od lat robimy wszystko, żeby nasza rodzina była bezpieczna!
+89	304	entry	Jeśli tak jest, to i tak nie ma już odwrotu. No i co z tego, że Callihan chce tego [7;żółtodzioba]? On chce usunąć nas z planszy. Jeśli nie dziś, to wkrótce i tak znajdzie powód.
+89	308	entry	Uderza cię, że w tych słowach zawierają się całe ostatnie dwa tygodnie, ale jeśli kiedykolwiek był moment, by być ze sobą szczerą, to właśnie teraz.
 89	319	entry	Liczę jednak, że do tego nie dojdzie. Wydajesz się nawet całkiem sympatyczna. [2;Cam] jeszcze nie wbiła w ciebie pazurów. Trzymaj tak dalej, a może z czasem sama dojdziesz do tego, do czego doszliśmy my.
 89	350	entry	Czas przekazać Sophie wieści. Strach, który czułaś, gdy opuszczałaś mieszkanie, może już opadł, ale atmosfera wciąż jest lodowata, gdy Sophie odzywa się po twoim wejściu.
 89	352	entry-menu	Zrobiłam, o co prosiłaś.
@@ -1274,27 +1274,27 @@
 91	39	entry	Uświadamiasz sobie, że wcale nie musiałaś biec tak daleko. Snop światła omiata miejsce, w którym stałaś jeszcze kilka sekund temu, ale nie zagłębia się dużo bardziej w park.
 91	59	entry	[37;Druga Inkwizycja] dopadła cię dwa dni temu. Wpadli do twojego [26;schronienia], przebili cię kołkiem we śnie i zabrali ze sobą.
 91	61	entry	@hope_portrait_3.png: Twoje życie do tej pory? Wszystko, co znałaś? To była bardzo zaawansowana symulacja VR. Witaj w prawdziwym świecie.
-91	64	entry	[37;Druga Inkwizycja] porządnie cię urządziła. Zrobili nalot na twoje [26;schronienie] i wywieźli cię poza miasto. Mają gdzieś tam placówkę. To nie jest miejsce, do którego chciałabyś trafić.
+91	64	entry	[37;Druga Inkwizycja] porządnie cię urządziła. Zrobili nalot na twoje [26;schronienie] i wieźli cię poza miasto. Mają gdzieś tam placówkę. To nie jest miejsce, do którego chciałabyś trafić.
 91	74	entry	Może to mieć coś wspólnego z tym, że zadawałaś się ze mną... Odkąd zginęła Luca, jesteśmy na radarze [37;Drugiej Inkwizycji]. Albo po prostu kiedyś coś spierdoliłaś i oznaczyli cię jako potencjalny cel.
 91	75	entry	@bienware: „Nawaliłaś” z zabezpieczeniami? Następnym razem aktualizuj antywirusa, unikaj podejrzanych stron i pobieraj oprogramowanie tylko z zaufanych źródeł.
 91	79	entry	@DaItalianoPride: W tym mieście, jeśli Kaiserino uzna, że ktoś może się jeszcze przydać, to ten ktoś po prostu nie umiera, marrone. Widocznie wciąż się przydajesz, więc dobra robota i tak trzymaj, eyyyyy?
-91	99	entry	Hej, [7;żółtodziobko]. Tęskniłaś za mną?
+91	99	entry	Hej, [7;żółtodziobie]. Tęskniłaś za mną?
 91	104	entry	Ty akurat coś o tym wiesz, prawda... detektywie?
 91	108	entry	Co, za mało okazji, żeby naostrzyć te twoje pazury? Spokojnie, jeszcze może się trafić. Możesz nawet tego pożałować. Coś się święci, jak to mówią. A teraz słuchaj uważnie, [var=PlayerName]...
 91	119	entry	Jesteś tu teraz tylko dlatego, że dałem twojej obstawie cynk, że siedzisz po szyję w gównie. Ten van, którym cię wieźli? Bilet w jedną stronę do Bólville w Ałabamie. Wyciągnąłem cię stamtąd w ramach przysługi. Teraz masz u mnie dług. I to spory.
 91	128	entry-menu	Dlaczego nie obudziłam się wcześniej?
 91	131	entry	Podobno zgarnęli mnie dwie noce temu. Dlaczego nie obudziłam się wcześniej?
-91	133	entry	To miała być obelga, [7;żółtodziobko]? Wyjątkowo żałosna.
+91	133	entry	To miała być obelga, [7;żółtodziobie]? Wyjątkowo żałosna.
 91	134	entry	Miałem na ciebie oko od czasu tego drobnego zlecenia ode mnie w NoLicie. Wiesz, na wypadek gdybym znowu cię do czegoś potrzebował. Musiałem znać twoje ruchy.
 91	142	entry	Ha. To dopiero byłoby piękne. Sophie Langley zniżająca się do proszenia mnie o pomoc. „Och, proszę, mojej przybranej [3;potomkini] grozi niebezpieczeństwo! Ratuj, panie Kaiserze!”
-91	143	entry	Nie, [7;żółtodziobko].
-91	152	entry	Wcale nie trzymałaś się w cieniu, [7;żółtodziobko]. Rozumiem, jesteś nowa, nie miałaś o tym pojęcia, bla bla bla. Fakty są takie, że [37;Druga Inkwizycja] ma tego od cholery.
+91	143	entry	Nie, [7;żółtodziobie].
+91	152	entry	Wcale nie trzymałaś się w cieniu, [7;żółtodziobie]. Rozumiem, jesteś nowa, nie miałaś o tym pojęcia, bla bla bla. Fakty są takie, że [37;Druga Inkwizycja] ma tego od cholery.
 91	155	entry	Kaiser szczerzy się jak pirania w ludzkiej skórze. Ten uśmiech widziałaś już kilka razy.
 91	160	entry	No tak. Kto jak kto, ale ty wiesz na pewno.
 91	161	entry	Nigdy jeszcze nie widziałaś, żeby D'Angelo patrzył na kogoś tak morderczym wzrokiem jak teraz na Kaisera.
-91	174	entry	Tsk. Tsk. Tsk. Hamuj się, bo utnę tę rozmowę. I łeb [7;żółtodziobce]. No dalej, [var=PlayerName], wyduś to z siebie.
+91	174	entry	Tsk. Tsk. Tsk. Hamuj się, bo utnę tę rozmowę. I łeb [7;żółtodziobowi]. No dalej, [var=PlayerName], wyduś to z siebie.
 91	178	entry	A jak myślisz? To z mojego telefonu korzysta twoja protegowana, więc się streszczaj. Utrzymanie bezpiecznej sieci nie jest tanie. No dalej, [var=PlayerName], wyduś to z siebie.
-91	186	entry	Tsk. Tsk. Tsk. Hamuj się, bo utnę tę rozmowę. I łeb [7;żółtodziobce]. No dalej, [var=PlayerName], wyduś to z siebie.
+91	186	entry	Tsk. Tsk. Tsk. Hamuj się, bo utnę tę rozmowę. I łeb [7;żółtodziobowi]. No dalej, [var=PlayerName], wyduś to z siebie.
 91	191	entry	Gdyby nie [var=Ally1Name] i [var=Ally2Name], dalej miałaby mnie [37;Druga Inkwizycja], Sophie. Tylko dzięki nim udało mi się uciec.
 91	193	entry	Kaiser uratował mnie przed [37;Drugą Inkwizycją], Sophie. Wyszłam z tego tylko dzięki niemu.
 91	200	entry	[var=PlayerName], zadzwoń pod ten numer z... miejsca, które odwiedziłaś przed naszym ostatnim spotkaniem. Przyjadę po ciebie.
@@ -1308,20 +1308,20 @@
 91	226	entry	Wasz następny ruch to siedzieć na dupach w tym luksusowym wozie, kiedy nasza wspólna znajoma pójdzie w swoją stronę.
 91	233	entry	Skąd, kurwa, wiesz, że byłam tu dwie noce temu?
 91	236	entry	Chyba już wspominałem, że w sumie żyję z tego, że wiem o każdym gównie? Poza tym wcale nie robiłaś z tego wielkiej tajemnicy, prawda?
-91	238	entry	Słuchaj, [7;żółtodziobko]. Nie bez powodu rozegrałem dziś całą tę operację. Chciałem, żebyś miała u mnie dług. Chyba można śmiało powiedzieć, że już go masz i że będziesz go spłacać jeszcze przez jakiś czas.
+91	238	entry	Słuchaj, [7;żółtodziobie]. Nie bez powodu rozegrałem dziś całą tę operację. Chciałem, żebyś miała u mnie dług. Chyba można śmiało powiedzieć, że już go masz i że będziesz go spłacać jeszcze przez jakiś czas.
 91	243	entry	Dziękujesz za pomoc. Gdyby nie [var=Ally1Name] i [var=Ally2Name], nie byłoby cię tu teraz. Kaiser udaje, że zbiera mu się na wymioty, i ponagla cię, żebyś wysiadła z auta.
 94	4	entry	Miejsce, do którego Sophie przyprowadziła Torque'a, okazuje się dokładnie tym samym mieszkaniem, w którym zostałaś [6;Spokrewniona].
 94	12	entry	Wreszcie. Czekałam na to.
 94	14	entry	Patrzysz na Sophie z ekscytacją. Wreszcie dowiesz się, na co pracowałaś przez ponad tydzień. I w czym właściwie Kaiser chciał, żebyś wzięła udział.
 94	15	entry	Mam nadzieję, że teraz zrozumiesz, dlaczego tak długo trzymałam cię w niewiedzy, [3;potomkini].
 94	17	entry	Zdajesz sobie sprawę, że gdybyś dokończyła to zdanie, Torque pewnie powyrywałby ci nogi z dupy. I to raczej dosłownie.
-94	19	entry	O ile nikt nie jechał tu za twoim autem. Ani nie śledził [7;żółtodziobki]. Kłopoty ciągną się za nią, dokądkolwiek pójdzie.
+94	19	entry	O ile nikt nie jechał tu za twoim autem. Ani nie śledził [7;żółtodzioba]. Kłopoty ciągną się za nią, dokądkolwiek pójdzie.
 94	43	entry	Zadawanie się z [14;Anarchistami], zwłaszcza tak bliskie, jest w [2;Camarilli] karalne, o czym na pewno słyszałeś.
 94	44	entry	Ano słyszałem.
 94	54	entry	To środek ostrożności. W pewnym sensie szkoda, że ta Mia, o której mi mówiłaś, nie zdążyła tu dotrzeć i też tego wysłuchać.
 94	78	entry	Spodziewałaś się jakiegoś oporu. Nocnego strażnika. Helikoptera krążącego nad głową, może łodzi patrolowej NYPD. Nic. Wyspa wydaje się całkowicie opuszczona.
-94	92	entry	Zabij tę sukę, Hellene, ale [7;żółtodziobkę] zostaw mi. Jak tylko skończę z tym zasrańcem, to ja...
-94	117	entry	...o czym mówię, pytasz? O tobie! O tobie, [7;żółtodziobko]. Nie wiesz — skąd miałabyś wiedzieć? Wiedziałem tylko ja. I twój [12;stwórca], rzecz jasna. To on zgodził się cię [6;Spokrewnić]. Po pewnych... negocjacjach.
+94	92	entry	Zabij tę sukę, Hellene, ale [7;żółtodzioba] zostaw mi. Jak tylko skończę z tym zasrańcem, to ja...
+94	117	entry	...o czym mówię, pytasz? O tobie! O tobie, [7;żółtodziobie]. Nie wiesz — skąd miałabyś wiedzieć? Wiedziałem tylko ja. I twój [12;stwórca], rzecz jasna. To on zgodził się cię [6;Spokrewnić]. Po pewnych... negocjacjach.
 94	118	entry	...o czym mówię? Oczywiście, że nie wiesz. No oczywiście. Skąd miałabyś wiedzieć? Wiedziałem tylko ja. I twój [12;stwórca]. To on zgodził się cię [6;Spokrewnić]. Po pewnych... negocjacjach.
 94	125	entry	Jak mogłaś, [var=PlayerName]? Uratowałam cię.
 94	131	entry	Ale rzecz w tym, że nawet w tę grę, którą znałaś, nie umiałaś grać dobrze. [var=PlayerName]? Zaledwie kolejny pionek, ustawiony na planszy przez mojego wspólnika.
@@ -1333,7 +1333,7 @@
 94	186	entry	Nigdy nie zrozumiałaś, że ludzie na szczycie po prostu przewracają szachownicę i walą cię w twarz, kiedy nie podoba im się, jak toczy się gra.
 94	200	entry	A jednym z wielu narzędzi, jakie dał mi ten proces... jednym z nich był sposób na niezawodne tworzenie użytecznych agentów takich jak ty. Metody bywały prymitywne, ale trasa już istniała. Wystarczyło, żebyś nią poszła.
 94	203	entry	Polubiłem cię. Tak dobrze ci poszło. Nawet gdy ten idiota Callihan doniósł [37;Inkwizycji], zdołałaś uciec. Lubię taką zaradność.
-94	206	entry	Więc napij się mojej Krwi. Tylko tyle, żebyśmy mogli zacząć jak należy, na znak dobrej woli. Na znak, że jesteś gotowa grać w najwyższej lidze i zobaczyć widoki, które dla ciebie przygotowałem.
+94	206	entry	Więc napij się mojej Krwi. Tylko tyle, żebyśmy mogli zacząć jak należy, na znak dobrej woli. Na znak, że jesteś gotowa grać w najwyższej lidze i ujrzeć to, co dla ciebie przygotowałem.
 95	175	entry	Mężczyzna, którego nigdy wcześniej nie widziałaś, przychodzi pod mieszkanie, o którym prawie nikt nie wie, i proponuje ci, żebyś napiła się jego krwi.
 95	177	entry-menu	Nie piję z ludźmi, których nigdy nie spotkałam.
 95	180	entry	Nie piję z ludźmi, których nigdy nie spotkałam.
@@ -1344,7 +1344,7 @@
 95	205	entry	Gdy stoisz skołowana, mężczyzna, którego krew piłaś, wyślizguje się z twojego [26;schronienia] na korytarz, zataczając się lekko pod wpływem [29;Pocałunku].
 95	207	entry	Zdezorientowany i nieobecny, mężczyzna powoli odchodzi w stronę wind. Wsiada do jednej z nich i znika, zostawiając cię samą na pustym korytarzu.
 95	212	entry	Wiesz co, jednak... wejdź. I tak byłam głodna.
-95	213	entry	Obiję ci gębę, jeśli natychmiast nie zawrócisz i nie znikniesz tam, skąd przyszedłeś.
+95	213	entry	Obiję ci gębę, jeśli zaraz nie wrócisz tam, skąd cię przyniosło.
 95	218	entry	To pusta groźba. Nie wezwałabyś policji do własnego [26;schronienia], ale liczysz na to, że on o tym nie wie.
 95	221	entry	To ona jest twoją stalkerką. Jesteś tego pewna.
 95	225	entry	Nigdy wcześniej ich nie widziałaś i domyślasz się dlaczego. To [14;Anarchiści].
@@ -1358,7 +1358,7 @@
 95	288	entry	Starasz się wyglądać na pewną siebie i niewzruszoną, jakbyś doskonale wiedziała, że Sophie cię osłania.
 95	292	entry	Kiedy odchodzą, oceniasz sytuację. Na ziemi leży trup. A twoja tajemnicza stalkerka najwyraźniej nie ma nic przeciwko temu, żebyś oberwała.
 95	296	entry	Wiesz co. Przekonałaś nas. Zostawimy cię w spokoju.
-96	232	entry	Adelaide Davis. Postrach Snug Harbor, we własnej osobie. To nowy poziom upadku nawet jak na ciebie, [7;żółtodziobko].
+96	232	entry	Adelaide Davis. Postrach Snug Harbor, we własnej osobie. To nowy poziom upadku nawet jak na ciebie, [7;żółtodziobie].
 96	239	entry	Sophie opuszcza twoje [26;schronienie], a ty zostajesz sama i zastanawiasz się, co miała na myśli.
 96	245	entry-menu	Tęskniłam za czymś takim.
 96	246	entry-menu	Zawsze lubiłam Mad Men.
@@ -1367,11 +1367,11 @@
 96	253	entry	Niby jesteś martwa, ale kiedy trzyma twoją twarz w dłoniach, przypominasz sobie, czym było życie. Choćby tylko na sekundę.
 96	255	entry	Oglądacie razem serial, popijając co jakiś czas po łyczku krwi śmiertelniczki. Nie wiedziałaś, że wampiry mogą spędzać czas w taki sposób.
 96	257	entry	Oglądacie razem serial, popijając co jakiś czas po łyczku krwi śmiertelniczki. Nie wiedziałaś, że wampiry mogą spędzać czas w taki sposób.
-96	260	entry	Zabawiasz się z Adelaide Davis. Z Postrachem Snug Harbor we własnej osobie. To nowy poziom upadku nawet jak na ciebie, [7;żółtodziobko].
+96	260	entry	Zabawiasz się z Adelaide Davis. Z Postrachem Snug Harbor we własnej osobie. To nowy poziom upadku nawet jak na ciebie, [7;żółtodziobie].
 96	270	entry	Wygląda na to, że tulisz się do śmiecia.
 96	285	entry	Jesteś urocza, kiedy mówisz serio!
 96	288	entry	Świetna zabawa. Naprawdę powinnaś się na mnie wkurzyć!
-96	290	entry	Adelaide Davis. Postrach Snug Harbor, we własnej osobie... To nowy poziom upadku nawet jak na ciebie, [7;żółtodziobko].
+96	290	entry	Adelaide Davis. Postrach Snug Harbor, we własnej osobie... To nowy poziom upadku nawet jak na ciebie, [7;żółtodziobie].
 96	299	entry	Słyszysz śmiech Adelaide, gdy ci umyka, stając się niewidzialna i prowokując cię, byś ruszyła za nią.
 96	301	entry	Próba wyrzucenia Adelaide siłą idzie ci fatalnie, niezależnie od tego, jaka jesteś silna.
 96	303	entry	Wybrałaś sobie akurat tę noc na remont, tak?
@@ -1396,7 +1396,7 @@
 97	114	entry	Powinnaś wiedzieć, że zawsze będę gdzieś obok.
 97	121	entry-menu	Proszę! Nie jestem gotowa na romans!
 97	124	entry	Proszę! Nie jestem gotowa na romans!
-97	130	entry	Sophie powoli obraca się w twoją stronę, mniej potępiająco, niż się spodziewałaś. Być może myśli, że prowadzisz jakąś towarzyską rozgrywkę, jak to często robią [27;Spokrewnieni].
+97	130	entry	Sophie powoli obraca się w twoją stronę i patrzy na ciebie z mniejszą dezaprobatą, niż się spodziewałaś. Być może myśli, że prowadzisz jakąś towarzyską rozgrywkę, jak to często robią [27;Spokrewnieni].
 97	132	entry	Adelaide robi się poważna, jakbyś wypchnęła ją poza jej strefę komfortu.
 97	139	entry	Jesteś niemal pewna, że dopięłaś swego i Adelaide przestanie nękać cię swoimi dziwacznymi niespodziankami.
 97	144	entry	Nigdy nie przestanę. Powinnaś to wiedzieć. Jestem nieustępliwa.
@@ -1406,7 +1406,7 @@
 97	157	entry	Po prostu się bałam!
 97	161	entry	Na przeprosiny jest już za późno. Krzywda, którą wyrządziłaś, jest nieodwracalna.
 97	163	entry	Jesteś bardzo ładna. Podoba mi się twoja twarz. I lubię, kiedy ludzie przyznają się do strachu.
-98	123	entry	Tym razem buddy i satanistyczne biblie z wystawy wydają ci się wręcz zabawne, a może po prostu zaczęłaś już wychwytywać ten suchy humor [58;Tremere].
+98	123	entry	Tym razem figurki Buddy i satanistyczne biblie z wystawy wydają ci się wręcz zabawne, a może po prostu zaczęłaś już wychwytywać ten cierpki humor [58;Tremere].
 98	126	entry-menu	Przyszłam ci pomóc.
 98	129	entry	Słuchaj, przyszłam ci pomóc. Tak jak ostatnio!
 98	130	entry	Proszę, przestań robić mi pod górkę. Czemu zachowujesz się jak dupek? Przecież przyszłam ci pomóc!
@@ -1429,17 +1429,17 @@
 98	477	entry	Powinnaś lepiej dobierać sobie przyjaciół.
 98	493	entry	Jak poprzednio uderza cię zapach kadzideł, przez co znów jesteś wdzięczna, że nie musisz oddychać.
 98	497	entry	Szkoda. Mam nadzieję, że nie skończy wam się czas. A jak poradziła sobie mała protegowana Sophie?
-98	506	entry	Jakie wrażenie zrobiła na tobie Juno, [7;żółtodziobko]?
-98	513	entry	Zamiast tego stała się problemem. Zrozumiesz to, jeśli któregoś wieczoru doczekasz się własnego [3;potomstwa], [7;żółtodziobko].
-98	514	entry	Co my jej zrobiliśmy? Uważaj, [7;żółtodziobko].
+98	506	entry	Jakie wrażenie zrobiła na tobie Juno, [7;żółtodziobie]?
+98	513	entry	Zamiast tego stała się problemem. Zrozumiesz to, jeśli któregoś wieczoru doczekasz się własnego [3;potomstwa], [7;żółtodziobie].
+98	514	entry	Co my jej zrobiliśmy? Uważaj, [7;żółtodziobie].
 98	522	entry	Zastanawiasz się nad tym, co zaszło z Juno. Czemu tak bardzo chce opuścić swój [4;klan]? Czy naprawdę może to zrobić? I czy ty mogłabyś odejść od Sophie, gdybyś tego chciała?
 99	98	entry	Którejś nocy w końcu będziesz musiała coś kupić, myślisz, naciskając dzwonek do okultystycznej księgarni, która służy Agathonowi za [26;schronienie]. Może coś o aurach albo Tarocie.
 99	99	entry	Ta sama niewyspana blondynka, którą widziałaś podczas pierwszej wizyty, otwiera ci drzwi. Każdy [27;Spokrewniony] ma własnych służących, a Agathon najwyraźniej gustuje w typie „zmęczonej wikańskiej matki”.
 99	102	entry	Na początku myślałaś, że śpiewy to część rytualnej muzyki, która leci w sklepie nawet nocą. Dopiero na pierwszym piętrze orientujesz się, że to głos Agathona.
 99	111	entry	Myślałam, że wszystkie wampiry mają fetysz na punkcie krwi.
-99	112	entry	Nie jestem wampirem aż tak długo. Nie przywykłam do beztroskiego samookaleczania się.
+99	112	entry	Aż tak długo wampirem nie jestem. Nie przywykłam do beztroskiego samookaleczania się.
 99	146	entry	Kim jesteś? Przyjaźnicie się? Jesteś bardzo ładna.
-99	152	entry	Nagle słyszysz wściekły krzyk. Zaskoczona odwracasz się akurat na czas, by zobaczyć, jak Agathon biegnie ku kobiecie leżącej na ziemi, z twarzą wykrzywioną nienawiścią.
+99	152	entry	Nagle słyszysz wściekły krzyk. Zaskoczona odwracasz się akurat na czas, by zobaczyć, jak Agathon z twarzą wykrzywioną nienawiścią biegnie ku kobiecie leżącej na ziemi.
 99	159	entry	Agathon patrzy na ciebie dzikim wzrokiem. Przez sekundę jesteś pewna, że cię zaatakuje. Widzisz, jak spina się do ciosu.
 99	162	entry	Dziękuję. Bardzo mi przykro, że musiałaś to zobaczyć. Zwykle nie tracę nad sobą kontroli.
 99	164	entry-menu	Przepraszam, że przerwałam rytuał.
@@ -1451,7 +1451,7 @@
 99	217	entry	Będziesz musiała się sama przedstawić. Ja sprawdzę pieczęcie. Coś je naruszyło i muszę zobaczyć, czy wciąż działają.
 99	291	entry	Zdziwiłabyś się, co wyprawiają te filary [2;Camarilli], kiedy nikt nie patrzy.
 99	292	entry	Agathon wysadza cię przed twoim [26;schronieniem]. Po tym wszystkim dręczą cię niepokojące myśli. Poznałaś jego babcię w niezręcznych okolicznościach, ale on wyraźnie bardzo ją kocha.
-99	293	entry	Nie wiesz jeszcze dość o świecie [27;Spokrewnionych], żeby stwierdzić, czy to normalne. Wygląda jednak na to, że ta więź łączy Agathona ze światem w sposób, który niektórym innym poznanym przez ciebie Spokrewnionym jest obcy.
+99	293	entry	Nie wiesz jeszcze dość o świecie [27;Spokrewnionych], żeby stwierdzić, czy to normalne. Wygląda jednak na to, że ta więź łączy Agathona ze światem w sposób obcy niektórym Spokrewnionym, których znasz.
 99	298	entry	Tyle że jeśli nie chcesz przegrać walki z [0;Bestią], to i tak pewnie powinnaś trzymać się takich więzi. Nawet jeśli bolą.
 99	301	entry	Może masz rację. Nigdy nie umiałem jej odczytać, nawet kiedy byliśmy razem.
 100	91	entry	Jesteś w swoim [26;schronieniu], kiedy ktoś puka do drzwi wejściowych. Zdziwiona otwierasz.
@@ -1459,15 +1459,15 @@
 100	98	entry	Skąd wiedziałeś, że to moje mieszkanie?
 100	104	entry	To ja odwoziłem cię ostatnio do domu, pamiętasz? Dzięki temu znałem już okolicę. A co do konkretnego mieszkania, cóż, zostawiłaś włos w moim samochodzie.
 100	108	entry	Jak dotąd rytuały Agathona nie pozwoliły zlokalizować notatek badawczych, ale za to sporo dowiedziałaś się o [58;Tremere] i samym Agathonie.
-100	111	entry	Pewnie już się domyśliłaś, że notatki, których szukamy, należały do dawnej członkini naszego Domu. Problem w tym, że potrzebujemy ich, by kontynuować jej badania.
+100	111	entry	Pewnie już się domyśliłaś, że notatki, których szukamy, należały do dawnej członkini naszego Domu. Są nam potrzebne, by kontynuować jej badania.
 100	117	entry	Chyba czas, żebyś powiedział mi, o co chodzi z tymi notatkami. Co właściwie badacie?
 100	143	entry	Znudzona zaczynasz przeglądać papiery zostawione na biurku w biurze.
 100	178	entry	Agathon jedzie na południe, na Brooklyn. To jedna z zalet bycia nieumarłą. Nocą ruch jest znacznie mniejszy, niż gdyby przyszło ci śmigać po Pięciu Dzielnicach w godzinach szczytu.
 100	254	entry	Ostatni raz słyszałaś ją, gdy wrzeszczała w klubie nocnym, ale to ten sam głos.
 100	300	entry	Nie znasz się na czarach, ale walka z Juno pośrodku jej kręgu rytualnego nie wydaje się dobrym pomysłem.
 100	339	entry	Uciekła, ale mam notatki. Przykro mi, że oberwałaś, ale było warto.
-100	341	entry	Powiedziałabyś mu co nieco o swoim spojrzeniu na tę sytuację, ale twój język jest chwilowo bryłą węgla w ustach.
-100	349	entry	Agathon skomli i jęczy z bólu, szarpiąc się na podłodze. Nigdy nie widziałaś nikogo w takim stanie, jakby coś zjadało go od środka.
+100	341	entry	Powiedziałabyś mu co nieco o tym, jak to wygląda z twojej strony, ale twój język jest chwilowo bryłą węgla w ustach.
+100	349	entry	Agathon skomli i jęczy z bólu, miotając się po podłodze. Nigdy nie widziałaś nikogo w takim stanie, jakby coś zjadało go od środka.
 100	350	entry	Nie jesteś pewna, czy Juno zrobiła to własną mocą, czy jakoś skierowała przez miskę energie swojego dobroczyńcy.
 100	364	entry	Zostawiasz Agathona i rzucasz się za Juno z nadzieją, że tylko blefowała i że właśnie nie skazałaś towarzysza z klanu [58;Tremere] na bolesną [10;ostateczną śmierć].
 100	375	entry	Nigdy w życiu nie słyszałaś, żeby ktoś przeklinał z takim przygnębieniem.
@@ -1476,7 +1476,7 @@
 100	420	entry	Cóż, nieważne. Agathonie, po raz kolejny się sprawdziłeś. A co do ciebie, [var=PlayerName], wygląda na to, że [50;Piramida] ma w tobie dobrą przyjaciółkę.
 100	422	entry	Przez chwilę Aisling Sturbridge tylko patrzy na ciebie i Agathona. Nie wygląda na wściekłą, ale i tak chciałabyś być teraz gdziekolwiek indziej.
 100	425	entry-menu	Nie musiałam wam pomagać!
-100	431	entry	[7;Żółtodziobko], nie masz pojęcia, czym jest dobra robota.
+100	431	entry	[7;Żółtodziobie], nie masz pojęcia, czym jest dobra robota.
 100	433	entry	Nie musiałam wam pomagać! Nie możesz mnie tak traktować.
 100	437	entry	Wysoka [46;regentka] może być rozczarowana nami obojgiem... ale nie zapomnę, że pomogłaś mi w chwili potrzeby.
 100	441	entry	W końcu lepiej go poznałaś. Na tyle, by osiągnąć pewne porozumienie.
@@ -1484,7 +1484,7 @@
 101	19	entry	Z ulgą, choć starając się tego nie okazać, przybierasz minę „zrzędliwej nowojorczanki” i zaczynasz odchodzić.
 101	245	entry	Czemu nie miałabym z nimi pogadać? Może uda mi się ich przekonać, żeby nas wpuścili.
 101	248	entry	Patrzy na ciebie, jakbyś właśnie puściła przy nim gigantycznego bąka.
-101	262	entry	Dobry wieczór, panowie. Detektyw Kowalski. Chyba spóźniłam się na imprezę. Wprowadzicie mnie w sytuację?
+101	262	entry	Dobry wieczór, panowie. Detektyw Kowalska. Chyba spóźniłam się na imprezę. Wprowadzicie mnie w sytuację?
 101	266	entry	Dobry wieczór, panowie. Może nie zauważyliście, ale jestem wampirem i właśnie użyłam swoich bezbożnych mocy perswazji na waszych marnych umysłach.
 101	272	entry	Kowalski, tak? Nigdy o tobie nie słyszałem. Z którego komisariatu? Kto jest twoim przełożonym?
 101	295	entry	W zaułku zapada niesamowita cisza. Przez krótką chwilę stoisz, nasłuchując i rozglądając się za świadkami. Ani żywej duszy. Wygląda na to, że tym razem miałaś szczęście.
@@ -1508,7 +1508,7 @@
 101	472	entry	Myślisz, że mnie to bawi? Myślisz, że lubię, kiedy ktoś robi ze mnie debila? Myślisz, że nie mam nic lepszego do roboty niż kręcić się wokół tego małego teatrzyku kukiełek, który sobie tu urządziłeś?
 101	473	entry	A teraz... albo dasz mi trop, którym da się pójść dalej, albo zacznę sobie przypominać rzeczy, o których ty wolałbyś zapomnieć.
 101	484	entry	Widzisz, Robercie? Moja asystentka też ma już dość twojego pieprzenia.
-101	499	entry	Patrzysz na partnera, chcąc zapytać, o co chodziło z tym całym „rzeczami, o których wolałbyś zapomnieć”. Jakby wyczuwając twoją ciekawość, D'Angelo uprzedza cię ponurym mruknięciem.
+101	499	entry	Patrzysz na partnera, chcąc zapytać, o co chodziło z tymi „rzeczami, o których wolałbyś zapomnieć”. Jakby wyczuwając twoją ciekawość, D'Angelo uprzedza cię ponurym mruknięciem.
 101	502	entry	Z zewnątrz miejsce wygląda na całkowicie nieciekawe. Pomyślałabyś, że jest opuszczone, gdyby nie kilka ledwo działających lamp oświetlających obskurną fasadę. Jednak gdy wchodzicie do środka...
 101	517	entry	Po kilkunastu pustych spojrzeniach jesteś już niemal gotowa odpuścić, gdy nagle coś przykuwa twoją uwagę.
 101	525	entry	„...dar...” „...on do nas mówi...” „...krew przemawia...” Kilka słów wystarcza, byś zrozumiała, że właśnie trafiłaś w dziesiątkę.
@@ -1551,7 +1551,7 @@
 103	665	entry	Znowu patrzysz na D'Angela. Kręci głową, dając ci znak, żebyś zachowała spokój.
 103	667	entry	Znowu patrzysz na D'Angela. Kiwa głową, dając ci znak, żebyś zachowała spokój.
 103	671	entry	Dzieciaka przynajmniej usprawiedliwiają młodość i głupota. Ale ty... Ty, kurwa, powinieneś mieć więcej rozumu.
-103	685	entry	Kiedy dożyjesz mojego wieku, [7;żółtodziobko], nauczysz się, że lepiej niczego nie oczekiwać. Nigdy.
+103	685	entry	Kiedy dożyjesz mojego wieku, [7;żółtodziobie], nauczysz się, że lepiej niczego nie oczekiwać. Nigdy.
 103	709	entry	Powinnaś nadrukować je sobie na koszulce.
 103	720	entry	Może byś się przespał? To była długa noc.
 103	729	entry	To mała książka w miękkiej oprawie, ta sama, którą wcześniej tej nocy widziałaś w rękach Sany. Musiała wylądować tu, kiedy D'Angelo urządzał w pokoju totalną demolkę.
@@ -1593,7 +1593,7 @@
 104	308	entry	Przyznajesz, że zamiast tego napiłaś się krwi człowieka, który dał ci worek.
 104	314	entry	Zastanawiając się, co powiedzieć dalej, przypominasz sobie, że obiecałaś temu mężczyźnie, iż Hope przeleje mu dziś w nocy pięć tysięcy dolarów.
 104	333	entry	Teraz jesteś już pewna. Sposób, w jaki lustruje otoczenie, ta szalona jazda... ona przed kimś ucieka.
-104	337	entry	@wealthhaver: Widziałaś to na własne oczy, zarówno jako oszust, jak i oszukany. To miasto iluzji. Tworzysz nieistniejące pieniądze, wymyślasz fikcyjny status, grasz w bezsensowne gry [2;Camarilli]...
+104	337	entry	@wealthhaver: Widziałaś to na własne oczy, zarówno jako oszustka, jak i oszukana. To miasto iluzji. Tworzysz nieistniejące pieniądze, wymyślasz fikcyjny status, grasz w bezsensowne gry [2;Camarilli]...
 104	347	entry	@devilwomandoctor: Co ty, tępa jesteś? Widziałaś, jak to ćwiczę w swoim [26;schronieniu]. Nie myślałaś chyba, że robię to tylko na pokaz?
 104	348	entry	@devilwomandoctor: Tak, film, do którego próby widziałaś w moim [26;schronieniu]. Nie myślałaś chyba, że robię to tylko na pokaz?
 104	350	entry	@devilwomandoctor: Widziałaś, jak to ćwiczę w swoim [26;schronieniu]. Wiesz, o co mi chodzi. Nie myślałaś chyba, że robię to tylko na pokaz?
@@ -1607,7 +1607,7 @@
 105	223	entry	@revengeplotter: Pięknie. Cara wybrała na miejsce spotkania Vessel. Słyszałaś o nim, prawda? To zaraz przy wschodnim wylocie tunelu Lincolna.
 105	233	entry	Tobie jednak wejście po schodach nie sprawia żadnego problemu — wystarczy wymienić znaczące spojrzenia z jednym ze strażników. Spodziewają się ciebie.
 105	247	entry	Znając Hope, pewnie słyszałaś o mnie jakieś strzępki, które da się wygooglać, i na dokładkę cały stos obelg. Oczywiście ja też wiem o tobie wszystko, co tylko można wiedzieć, [var=PlayerName].
-105	248	entry	Oficjalna prezentacja chyba nie jest nam potrzebna. Ale najpierw pozwól, że przeproszę za nieprzyjemności, na jakie naraził cię mój były pracownik.
+105	248	entry	Chyba nie musimy się sobie przedstawiać. Ale najpierw pozwól, że przeproszę za nieprzyjemności, na jakie naraził cię mój były pracownik.
 105	249	entry	Nie miałam bladego pojęcia, co planował wobec Hope, i całkowicie to potępiam. Cieszę się, że nic ci się nie stało, i oczywiście gratuluję szybkiego pozbycia się tego psychola. Langley dobrze cię wybrała.
 105	251	entry	Przejdę więc do rzeczy i przedstawię się tak, jak umiem najlepiej — przez swoje idee. Jak myślisz, kto ma monopol na rzeczywistość?
 105	252	entry	Nie bawi się w pogaduszki, co... „Jak myślisz, kto ma monopol na rzeczywistość?”
@@ -1617,7 +1617,7 @@
 105	320	entry	@hateamerikkkabeat: Więc, eee, nie zadręczaj się, jeśli się nie uda, ale jakbyś skłoniła ją do powiedzenia czegoś z „K”, to mogłoby poprawić jakość naszego deepfake'owego głosu.
 105	329	entry	Nikt poza nami. Powinnam była komuś powiedzieć?
 105	331	entry	Nie ośmieliłabym się robić czegokolwiek bez wiedzy mojej patronki.
-105	361	entry	@queenofthesouth: Niech mnie wyruchają na śmierć i pochowają w ciąży. Jesteś w tym dobra. Albo masz szczęście. Albo jedno i drugie. Wygląda na to, że to już wszystkie „W”, jakich nam trzeba.
+105	361	entry	@queenofthesouth: O ja pierdolę, niech mnie ktoś przeleci. Jesteś w tym dobra. Albo masz szczęście. Albo jedno i drugie. Wygląda na to, że to już wszystkie „W”, jakich nam trzeba.
 105	365	entry	„Duma” albo „złośliwość” brzmiałyby o wiele wiarygodniej. Powinnaś była po prostu powiedzieć, że nie wiesz albo mi nie ufasz.
 106	105	entry	Rozglądasz się po ulicy i zauważasz w pobliżu nieznośnie lawendową mazdę. Nigdy wcześniej jej nie widziałaś, ale chyba wiesz, do kogo może należeć.
 106	116	entry	Nie sądziłam, że znajdę cię dokładnie przed budynkiem. Niezbyt przejmujesz się dyskrecją?
@@ -1642,7 +1642,7 @@
 106	428	entry	Problem w tym, że gdy tylko Cara orientuje się, że sięgasz po nadludzką moc, odpowiada dokładnie tym samym. A ponieważ jest w trybie bestii, bije szybciej i mocniej niż ty.
 106	430	entry	Postanowiłaś zaufać instynktowi. Zanim się obejrzysz, już pędzisz sprintem.
 106	432	entry	Tyle że masz tu do czynienia z bestią. Ufając swoim instynktom, nie doceniłaś jej instynktów.
-106	434	entry	Oszołomiona i obolała sprawdzasz tors. Czujesz, że masz złamanych kilka kości. I tak miałaś szczęście: powinnaś móc się ruszać, choć rany będą się goić jakiś czas.
+106	434	entry	Oszołomiona i obolała obmacujesz tułów. Kilka kości chyba jest złamanych. I tak miałaś szczęście: powinnaś móc się ruszać, choć rany będą się goić jakiś czas.
 106	449	entry	Sama nigdy byś jej nie utrzymała, ale Hope okazuje zaskakującą siłę, ciągnąc łańcuch. Minutę później Cara wisi nad podłogą jak tusza w rzeźni.
 106	478	entry	@me: Spokojnie, nie mam zamiaru ulegać tu pokusie. Pamiętam nasze, eee, wcześniejsze układy. Ty pomogłaś mi, teraz pora, żebym ja odwdzięczyła się tobie.
 106	481	entry	Jesteś moim świadkiem: nic jej nie zrobiłam. Zostawiłaś ją tu ze mną i nie masz pojęcia, co stało się potem.
@@ -1659,7 +1659,7 @@
 107	259	entry	Kłopotów powinnaś spodziewać się zawsze.
 107	401	entry	Mimo to sam ciężar stwora wbija cię w ziemię. Jesteś pewna, że gdyby nie nadnaturalna wytrzymałość, kręgosłup obróciłby ci się w pył.
 107	484	entry	Przepraszam. Dziękuję, że ze mną poszłaś, ale mam teraz w cholerę rzeczy do przemyślenia. Jak już się z tym uporam, dam ci znać.
-107	486	entry	Niemal spodziewasz się, że zaraz zjawi się Qadir z mieczem w ręku, żeby pozamykać te niedokończone sprawy. Albo skończyć z tobą za to, że zostawiłaś je samym sobie. W przyszłości będziesz musiała bardziej uważać.
+107	486	entry	Niemal spodziewasz się, że zaraz zjawi się Qadir z mieczem w ręku, żeby posprzątać ten bałagan. Albo rozprawić się z tobą za to, że go zostawiłaś. W przyszłości będziesz musiała bardziej uważać.
 108	266	entry	Hej, Tam. Nie spodziewałam się zastać cię tak na widoku.
 108	279	entry	A potem zmierzyć się z jakimś super-[54;Dzikim], który już raz spuścił nam łomot? Dobrze to ujęłam?
 108	280	entry	Zapomniałaś dodać, że przy okazji złamiemy [32;Maskaradę].
@@ -1681,7 +1681,7 @@
 108	301	entry	Wychodzi z cienia zaledwie kilka kroków od was. Skubany w końcu naprawdę zdołał się zakraść.
 108	302	entry	Tamika mierzy go wzrokiem, gdy podchodzi bliżej. Widziałaś już kiedyś to spojrzenie. Wyraźnie zaznacza swoją pozycję, ale tym razem wygląda to bardziej na formalność niż na prawdziwe wyzwanie.
 108	303	entry	Jak długo już tu stoisz, Raoul?
-108	304	entry	Wystarczająco długo. Dalej nie kupuję tej całej bujdy o „Bliznowatym”, ale okazja, żeby dobrać się całej [37;Inkwizycji] do dupy, jest zbyt dobra, by ją przepuścić. Wchodzę w to.
+108	304	entry	Wystarczająco długo. Dalej nie kupuję tej całej bujdy o „Bliznowatym”, ale okazja, żeby dobrać się [37;Inkwizycji] do dupy, jest zbyt dobra, by ją przepuścić. Wchodzę w to.
 108	310	entry	Lepiej w to uwierz. Byłam tam. Widziałam to na własne oczy.
 108	311	entry	Jestem pewien, że coś widziałaś.
 108	314	entry	Nigdy nie powiedziałem, że kłamie.
@@ -1709,8 +1709,8 @@
 111	44	entry	No dobrze, [var=PlayerName], podobno nie bez powodu chciałaś mnie tu widzieć. Słucham.
 111	55	entry	Miło mi cię poznać. Rozumiem, że [var=PlayerName] powiedziała ci już, po co tu jestem?
 111	56	entry	Bez żadnych szczegółów, a nasze spotkanie miało wyglądać inaczej. Więc, pani Langley, proszę mi powiedzieć, czemu nie miałbym pani wyprosić i przy okazji wyrzucić stąd pani podopiecznej?
-111	73	entry	Zarówno Sophie, jak i Torque mierzą cię wzrokiem. Bez żadnych mocy — wystarczają same ich osobowości, byś zapragnęła być gdziekolwiek indziej, tylko nie tutaj.
+111	73	entry	Zarówno Sophie, jak i Torque mierzą cię wzrokiem. Bez żadnych mocy — wystarcza sama ich obecność, byś zapragnęła być wszędzie, tylko nie tutaj.
 111	75	entry	Jest tu tylko jedna [3;potomkini], [var=PlayerName].
-111	79	entry	Nie pytałem cię o zdanie, [7;żółtodziobko].
+111	79	entry	Nie pytałem cię o zdanie, [7;żółtodziobie].
 111	97	entry	Odzyskujesz wzrok, ale wydaje ci się, że ogłuchłaś, bo nagle w pomieszczeniu zapada cisza. Obok siebie widzisz Torque'a i Marty'ego, barmana, który wykrwawia się na podłodze. Wyglądasz ponad ladę.
 111	119	entry	Uprzedziłaś mnie.
