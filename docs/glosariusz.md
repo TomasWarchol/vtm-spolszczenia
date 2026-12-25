@@ -204,7 +204,7 @@ chyba że stoją jako etykieta w UI.
 | Oblivion | niepamięć |
 | Thaumaturgy | Taumaturgia |
 | Chimerstry | chimeria |
-| Vicissitude | Vicissitude |
+| Vicissitude | zniekształcenie |
 | Melpominee | melpomena |
 
 Nazwy konkretnych mocy (wielką literą, bo to nazwy własne zdolności):
