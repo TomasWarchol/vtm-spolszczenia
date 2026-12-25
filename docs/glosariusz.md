@@ -94,7 +94,7 @@ Reguła szczegółowa:
 | Sire | Stwórca | Bez osobnej formy żeńskiej. |
 | Childe | Potomek | Bez osobnej formy żeńskiej. |
 | The Progeny | Potomstwo | |
-| Fledgling | **Żółtodziób** / **Żółtodziobka** | Zatwierdzone 01.08.2026. Nie `Pisklę` — do poprawy w Shadows i Reckoning. **Forma żeńska obowiązkowa, gdy słowo określa protagonistę**: w Coteries gra wybiera pole `pl[Male]`/`pl[Female]` po klanie (Ventrue = kobieta). Wołacz: `żółtodziobie` / `żółtodziobko`. Nie `żółtodziobku`. **Od 1.1.0 we wszystkich trzech grach: `żółtodziób` dla obu płci** (24.12.2026). |
+| Fledgling | **Żółtodziób** / **Żółtodziobka** | Zatwierdzone 01.08.2026. Nie `Pisklę` — do poprawy w Shadows i Reckoning. **Forma żeńska obowiązkowa, gdy słowo określa protagonistę**: w Coteries gra wybiera pole `pl[Male]`/`pl[Female]` po klanie (Ventrue = kobieta). Wołacz: `żółtodziobie` / `żółtodziobko`. Nie `żółtodziobku`. **Od 1.5.0 we wszystkich trzech grach: `żółtodziób` dla obu płci** (24.12.2026). |
 | Neonate | **Neonata** | Ujednolicone. Coteries miał `Nowicjusz` — do poprawy. |
 | Ancilla / Ancillae | Ancilla / Ancillae | Zostaje w oryginale. |
 | Elder | Starszy | |
@@ -124,7 +124,7 @@ Reguła szczegółowa:
 | Thin-blood / Thin-bloods | Cienkokrwisty / Cienkokrwiści | |
 | Duskborn | Cienkokrwisty | Ten sam termin bazowy co `Thin-blood`. Nie `Zrodzeni o zmierzchu`. |
 | Caitiff | **Caitiff** | Nieodmienne. W plikach Reckoning jest też `Kaitiff` (5×) — do poprawy. |
-| Stray | Bezpański | Od 1.1.0. „Bezklanowiec” gracz czytał jak Pariasa. |
+| Stray | Bezpański | Od 1.5.0. „Bezklanowiec” gracz czytał jak Pariasa. |
 | Touchstone | Probierz | Zastępuje `kotwicę`. |
 | Resonance | Rezonans | |
 | Book of Nod | Księga Nod | |
@@ -334,7 +334,7 @@ Zasady:
   `zrobiłem`, `byłem`, `sam`, `pewien`, `gotów`.
 - Końcówki: żeńskie `-am`, `-aś`, `-ła`; męskie `-em`, `-eś`, `-ł`.
 - **Nigdy nie kopiować linii między ścieżkami `R_` i `M_` bez sprawdzenia rodzaju.**
-- Wołacz do protagonisty: `żółtodziobie` (m.) / `żółtodziobko` (ż.); od 1.1.0 `żółtodziobie` dla obu płci.
+- Wołacz do protagonisty: `żółtodziobie` (m.) / `żółtodziobko` (ż.); od 1.5.0 `żółtodziobie` dla obu płci.
   Nie używać `żółtodziobku` ani `żółtodzióbku`.
 
 ### Prefiks klucza nie zawsze mówi prawdę

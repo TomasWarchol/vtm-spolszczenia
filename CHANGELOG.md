@@ -1,6 +1,6 @@
 # Historia zmian
 
-## 1.1.0 — redakcja całej trylogii
+## 1.5.0 — redakcja całej trylogii
 
 **Coteries of New York**
 
