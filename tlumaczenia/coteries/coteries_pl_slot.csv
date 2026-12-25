@@ -118,7 +118,7 @@
 1,138,entry,"[37;Inkwizycja] nie jest głupia. Wpadli do twojego mieszkania w środku dnia i przebili cię kołkiem, jak tylko cię zobaczyli. Bach, paraliż."
 1,139,entry,"Zabrali cię do The Cloisters i trochę cię przebadali. Jeśli dziwnie chodzisz, to właśnie dlatego. Miałeś szczęście, bo mój człowiek w środku trochę poluzował kołek, zanim zapakowali cię do transportu."
 1,140,entry,"Zaraz, masz człowieka wewnątrz... [37;Drugiej Inkwizycji]?"
-1,141,entry,"Futro zatkało ci te śliczne uszka, [54;Włóczęgo]? Tak, mam kogoś po tamtej stronie. Bardzo bym chciał być jedyny, ale pewnie nie jestem."
+1,141,entry,"Futro zatkało ci te śliczne uszka, [54;Bezpańska]? Tak, mam kogoś po tamtej stronie. Bardzo bym chciał być jedyny, ale pewnie nie jestem."
 1,142,entry,"Ha. To dopiero byłoby piękne. Sophie Langley zniżająca się do proszenia mnie o pomoc. „Och, proszę, mojemu przybranemu [3;potomkowi] grozi niebezpieczeństwo! Ratuj, panie Kaiserze!”"
 1,143,entry,"Nie, [7;żółtodziobie]."
 1,144,entry,"Nie przyszła prosić o pomoc. Gdyby przyszła, kazałbym jej błagać. Kazałbym jej zrobić mi lap dance, o ile ta nadęta suka w ogóle wie, co to jest. A tego by nie zrobiła. Jesteś dla niej wart mniej niż jej duma."
@@ -4301,12 +4301,12 @@ D'Angelo drepcze chwiejnie za tobą, komicznie próbując się skradać."
 66,21,entry,"„Dopóki twoje potomstwo nie zostanie uwolnione, będziesz mu rozkazywać we wszystkim. Jego grzechy są twoim brzemieniem”. Czy na pewno chce pani wziąć na siebie taką odpowiedzialność, pani Langley?"
 66,22,entry,"Tak, jestem gotowa poprowadzić tego żółtodzioba i dać naszej sekcie cennego sojusznika w trudnych czasach. Ale jeśli książę pozwoli, chciałabym otrzymać nad nim Prawo Zniszczenia."
 66,23,entry-menu,[Milcz]
-66,24,entry-menu,"Daj mi szansę się wykazać, książę."
+66,24,entry-menu,"Proszę dać mi szansę się wykazać, książę."
 66,25,entry-menu,"„Zniszczenia”? Do diabła, nie ma mowy."
 66,26,entry-menu,"Zaraz, „Prawo Zniszczenia”?"
 66,27,entry-menu,Tego nie było w umowie.
 66,28,entry,"Napięcie wyraźnie sięga zenitu. Słuchasz w milczeniu, jak obcy ludzie dyskutują o twojej śmierci — a raczej, jak się okazuje, o drugiej śmierci — i jest w tym coś surrealistycznego."
-66,29,entry,"Warto zostawić mnie przy życiu, książę! Daj mi szansę się wykazać!"
+66,29,entry,"Warto zostawić mnie przy życiu, książę! Proszę dać mi szansę się wykazać!"
 66,30,entry,"Hej, mówimy tu o mnie. Nie mam nic do powiedzenia w sprawie tego całego „Prawa Zniszczenia”?"
 66,31,entry,"Zaraz, „Prawo Zniszczenia”? Co to w ogóle ma znaczyć?"
 66,32,entry,"Nic nie mówiłaś o żadnym „Prawie Zniszczenia”, Sophie! Tego nie było w umowie!"
@@ -6702,10 +6702,10 @@ Nowy Jork pachnie ludźmi, tysiącami i tysiącami stłoczonych ciał. Dopiero p
 79,91,entry,"Coś w nim jest. Nie chodzi o to, że się na ciebie gapi — prędzej czy później robił to prawie każdy na tej sali — ale o to, jak się gapi. Wydaje się nieśmiały, może nawet przestraszony."
 79,92,entry,"Zwraca się do ciemnoskórej kobiety, a potem do ciebie."
 79,93,entry,"Przepraszam cię na moment, Samiro. Tak, [var=PlayerName]? O co chodzi?"
-79,94,entry-menu,Chciałem ci podziękować.
+79,94,entry-menu,Chciałem pani podziękować.
 79,95,entry-menu,Chciałem zapytać o Sophie.
 79,96,entry-menu,Chciałem zapytać o Camarillę.
-79,97,entry,"Chciałbym ci podziękować za to, że mnie oszczędziłaś, [11;książę]. Rozumiem, że to nie była łatwa decyzja, i jestem szczerze wdzięczny."
+79,97,entry,"Chciałbym pani podziękować za to, że mnie pani oszczędziła, [11;książę]. Rozumiem, że to nie była łatwa decyzja, i jestem szczerze wdzięczny."
 79,98,entry,Jakże to uprzejme z twojej strony.
 79,99,entry,"Przez dłuższą chwilę ci się przygląda, zanim mówi dalej."
 79,100,entry,"Nie zrobiłam tego z dobroci mojego niebijącego serca. Jesteś cennym nabytkiem: dla pani Langley, dla [2;Camarilli] i dla mnie."
@@ -6762,7 +6762,7 @@ Nowy Jork pachnie ludźmi, tysiącami i tysiącami stłoczonych ciał. Dopiero p
 79,152,entry,"No jasne, że dobrze."
 79,153,entry,"Więc ty, eee... lubisz, kiedy wszystko jest czyste? Masz na tym punkcie bzika?"
 79,154,entry,"Mam wrażenie, że nie zrozumiałeś, co miałem na myśli. To okulary. Na co się zdadzą, jeśli są brudne?"
-79,155,entry,"Dobrze. To była miła pogawędka, ale muszę jeszcze złapać dziś kilka innych osób. Pogadamy później? Genie! Hej, Genie!"
+79,155,entry,"Dobrze. To była miła pogawędka, ale muszę jeszcze złapać dziś kilka innych osób. Pogadamy później? Gene! Hej, Gene!"
 79,156,entry,"Nawet nie daje ci szansy się pożegnać. Już go nie ma, zgarnia dwa kieliszki z tacy konsjerża i jeden wręcza stojącemu obok mężczyźnie z wąsem."
 79,157,entry,"Zauważasz, że Sophie rozmawia z innymi [27;Spokrewnionymi]. Wyraźnie czuje się tu jak ryba w wodzie i lepiej jej nie przeszkadzać. Qadir jeszcze nie wrócił, więc pewnie zdążysz porozmawiać z co najmniej jedną osobą."
 79,158,entry,"Głośna wymiana zdań przy schodach przyciąga uwagę wszystkich. Qadir wrócił, a razem z nim ten chuligan. [42;Szeryf] wpycha swoją nieszczęsną ofiarę do sali."
@@ -7007,7 +7007,7 @@ Nowy Jork pachnie ludźmi, tysiącami i tysiącami stłoczonych ciał. Dopiero p
 79,398,entry,"No jasne, że dobrze."
 79,399,entry,"Więc ty, eee... lubisz, kiedy wszystko jest czyste? Masz na tym punkcie bzika?"
 79,400,entry,"Mam wrażenie, że nie zrozumiałeś, co miałem na myśli. To okulary. Na co się zdadzą, jeśli są brudne?"
-79,401,entry,"W porządku. To była miła pogawędka. Muszę jeszcze złapać paru innych znajomych, choćby tego oto dżentelmena. Genie!"
+79,401,entry,"W porządku. To była miła pogawędka. Muszę jeszcze złapać paru innych znajomych, choćby tego oto dżentelmena. Gene!"
 79,402,entry,"Nawet nie daje ci okazji się pożegnać. Już odchodzi, kładąc dłoń na ramieniu stojącego obok wąsatego mężczyzny."
 79,403,entry,"No proszę, proszę, znowu się widzimy. Powiedz mi, bo po prostu muszę to wiedzieć... jak to jest awansować z ofiary na wspólnika kata?"
 79,404,entry,"Znowu się widzimy. Powiedz mi więc, jak to jest awansować z ofiary na wspólnika kata?"
@@ -9020,7 +9020,7 @@ Rozgląda się, żeby się upewnić, że nikt nie podsłuchuje waszej rozmowy.
 91,138,entry,"[37;Inkwizycja] nie jest głupia. Wpadli do twojego mieszkania w środku dnia i przebili cię kołkiem, jak tylko cię zobaczyli. Bach, paraliż."
 91,139,entry,"Zabrali cię do The Cloisters i trochę cię przebadali. Jeśli dziwnie chodzisz, to właśnie dlatego. Na twoje szczęście mój człowiek w środku trochę poluzował kołek, zanim zapakowali cię do transportu."
 91,140,entry,"Zaraz, masz człowieka wewnątrz... [37;Drugiej Inkwizycji]?"
-91,141,entry,"Futro zatkało ci te śliczne uszka, [54;Włóczęgo]? Tak, mam kogoś po tamtej stronie. Bardzo bym chciał być jedyny, ale pewnie nie jestem."
+91,141,entry,"Futro zatkało ci te śliczne uszka, [54;Bezpańska]? Tak, mam kogoś po tamtej stronie. Bardzo bym chciał być jedyny, ale pewnie nie jestem."
 91,142,entry,"Ha. To dopiero byłoby piękne. Sophie Langley zniżająca się do proszenia mnie o pomoc. „Och, proszę, mojemu przybranemu [3;potomkowi] grozi niebezpieczeństwo! Ratuj, panie Kaiserze!”"
 91,143,entry,"Nie, [7;żółtodziobie]."
 91,144,entry,"Nie przyszła prosić o pomoc. Gdyby przyszła, kazałbym jej błagać. Kazałbym jej zrobić mi lap dance, o ile ta nadęta suka w ogóle wie, co to jest. A tego by nie zrobiła. Znaczysz dla niej mniej niż jej duma."
@@ -9177,7 +9177,7 @@ Rozgląda się, żeby się upewnić, że nikt nie podsłuchuje waszej rozmowy.
 94,46,entry,"Co ty właściwie próbujesz tu osiągnąć? Załóżmy, że pozbędziesz się Panhard, a ja nawet pozbędę się Callihana — i co wtedy?"
 94,47,entry,"Torque, czy nigdy nie zastanawiało cię, czemu Callihan trzyma cię w szachu? Bo ja zastanawiałam się, dlaczego [11;książę] potępia [14;Anarchistów] podczas wizyt w [23;Elizjum], a jednocześnie nie pozwala [52;Wieży z Kości Słoniowej] rzucić ci wyzwania."
 94,48,entry,"Ona, albo raczej oni, zbudowali to status quo nie dla dobra swoich [38;sekt], lecz dla prywatnej korzyści. Trzymają nas wszystkich w ryzach, bo dzięki temu dłużej utrzymują władzę."
-94,49,entry,"A twój cel to co? Rozgrzać tę zimną wojnę do czerwoności? Taki sobie plan. Wy, [2;Cam], wylecicie z Nowego Jorku na zbity pysk w mgnieniu oka."
+94,49,entry,A twój cel to co? Rozgrzać tę zimną wojnę do czerwoności? Taki sobie plan. Wy z [2;Cam] wylecicie z Nowego Jorku na zbity pysk w mgnieniu oka.
 94,50,entry,"Jeśli wy, [14;Anarchiści], zdołacie się zorganizować. W co wątpię. W każdym razie jest to ryzyko, które jestem gotowa podjąć. Nie jestem w tym sama. Cała ta operacja dojrzewała latami."
 94,51,entry,"Torque, daję ci okazję, żeby policzyć się z Callihanem i wyrównać szanse. Jeśli pozbędziemy się tej dwójki, następny etap tego danse macabre zaczniemy z równych pozycji."
 94,52,entry-menu,Czemu właściwie tu jestem i tego słucham?
@@ -10813,7 +10813,7 @@ Rozgląda się, żeby się upewnić, że nikt nie podsłuchuje waszej rozmowy.
 101,500,entry,"Chodź. Mamy to, po co przyszliśmy."
 101,501,entry,"Kiedy docieracie pod adres podany przez Larsona, okazuje się, że stoicie przed czymś przypominającym stary garaż."
 101,502,entry,"Z zewnątrz miejsce wygląda na całkowicie nieciekawe. Pomyślałbyś, że jest opuszczone, gdyby nie kilka ledwo działających lamp oświetlających obskurną fasadę. Jednak gdy wchodzicie do środka..."
-101,503,entry,"Jeśli kiedykolwiek istniało miejsce godne miana „nikczemnego gniazda szumowin i łajdaków”, to chyba właśnie ono."
+101,503,entry,"Jeśli kiedykolwiek istniało miejsce godne miana „ohydnej przystani łajdactwa i występku”, to chyba właśnie ono."
 101,504,entry,"Podłoga usłana jest pijakami i ćpunami, zarówno ludźmi, jak i [60;Cienkokrwistymi]. Ich umysły błądzą po okrutnych małych światach, a ciała leżą rozrzucone, gdzie popadło."
 101,505,entry,D'Angelo pochyla się i szepcze ci do ucha.
 101,506,entry,"Ja zajmę tylne wyjście. Ty zostań przy wejściu. Rozejrzyjmy się i zobaczmy, co uda się znaleźć."
