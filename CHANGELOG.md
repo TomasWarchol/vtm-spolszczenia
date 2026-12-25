@@ -1,6 +1,8 @@
 # Historia zmian
 
-## 1.1.0 — redakcja Coteries of New York
+## 1.1.0 — redakcja całej trylogii
+
+**Coteries of New York**
 
 - redakcja wszystkich 71 rozmów: ponad 6 600 poprawionych kwestii (sens, płeć, styl, zgubione i nieprzetłumaczone fragmenty),
 - terminologia zgodna ze spolszczeniem *Night Road*, także w leksykonie gry (np. Nowicjusz, Spokrewnienie, Diabolizm),
@@ -9,7 +11,18 @@
 - „żółtodziób” jako jedna forma dla obu płci,
 - wielowierszowe warianty żeńskie nie są już ucinane po pierwszym wierszu.
 
-Shadows i Reckoning bez zmian.
+**Shadows of New York**
+
+- redakcja wszystkich 34 rozmów i interfejsu z angielskim oryginałem: ponad 2 800 poprawek (sens, styl, interpunkcja, rozmowy i narracja Julii),
+- ślepe czytanie całości: 336 uwag czytelników, którzy nie znali oryginału,
+- terminologia zgodna ze spolszczeniem *Night Road*, także w leksykonie gry.
+
+**Reckoning of New York**
+
+- redakcja całości obu wątków, głosów wewnętrznych, dziennika, zadań, leksykonu i interfejsu: ponad 4 500 poprawek,
+- ślepe czytanie całości: 629 uwag,
+- sceny wspólne dla Kali i Pádraica mają w obu wątkach to samo brzmienie,
+- terminologia zgodna ze spolszczeniem *Night Road*.
 
 ## 1.0.0 — pierwsze wydanie na GitHubie
 

@@ -1,22 +1,22 @@
 ﻿Category,Term,Polish,QAStatus,Notes
 ,,,,
-Quest,Quest/CATEGORY/FO,Poboczne,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/CATEGORY/FO,Zadanie poboczne,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/CATEGORY/MAIN,Zadanie główne,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/CATEGORY/SIDE,Poboczne,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/CATEGORY/SIDE,Zadanie poboczne,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/FO/FEEDING_CLUB_DESCRIPTION,"Parkiet zatopiony w ciemności. Bit wali, jakby się palił. Ciepłe ciała stłoczone jedno przy drugim, wstawione, naćpane i pełne cennej krwi. Ten klub aż się prosi, żeby zatopić w nim zęby.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/FO/FEEDING_CLUB_DESCRIPTION,"Parkiet tonie w ciemności. Bit wali jak oszalały. Ciepłe ciała stłoczone jedno przy drugim, wstawione, naćpane i pełne cennej krwi. Ten klub aż się prosi, żeby zatopić w nim zęby.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/FO/FEEDING_HIGHTIKTOKER_DESCRIPTION,"Podest wygląda na dość ustronny, żeby capnąć szybką przekąskę. Oby udało mi się ominąć streamerów na żywo - mam do nich wyjątkowego pecha.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/FO/FEEDING_HIGHTIKTOKER_DESCRIPTION,"Przystań wygląda na dość ustronną, żeby po cichu coś przekąsić. Oby udało mi się ominąć streamerów nadających z ulicy — mam do nich wyjątkowego pecha.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/FO/FEEDING_HORNYHUNTER_DESCRIPTION,"Bufet zastawiony po brzegi. Mnóstwo śmiertelników snuje się po nocy. To co dziś w menu? Może ta dwójka gołąbków, która człapie tą samą ścieżką co ja?",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/FO/FEEDING_HORNYHUNTER_DESCRIPTION,"Bufet zastawiony po brzegi. Mnóstwo śmiertelników snuje się po nocy. To co dziś w menu? Może ta para gołąbków, która przechadza się tą samą ścieżką co ja?",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/FO/FEEDING_REDPILL_DESCRIPTION,"Czuję, jak Bestia drapie mnie od środka - głodna i niespokojna. Powinnam rzucić się na pierwszą okazję do ugaszenia pragnienia, obojętnie kto dostanie Pocałunek.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/FO/FEEDING_REDPILL_DESCRIPTION,"Czuję, jak Bestia drapie mnie od środka — głodna i niespokojna. Powinnam rzucić się na pierwszą okazję do ugaszenia pragnienia, obojętnie kto dostanie Pocałunek.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/FO/FEEDING_SKYLARSTASH_DESCRIPTION,"Skrytka, którą obiecałam Skylar jest tuż za rogiem. Bardzo nie lubię wycofywać się z obietnic, ale cholera, głód skręca mi flaki i czuję się podle. Jeden mały łyk z jednej małej torebki krwi nikomu nie zaszkodzi, no nie?",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/FO/FEEDING_SKYLARSTASH_DESCRIPTION,"Skrytka, którą obiecałam Skylar, jest tuż za rogiem. Bardzo nie lubię wycofywać się z obietnic, ale cholera, głód skręca mi flaki i czuję się podle. Jeden mały łyk z jednego małego woreczka krwi nikomu nie zaszkodzi, no nie?",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/FO/FEEDING_TITLE,Okazja do nakarmienia,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/FO/FEEDING_TITLE,Okazja do pożywienia się,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/INT/MAL10_TITLE,Przerywnik,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
@@ -42,43 +42,43 @@ Quest,Quest/INT/RAV5_TITLE,Przerywnik,review,Nazwy i opisy zadan - widoczne stal
 ,,,,
 Quest,Quest/INT/RAV6_TITLE,Przerywnik,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MQ/BLOODANDCIGS_DESCRIPTION,"Nie mam już pojęcia, co robić. Myślenie prowadzi donikąd, a przewietrzenie głowy wydaje się równie nieosiągalne. Muszę chociaż spróbować się pozbierać, bo inaczej równie dobrze mogę od razu sama odciąć sobie głowę, zanim zrobi to za mnie Szeryf.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MQ/BLOODANDCIGS_DESCRIPTION,"Nie mam już pojęcia, co robić. Myślenie prowadzi donikąd, a przewietrzyć głowy też się nie da. Muszę chociaż spróbować się pozbierać, bo inaczej mogę od razu sama ją sobie odciąć, zanim zrobi to za mnie szeryf.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MQ/BLOODANDCIGS_TITLE,Krew i papierosy,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MQ/DREADGAME_DESCRIPTION,"Pádraic prowadzi, jakby chciał pobić własny rekord. Nie narzekam, ale jest dziwnie nieostrożny. No bo mówimy tu o Panu Nienagannym - co niby mogłoby pójść nie tak?",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MQ/DREADGAME_DESCRIPTION,"Pádraic prowadzi, jakby chciał pobić własny rekord. Nie narzekam, ale jest dziwnie nieostrożny. No bo mówimy tu o Panu Nienagannym — co niby mogłoby pójść nie tak?",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MQ/DREADGAME_TITLE,Gra na strach,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MQ/LUCKBEALADY_DESCRIPTION,"Jakie są szanse na wpadnięcie na ulicznego hazardzistę w samym środku Nowego Jorku, i to dzień po świętach? Marne albo żadne, powiedziałabym. Ale kiedy rozdaje los, trzeba iść va banque.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MQ/LUCKBEALADY_DESCRIPTION,"Jakie są szanse, że w samym środku Nowego Jorku wpadnie się na ulicznego hazardzistę, i to dzień po Bożym Narodzeniu? Powiedziałabym, że marne albo żadne. Ale kiedy rozdaje los, trzeba iść va banque.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MQ/LUCKBEALADY_TITLE,Fortuna niech dziś będzie damą,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MQ/PRECAUTIONARY_DESCRIPTION,"<i>Wszyscy gramy w przetrwanie</i> - tak przynajmniej Reynard zawsze wpajał naszej ekipie. Dlatego porozrzucaliśmy skrytki z zapasami po całym mieście. Jeśli ostrzeżenia D'Angela mają ręce i nogi, zgarnięcie paru rzeczy może się naprawdę przydać.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MQ/PRECAUTIONARY_DESCRIPTION,"<i>Wszyscy gramy w przetrwanie</i> — tak przynajmniej Reynard zawsze wpajał naszej ekipie. Dlatego porozrzucaliśmy skrytki z zapasami po całym mieście. Jeśli ostrzeżenia D'Angela mają ręce i nogi, zgarnięcie paru rzeczy może się naprawdę przydać.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MQ/PRECAUTIONARY_TITLE,Środki ostrożności,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MQ/PROMISEMONSTER_DESCRIPTION,"Prawie zapomniałam, że obiecałam zabrać D'Angela przy wyjeździe z Nowego Jorku. Lepiej wpaść do jego <i>biura</i>. Tyle jestem mu winna.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MQ/PROMISEMONSTER_DESCRIPTION,"Prawie zapomniałam, że obiecałam zabrać D'Angela przy wyjeździe z Nowego Jorku. Lepiej wpadnę do jego <i>biura</i>. Przynajmniej tyle jestem mu winna.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MQ/PROMISEMONSTER_TITLE,Obietnica i potwór,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MQ/STRANGER_DESCRIPTION,"W Nowym Jorku nigdy nie wiadomo, kiedy wpadnie się na króla wszystkich dupków. Ale szczerze? Wygląda na to, że zdarza się to za każdym cholernym razem, gdy się wyjdzie z domu.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MQ/STRANGER_DESCRIPTION,"W Nowym Jorku nigdy nie wiadomo, kiedy wpadnie się na króla wszystkich dupków. Ale szczerze? Mam wrażenie, że to się zdarza za każdym cholernym razem, kiedy człowiek wyjdzie z domu.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MQ/STRANGER_TITLE,Obcy w nocy,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q10_DESCRIPTION,,todo,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q10_TITLE,Mały trędowaty,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q10_TITLE,Mały Trędowaty,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q11_DESCRIPTION,"Nie byłoby niczym niezwykłym, gdyby arcykapłan nowojorskiego Ministerium obrał sobie za gniazdo prawdziwy kościół. Powinienem się tam udać i poszukać jakiegokolwiek śladu Sansaricqa.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q11_TITLE,Tropiąc Eliego: kościół,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q11_TITLE,Tropem Eliego: kościół,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q12_DESCRIPTION,"Nie mogę się nadziwić, co grupa Spokrewnionych tak radykalna jak Ministerium miałaby robić akurat w parku. Choć odnalezienie tu Sansaricqa wydaje się mało prawdopodobne, miejsce i tak wymaga zbadania w poszukiwaniu poszlak.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q12_DESCRIPTION,"Zachodzę w głowę, co grupa Spokrewnionych tak radykalna jak Ministerium miałaby robić akurat w parku. Choć odnalezienie tu Sansaricqa wydaje się mało prawdopodobne, i tak trzeba rozejrzeć się tu za poszlakami.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q12_TITLE,Tropiąc Eliego: Morningside Park,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q12_TITLE,Tropem Eliego: Morningside Park,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q13_DESCRIPTION,"North Brother Island to miejsce doprawdy ponure, co - jeśli się nad tym zastanowić - pasuje do Ministerium idealnie. Miejmy nadzieję, że znajdziemy tam Sansaricqa, a nie kolejny fałszywy trop.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q13_DESCRIPTION,"North Brother Island to miejsce doprawdy ponure, co — jeśli się nad tym zastanowić — pasuje do Ministerium idealnie. Miejmy nadzieję, że znajdziemy tam Sansaricqa, a nie kolejny fałszywy trop.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q13_TITLE,"Ach, bracie...",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
@@ -100,7 +100,7 @@ Quest,Quest/MSQ-2/MAL_Q16A_TITLE,Pełen zębów: preludium,review,Nazwy i opisy 
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q16B_DESCRIPTION,,todo,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q16B_TITLE,"W świecie ""może"": preludium",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q16B_TITLE,W świecie „może”: preludium,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q17A_DESCRIPTION,,todo,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
@@ -114,11 +114,11 @@ Quest,Quest/MSQ-2/MAL_Q18A_TITLE,Pełen zębów: koda,review,Nazwy i opisy zadan
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q18B_DESCRIPTION,"Miejmy <i>nadzieję</i>, że Hope wyłuska coś użytecznego z danych, które zwędziliśmy. I że nie zmarnuje nam czasu na kolejną ze swoich gierek.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q18B_TITLE,"W świecie ""może""",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q18B_TITLE,W świecie „może”,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q19_DESCRIPTION,"W ciszy mojego schronienia myśli o tym, co jutro może spotkać Kali, pędzą mi przez głowę w potrójnym tempie. Zrozumiałbym, gdyby postanowiła nie stawać przed tą parodią sprawiedliwości, jaką jest Rada. Ale nie sądzę, by cofnęła się przed wyzwaniem, choćby wydawało się beznadziejne.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q19_TITLE,Ta sama rzeka dwa razy,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q19_TITLE,Dwa razy do tej samej rzeki,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q1_DESCRIPTION,,todo,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
@@ -126,9 +126,9 @@ Quest,Quest/MSQ-2/MAL_Q1_TITLE,Niebezpieczne związki: cz. 1,review,Nazwy i opis
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q20_DESCRIPTION,,todo,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q20_TITLE,Żałobne słoneczko,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q20_TITLE,"Dzień żałobny, słoneczko",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q21_DESCRIPTION,"Noc rozrachunku. Obiecałem Kali, że będę przy niej stał, i zamierzam dotrzymać słowa, cokolwiek się wydarzy.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q21_DESCRIPTION,"Noc rozrachunku. Obiecałem Kali, że będę u jej boku, i zamierzam dotrzymać słowa, cokolwiek się wydarzy.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q21_TITLE,Złe wróżby,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
@@ -136,7 +136,7 @@ Quest,Quest/MSQ-2/MAL_Q22_DESCRIPTION,,todo,Nazwy i opisy zadan - widoczne stale
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q22_TITLE,Zapaść systemu,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q23_DESCRIPTION,"Przeżyliśmy, głównie dlatego, że Kali ocaliła nam skórę. Przy odrobinie szczęścia obróci się to na jej korzyść - mimo zaciekłego sprzeciwu moich wewnętrznych głosów.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q23_DESCRIPTION,"Przeżyliśmy, głównie dlatego, że Kali ocaliła nam skórę. Przy odrobinie szczęścia obróci się to na jej korzyść — mimo zaciekłego sprzeciwu moich wewnętrznych głosów.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q23_TITLE,Nadir,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
@@ -156,15 +156,15 @@ Quest,Quest/MSQ-2/MAL_Q27_DESCRIPTION,,todo,Nazwy i opisy zadan - widoczne stale
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q27_TITLE,Oldboy,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q28_DESCRIPTION,"Myśli mam zamglone, umysł wypełniony kakofonią głosów, lecz cel pozostaje jasny. Muszę odnaleźć Kruki i zdobyć fiolkę dla Vritry, bez względu na cenę.
- 
+Quest,Quest/MSQ-2/MAL_Q28_DESCRIPTION,"Myśli mam zamglone, umysł wypełniony kakofonią głosów, lecz cel pozostaje jasny. Muszę odnaleźć Kruki i zdobyć fiolkę dla Vritry, bez względu na cenę.
+ 
  <i>Bez względu na cenę.</i>",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q28_TITLE,Spalony człowiek,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q29_DESCRIPTION,"Zdrowe zmysły sączą się ze mnie jak z pękniętego naczynia. Czuję to na skórze. Głosy też o tym wiedzą, bo grzmiący zgiełk zagłusza już wszystko inne. Ale mogę wytrzymać jeszcze chwilę. Mogę... muszę. Kamper Kali jest blisko i mam nadzieję, że zdołam jeszcze do niej przemówić - choć sam ledwie widzę sens czegokolwiek.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q29_DESCRIPTION,"Sączą się ze mnie resztki zdrowych zmysłów. Czuję to na skórze. Głosy też o tym wiedzą, bo grzmiący zgiełk zagłusza już wszystko inne. Ale mogę wytrzymać jeszcze chwilę. Mogę... muszę. Kamper Kali jest blisko i mam nadzieję, że zdołam jeszcze przemówić jej do rozsądku, choć sam już ledwie go dostrzegam.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q29_TITLE,Cień Dziennej Gwiazdy,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q29_TITLE,Cień Gwiazdy Dnia,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q2_DESCRIPTION,"Spóźnię się na kluczowe spotkanie w Elizjum, a wszystko przez ostentacyjny pokaz siły ze strony Vritry. Rosnąca nieufność Rady wobec mnie z pewnością jeszcze się pogłębi.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
@@ -174,31 +174,31 @@ Quest,Quest/MSQ-2/MAL_Q30_DESCRIPTION,,todo,Nazwy i opisy zadan - widoczne stale
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q30_TITLE,Z popiołów,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q3_DESCRIPTION,"Jeśli spuszczę tę dziewczynę z Ravnos z oka, zrobi się dla mnie wyjątkowo nieprzyjemnie. Ale rola przyzwoitki komplikuje moje sprawy z Vritrą. Miejmy nadzieję, że nie okaże się tak kłopotliwa, na jaką wygląda.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q3_DESCRIPTION,"Jeśli spuszczę tę dziewczynę z Ravnos z oka, zrobi się dla mnie wyjątkowo nieprzyjemnie. Ale rola przyzwoitki komplikuje moje sprawy z Vritrą. Miejmy nadzieję, że dziewczyna nie okaże się aż tak kłopotliwa, jak się wydaje.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q3_TITLE,W chmurach,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q4_DESCRIPTION,"Świt tuż-tuż, a ulice aż roją się od niebezpieczeństw. Powinienem zabrać tego niesfornego Kruka w jedyne miejsce, o którym wiem, że jest bezpieczne. Do mojego schronienia.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q4_TITLE,Gdzie Caitiff przycupnął,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q4_TITLE,Gdzie Parias przycupnął,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q5_DESCRIPTION,,todo,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q5_TITLE,Brutalne przebudzenie,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q6_DESCRIPTION,"Udajemy się do Anarchistów, gdzie mój przyjaciel i informator, Mato, rzuci - miejmy nadzieję - nieco światła na to, gdzie przebywa stwórca Kali.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q6_DESCRIPTION,"Udajemy się do Anarchistów, gdzie mój przyjaciel i informator, Mato, rzuci — miejmy nadzieję — nieco światła na to, gdzie przebywa stwórca Kali.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q6_TITLE,A jak anarchia,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q7_DESCRIPTION,"Nieustanne przerywanie doprowadza mnie do szewskiej pasji. Jak mam mieć oko na Kali, skoro wciąż ktoś domaga się mojej uwagi w błahych sprawach? Tym razem muszę odebrać telefon od Torque'a.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q7_DESCRIPTION,"To ciągłe przerywanie doprowadza mnie do szewskiej pasji. Jak mam mieć oko na Kali, skoro wciąż ktoś domaga się mojej uwagi w błahych sprawach? Tym razem muszę stawić się na wezwanie Torque'a.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q7_TITLE,Spinfluencja,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q8_DESCRIPTION,"Miejmy nadzieję, że informacje o stwórcy Kali, których udzieli nam ten nocny kurier, będą warte zachodu z umawianiem spotkania.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q8_TITLE,Nocny kurier,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q8_TITLE,Nocna kurierka,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ-2/MAL_Q9_DESCRIPTION,"Spotkania z Vritrą są dalekie od przyjemnych, lecz to próba, którą muszę znieść, jeśli chcę uzyskać odpowiedzi wymykające mi się od blisko stu lat.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ-2/MAL_Q9_DESCRIPTION,"Spotkania z Vritrą nie należą do przyjemnych, lecz to próba, którą muszę znieść, jeśli chcę uzyskać odpowiedzi wymykające mi się od blisko stu lat.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ-2/MAL_Q9_TITLE,Niebezpieczne związki: cz. 2,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
@@ -208,25 +208,25 @@ Quest,Quest/MSQ/RAV_Q10_TITLE,Ostatnia deska ratunku,review,Nazwy i opisy zadan 
 ,,,,
 Quest,Quest/MSQ/RAV_Q11_DESCRIPTION,,todo,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q11_TITLE,Mały trędowaty,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q11_TITLE,Mały Trędowaty,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q12A_DESCRIPTION,"Pomysł szukania Sansaricqa w Morningside Park jest podejrzany jak cholera, ale hej - przynajmniej to trop, który faktycznie <i>mamy</i>.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q12A_DESCRIPTION,"Pomysł szukania Sansaricqa w Morningside Park jest podejrzany jak cholera, ale przynajmniej <i>mamy</i> jakiś trop.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q12A_TITLE,Tropiąc Eliego: Morningside Park,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q12A_TITLE,Tropem Eliego: Morningside Park,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ/RAV_Q12B_DESCRIPTION,"Nie byłam w kościele od wieków, więc trzymam kciuki, żeby podłoga nie przypaliła mi stóp. I żebym znalazła coś o tym, co, u licha, stało się z Sansaricqiem.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q12B_TITLE,Tropiąc Eliego: kościół,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q12B_TITLE,Tropem Eliego: kościół,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q13_DESCRIPTION,"Może to niewiele, ale przy tylu luźnych końcach walających się dookoła w końcu wyrwaliśmy konkretny trop. North Brother Island nie jest najżywszym miejscem, ale hej - jak dla mnie to w pełni styl Ministerium.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q13_DESCRIPTION,"Może to niewiele, ale przy tylu urwanych wątkach dookoła w końcu trafił nam się konkretny trop. North Brother Island nie jest najżywszym miejscem, ale jak dla mnie to totalnie w stylu Ministerium.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ/RAV_Q13_TITLE,"Ach, bracie...",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q14_DESCRIPTION,"Wyczyny Reynarda działają mi na nerwy jeszcze bardziej niż rzeź, która rozegrała się na wyspie. Muszę wykombinować, co dalej.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q14_DESCRIPTION,"Przez wyczyny Reynarda jestem jeszcze bardziej spięta niż po rzezi, która rozegrała się na wyspie. Muszę wykombinować, co dalej.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ/RAV_Q14_TITLE,Łączenie faktów,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q15_DESCRIPTION,"Szybka matematyka: zabójcze słońce plus specyfika mojego klanu równa się nowa melina, żebym nie obróciła się w proch. Oby była lepsza od poprzedniej. Ale szczerze - przy tym chaosie, który się rozkręca, każda kryjówka się nada.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q15_DESCRIPTION,"Szybka matematyka: zabójcze słońce plus specyfika mojego klanu równa się nowa melina, żebym nie obróciła się w proch. Oby była lepsza od poprzedniej. Ale szczerze — przy tym chaosie, który się rozkręca, każda kryjówka się nada.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ/RAV_Q15_TITLE,Dokądkolwiek pójdziesz,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
@@ -234,7 +234,7 @@ Quest,Quest/MSQ/RAV_Q16_DESCRIPTION,,todo,Nazwy i opisy zadan - widoczne stale w
 ,,,,
 Quest,Quest/MSQ/RAV_Q16_TITLE,Lina ratunkowa: preludium,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q17A_DESCRIPTION,"Każda sekunda w pobliżu Kaisera sprawia, że chcę walnąć pięścią w ścianę... ale mimo wszystko jego zabawa w płaszcz i sztylet może być dokładnie tym, czego potrzebujemy, żeby włamać się do Układu Krążenia.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q17A_DESCRIPTION,"W pobliżu Kaisera co sekundę mam ochotę walnąć pięścią w ścianę... ale mimo wszystko te jego szpiegowskie gierki mogą być dokładnie tym, czego potrzebujemy, żeby włamać się do Układu Krążenia.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ/RAV_Q17A_TITLE,Lina ratunkowa: Kaiser,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
@@ -246,23 +246,23 @@ Quest,Quest/MSQ/RAV_Q18A_DESCRIPTION,"Czas zanurkować w tym oceanie danych i mo
 ,,,,
 Quest,Quest/MSQ/RAV_Q18A_TITLE,Pełen zębów,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q18B_DESCRIPTION,"Módlmy się, żeby Hope rozgryzła dane, które zassałyśmy tym jej ustrojstwem na USB. I żebym znowu nie musiała za to zapłacić własną godnością.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q18B_DESCRIPTION,"Módlmy się, żeby Hope rozgryzła dane, które zassaliśmy tym jej ustrojstwem na USB. I żebym znowu nie musiała za to zapłacić własną godnością.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q18B_TITLE,"W świecie ""może""",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q18B_TITLE,W świecie „może”,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q19_DESCRIPTION,"Jeśli trafi mi się astronomiczny pech, kolejna nocka u Pádraica pewnie zmieni mnie w żałosną kupkę popiołu, którą on o zmierzchu będzie musiał zamieść. No wiesz, miotłą. Ale po tym całym gównie, którego dowiedzieliśmy się o Reynardzie, szczerze mówiąc mam to gdzieś.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q19_DESCRIPTION,"Jeśli trafi mi się astronomiczny pech, kolejna nocka u Pádraica pewnie zmieni mnie w żałosną kupkę popiołu, którą on o zmierzchu będzie musiał zamieść. No wiesz, miotłą. Ale po tym całym syfie, którego dowiedzieliśmy się o Reynardzie, mam to, szczerze mówiąc, gdzieś.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q19_TITLE,Ta sama rzeka dwa razy,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q19_TITLE,Dwa razy do tej samej rzeki,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q1_DESCRIPTION,"<i>Wszyscy gramy w przetrwanie</i> - tak przynajmniej Reynard zawsze wpajał naszej ekipie. Dlatego porozrzucaliśmy skrytki z zapasami po całym mieście. Jeśli ostrzeżenia D'Angela mają ręce i nogi, zgarnięcie paru rzeczy może się naprawdę przydać.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q1_DESCRIPTION,"<i>Wszyscy gramy w przetrwanie</i> — tak przynajmniej Reynard zawsze wpajał naszej ekipie. Dlatego porozrzucaliśmy skrytki z zapasami po całym mieście. Jeśli ostrzeżenia D'Angela mają ręce i nogi, zgarnięcie paru rzeczy może się naprawdę przydać.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ/RAV_Q1_TITLE,To nie jest kraj dla dziwnej krwi,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ/RAV_Q20_DESCRIPTION,,todo,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q20_TITLE,Żałobne słoneczko,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q20_TITLE,"Dzień żałobny, słoneczko",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q21_DESCRIPTION,"Dziś wieczorem spotkanko z moją ulubioną Radą w Elizjum. Boję się jak cholera, ale nic na to nie poradzę - muszę wmaszerować prosto do jaskini lwa. Oby tylko Pádraic stanął przy mnie tak, jak obiecał.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q21_DESCRIPTION,"Dziś wieczorem spotkanko z moją ulubioną Radą w Elizjum. Boję się jak cholera, ale nic na to nie poradzę — muszę wmaszerować prosto do jaskini lwa. Oby tylko Pádraic stanął przy mnie tak, jak obiecał.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ/RAV_Q21_TITLE,Złe wróżby,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
@@ -278,11 +278,11 @@ Quest,Quest/MSQ/RAV_Q24_DESCRIPTION,,todo,Nazwy i opisy zadan - widoczne stale w
 ,,,,
 Quest,Quest/MSQ/RAV_Q24_TITLE,Wieczny blask naiwności,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q25_DESCRIPTION,"Jebać Wieżę. Jebać Reynarda. I mojego <i>opiekuna</i> też jebać. Mam dość. Spadam. Skoro Qadir ściągnął wszystkie siły Camarilli, pewnie nie został nikt, kto pilnowałby jedynej pewnej rzeczy, jaką mam w tym parszywym mieście - mojej fortecy na kółkach. Mojego ruchomego schronienia.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q25_DESCRIPTION,"Jebać Wieżę. Jebać Reynarda. I mojego <i>opiekuna</i> też jebać. Mam dość. Spadam. Skoro Qadir ściągnął wszystkie siły Camarilli, pewnie nie został nikt, kto pilnowałby jedynej pewnej rzeczy, jaką mam w tym parszywym mieście — mojej fortecy na kółkach. Mojego ruchomego schronienia.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ/RAV_Q25_TITLE,Śmierć po śmierci,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q26_DESCRIPTION,"Jestem taką rozsypką, że nie potrafię skleić jednej sensownej myśli. Muszę odpocząć, a jedyne miejsce, jakie przychodzi mi do głowy, to chata Mato. Tyle że bez Pádraica u boku ciekawe, jak bardzo będę tam mile widziana.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q26_DESCRIPTION,"Jestem w takiej rozsypce, że nie potrafię skleić jednej sensownej myśli. Muszę odpocząć, a jedyne miejsce, jakie przychodzi mi do głowy, to chata Mato. Tyle że ciekawe, czy bez Pádraica u boku naprawdę będę tam mile widziana.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ/RAV_Q26_TITLE,Przyjaciele na stanowiskach,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
@@ -290,8 +290,8 @@ Quest,Quest/MSQ/RAV_Q27_DESCRIPTION,,todo,Nazwy i opisy zadan - widoczne stale w
 ,,,,
 Quest,Quest/MSQ/RAV_Q27_TITLE,Zaginiona dziewczyna,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q28_DESCRIPTION,"Reynard to bezwzględny oszust, gotów kłamać, oszukiwać i zabijać, byle dorwać krew Zapathasury. Ale... choć brzmi to szaleńczo, jest coś bezsprzecznie ekscytującego w byciu częścią ""skoku wszech skoków"". I nie ma co ukrywać - nie-żyję dla dreszczyku.
-
+Quest,Quest/MSQ/RAV_Q28_DESCRIPTION,"Reynard to bezwzględny kanciarz, gotów kłamać, oszukiwać i zabijać, byle dorwać krew Zapathasury. Ale... choć brzmi to szaleńczo, udział w „skoku wszech skoków” ma w sobie coś bezsprzecznie ekscytującego. I nie ma co ukrywać — całe moje nieżycie kręci się wokół dreszczyku emocji.
+
 W końcu jestem Ryzykantką.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ/RAV_Q28_TITLE,Płonący człowiek,review,Nazwy i opisy zadan - widoczne stale w UI
@@ -304,37 +304,37 @@ Quest,Quest/MSQ/RAV_Q2A_DESCRIPTION,"Zapuszczony parking, na którym zostawiłam
 ,,,,
 Quest,Quest/MSQ/RAV_Q2A_TITLE,Punkt wyjścia: Coney Island,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q2B_DESCRIPTION,"Jasne, mój kamper to forteca na kółkach i w ogóle, ale lepiej go przestawić, zanim zacznie zwracać zbytnią uwagę. A jeśli coś się stanie z naszą skrytką... No cóż, wolę o tym nie myśleć, chyba że chcę, żeby unikanie Reynarda stało się moim głównym zajęciem zamiast ustalania, gdzie się zapodział.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q2B_DESCRIPTION,"Jasne, mój kamper to forteca na kółkach i w ogóle, ale lepiej go przestawić, zanim zacznie zwracać zbytnią uwagę. A jeśli coś się stanie z naszą skrytką... No cóż, wolę o tym nie myśleć. Zamiast ustalać, gdzie Reynard się zapodział, musiałabym się przed nim ukrywać.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ/RAV_Q2B_TITLE,Punkt wyjścia: kamper,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q3_DESCRIPTION,"A teraz obrywam jakimiś pierdolonymi oskarżeniami i wloką mnie do Elizjum na przesłuchanie. Co, kurwa? Nie ma mowy, żebym się w to bawiła! No... a może jednak, skoro zaraz stanę kieł w kieł z nowojorską Wieżą z Kości Słoniowej.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q3_DESCRIPTION,"A teraz obrywam jakimiś oskarżeniami z dupy i wloką mnie do Elizjum na przesłuchanie. Co, kurwa? Nie ma mowy, żebym się w to bawiła! No... a może jednak, skoro zaraz stanę kieł w kieł z nowojorską Wieżą z Kości Słoniowej.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ/RAV_Q3_TITLE,Sąd w Elizjum,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q4_DESCRIPTION,"Kupiłam sobie trochę czasu, żeby znaleźć Reynarda i zwiać z tego miasta, zanim Camarilla się połapie. Jedyny problem to ten kleszcz z Caitiff przyssany do moich pleców... za co, szczerze mówiąc, sama trochę odpowiadam. Muszę wymyślić, jak go strząsnąć.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q4_DESCRIPTION,"Kupiłam sobie trochę czasu, żeby znaleźć Reynarda i zwiać z tego miasta, zanim Camarilla się połapie. Jedyny problem to ten Parias, który przyssał mi się do pleców jak kleszcz... co, szczerze mówiąc, jest trochę moją własną winą. Muszę wymyślić, jak go strząsnąć.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ/RAV_Q4_TITLE,W chmurach,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q5_DESCRIPTION,"Zaraz wzejdzie słońce, a ja mam serdecznie dość jak na jedną noc. Potrzebuję tylko zanurzyć się w głębokiej, ciemnej otchłani odpoczynku, a dziś schronienie Pádraica jest tym właściwym miejscem.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q5_DESCRIPTION,"Zaraz wzejdzie słońce, a ja mam serdecznie dość jak na jedną noc. Chcę tylko zanurzyć się w głębokiej, ciemnej otchłani odpoczynku, a dziś nie ma na to lepszej miejscówki niż schronienie Pádraica.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q5_TITLE,Gdzie Caitiff przycupnął,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q5_TITLE,Gdzie Parias przycupnął,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ/RAV_Q6_DESCRIPTION,,todo,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ/RAV_Q6_TITLE,Brutalne przebudzenie,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q7_DESCRIPTION,"Głupia moneta... Chyba muszę przyjąć porażkę na klatę. Nie mój wymarzony ruch, ale przyklejenie się do Caitiffa może przynieść mi jakieś odpowiedzi. Poza tym, po reakcji Torque'a w Elizjum widać, że ci Anarchiści mogą mieć słabość do Pádraica i powiedzą więcej, niż gdybym pytała ich sama.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q7_DESCRIPTION,"Głupia moneta... Chyba muszę przyjąć porażkę na klatę. Nie jest to mój wymarzony ruch, ale jeśli przykleję się do Pariasa, może zdobędę jakieś odpowiedzi. Poza tym po reakcji Torque'a w Elizjum widać, że ci Anarchiści mogą mieć słabość do Pádraica i powiedzą więcej, niż gdybym pytała ich sama.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/MSQ/RAV_Q7_TITLE,A jak anarchia,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q8_DESCRIPTION,"Od Annasza do Kajfasza, a stamtąd do kolejnej meliny Anarchistów... nawiązywanie kontaktów, nie? Skoro Pádraic chwilowo wypadł z gry, to na mnie spada wyciśnięcie z tej Cienkokrwistej Skylar każdej ostatniej kropli informacji.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q8_DESCRIPTION,"Od Annasza do Kajfasza, a stamtąd do kolejnej meliny Anarchistów... nawiązywanie kontaktów, nie? Skoro Pádraic chwilowo wypadł z gry, to na mnie spada wyciśnięcie z tej Cienkokrwistej Skylar informacji do ostatniej kropli.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q8_TITLE,Imperium słońca,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q8_TITLE,Empire of the Sun,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q9_DESCRIPTION,"Myślałam, że znam każdego załatwiacza, z którym Reynard miał powiązania - w końcu to ja byłam od logistyki w naszej koterii. Może po prostu jestem zmęczona, ale nie mam pojęcia, kim może być ten nocny kurier, i moje oszukańcze zmysły zaczynają wariować.",review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q9_DESCRIPTION,"Myślałam, że znam każdego załatwiacza, z którym Reynard miał powiązania — w końcu to ja byłam od logistyki w naszej koterii. Może po prostu jestem zmęczona, ale nie mam pojęcia, kim może być ten nocny kurier, i mój szelmowski szósty zmysł zaczyna wariować.",review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/MSQ/RAV_Q9_TITLE,Nocny kurier,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/MSQ/RAV_Q9_TITLE,Nocna kurierka,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/ZONE/ANARCHFRONTIER,Pogranicze Anarchistów,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
@@ -358,11 +358,11 @@ Quest,Quest/ZONE/DANGELOS,Biuro D'Angela,review,Nazwy i opisy zadan - widoczne s
 ,,,,
 Quest,Quest/ZONE/DARKCELLAR,Mroczna piwnica,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/ZONE/DOUBLESPIRAL,Podwójna Spirala,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/ZONE/DOUBLESPIRAL,Double Spiral,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/ZONE/ELYSIUM,Elizjum,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/ZONE/EMPIRESUN,Imperium Słońca,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/ZONE/EMPIRESUN,Empire of the Sun,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/ZONE/HUNTSPOINT,Przystań Hunts Point,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
@@ -372,7 +372,7 @@ Quest,Quest/ZONE/KAISERLIMO,Limuzyna Kaisera,review,Nazwy i opisy zadan - widocz
 ,,,,
 Quest,Quest/ZONE/MANHATTAN,Manhattan,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/ZONE/MATOS,Warsztat motocyklowy Mato,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/ZONE/MATOS,Warsztat Mato Moto,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/ZONE/MATOS2,Warsztat Mato,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
@@ -386,7 +386,7 @@ Quest,Quest/ZONE/PARKING,Odosobniony parking,review,Nazwy i opisy zadan - widocz
 ,,,,
 Quest,Quest/ZONE/QUEENS,Queens,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
-Quest,Quest/ZONE/STADIUM,Kwatera główna Zgromadzenia Łowców,review,Nazwy i opisy zadan - widoczne stale w UI
+Quest,Quest/ZONE/STADIUM,Kwatera główna zjazdu łowców,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
 Quest,Quest/ZONE/STATENISLAND,Staten Island,review,Nazwy i opisy zadan - widoczne stale w UI
 ,,,,
