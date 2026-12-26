@@ -31,7 +31,7 @@ PROBLEMY
 --------
 Każde uruchomienie zapisuje przebieg do pliku "instalator-log.txt" w tym
 folderze. Zgłaszając problem, dołącz ten plik:
-https://github.com/TomasWarchol/vtm-spolszczenia/issues
+https://github.com/spolszczenia-gier/vtm-new-york/issues
 
 To nieoficjalne, fanowskie tłumaczenie. Wymaga legalnej kopii gry.
 Licencje komponentów zewnętrznych: LICENCJE.txt

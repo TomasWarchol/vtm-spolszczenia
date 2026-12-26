@@ -4,7 +4,7 @@
 Spolszczenie i instalator
   Kod instalatora: licencja MIT.
   Tekst tłumaczenia: CC BY-NC-SA 4.0 (użytek niekomercyjny, z podaniem autora).
-  Źródła: https://github.com/TomasWarchol/vtm-spolszczenia
+  Źródła: https://github.com/spolszczenia-gier/vtm-new-york
 
 AssetsTools.NET (nesrak1) - licencja MIT
   https://github.com/nesrak1/AssetsTools.NET
